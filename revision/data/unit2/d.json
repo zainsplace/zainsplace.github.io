@@ -22,7 +22,14 @@
                 "Collect passwords, chargers and cables, so the device can be accessed and kept powered",
                 "Keep its power state if possible, because turning it off loses data held in RAM",
                 "Isolate it with airplane mode or a Faraday bag, so it can't be remotely wiped or altered",
-                "Package it and record chain of custody, so the evidence is admissible in court"
+                "Package it and record chain of custody, so the evidence is admissible in court",
+                "Establish legal permission before seizing, so the evidence is not ruled inadmissible",
+                "If it may be communicating: photograph the screen, then turn it off or remove the battery/power, use airplane mode, disable wireless or use a Faraday bag",
+                "Plan ahead for a range of devices and scenarios, so the right bags, cables and tools are ready"
+              ],
+              "aka": [
+                "Confiscation",
+                "Seizing devices"
               ]
             },
             {
@@ -35,7 +42,15 @@
                 "Take an exact (bit-for-bit) image, so analysis never touches the original evidence",
                 "Use forensic tools, which are tested and accepted in court",
                 "Review files, logs and user activity to build a timeline of what happened",
-                "Look for malware activity, to find out how the attacker got in and what they did"
+                "Look for malware activity, to find out how the attacker got in and what they did",
+                "Malware analysis and alerts show what the malicious code did and when"
+              ],
+              "aka": [
+                "Forensic imaging"
+              ],
+              "confusable": [
+                "D2.1.1",
+                "D2.1.3"
               ]
             },
             {
@@ -47,7 +62,12 @@
               "keyFacts": [
                 "Data keeps changing while the system runs, so evidence can be overwritten as you collect it",
                 "Risk of corrupting data, because the investigator's actions alter the live system",
-                "RAM and remote data are hard to capture, but may hold vital evidence such as encryption keys"
+                "RAM and remote data are hard to capture, but may hold vital evidence such as encryption keys",
+                "Recovering corrupted data and preventing further corruption is harder on a running system",
+                "Temporary files can be lost if the system is shut down or keeps running, so they must be captured early"
+              ],
+              "aka": [
+                "Live forensics"
               ]
             },
             {
@@ -98,7 +118,19 @@
                 "Keep a clean original for comparison, so changes made by an attacker can be spotted",
                 "Hash copies to prove they're unchanged, because matching hashes show nothing was altered",
                 "Capture disk, files and memory, so no evidence is missed",
-                "Include deleted and temporary files, which often hold evidence the attacker tried to hide"
+                "Include deleted and temporary files, which often hold evidence the attacker tried to hide",
+                "Whole disk/machine images can be made with or without a \"boot\" facility, i.e. a copy that can be started up",
+                "Snapshots can include memory (RAM), BIOS, memory cards and SIM cards, virtual discs and machines, and process output",
+                "Network information such as open ports, IP addresses and user logins shows who was connected and how",
+                "System-generated data: System Volume Information, hibernation files, shadow copies, crash dumps, page files and sync files"
+              ],
+              "aka": [
+                "System snapshots",
+                "Snapshots"
+              ],
+              "confusable": [
+                "D1.1.1b",
+                "D2.1.3"
               ]
             },
             {
@@ -112,6 +144,9 @@
                 "Collected by a competent person, so the methods can stand up in court",
                 "Chain of custody for every action, showing who had the evidence at all times",
                 "Record who made each decision, so every step can be explained later"
+              ],
+              "confusable": [
+                "D2.1.3"
               ]
             },
             {
@@ -124,6 +159,11 @@
                 "Record every action from seizure, so any change can be explained",
                 "Altered data may be inadmissible, because the court can't trust it",
                 "Work from copies, not the original, so the original evidence stays untouched"
+              ],
+              "confusable": [
+                "D2.1.2",
+                "D1.1.1b",
+                "D2.1.1"
               ]
             },
             {
@@ -135,7 +175,15 @@
               "keyFacts": [
                 "Photos, video and time-stamped screenshots show exactly what was found and when",
                 "Know your tools' error rates, so you can judge how far to trust their results",
-                "Manually review positives, so innocent files aren't wrongly flagged as evidence"
+                "Manually review positives, so innocent files aren't wrongly flagged as evidence",
+                "Date-time stamps and metadata show when each file was created, changed or accessed",
+                "Define file signatures and search criteria first, so tools look for the right evidence",
+                "Feed false positives back to improve the detection method, and further check positives that pass the filter",
+                "High false-positive rates cause alert fatigue, so real alerts get ignored"
+              ],
+              "aka": [
+                "Visual evidence",
+                "False positives"
               ]
             }
           ]
@@ -168,6 +216,9 @@
                 "Unusual logins and DNS requests suggest stolen accounts or malware contacting its controller",
                 "Spikes in file reads and odd ports can mean data is being copied out",
                 "Suspicious file changes can mean malware has altered system files"
+              ],
+              "aka": [
+                "Indicators of compromise"
               ]
             },
             {
@@ -175,12 +226,18 @@
               "term": "Writing Security Reports",
               "definition": "A structured report on the incident with recommendations to stop it happening again.",
               "examples": "A report analysing what went wrong and recommending policy and training changes.",
-              "examTip": "Structure: title, contents, intro, headings, conclusions, citations.",
+              "examTip": "Structure: title, contents, intro, headings, bullets/numbering, conclusions, footnotes, citations.",
               "keyFacts": [
                 "Clear structure, so managers can quickly find what happened and what to do",
                 "Explain what went wrong and why detection was slow, so the same gaps aren't left open",
                 "Recommend improved policies, so procedures stop it happening again",
-                "Improve physical, software, hardware and training measures, so every weak area is addressed"
+                "Improve physical, software, hardware and training measures, so every weak area is addressed",
+                "Incident analysis covers errors or omissions in procedures and preventative measures, unforeseen problems, delays in detection or alerting, and remedial actions",
+                "Structure: title, contents, introduction, headings and sub-headings, consistent bullets and numbering, conclusions, footnotes and citations"
+              ],
+              "aka": [
+                "Security report",
+                "Security reports"
               ]
             }
           ]

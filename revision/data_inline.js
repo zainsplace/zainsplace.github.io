@@ -16862,7 +16862,15 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Deliberate (revenge, theft) or accidental, so an organisation must guard against honest mistakes as well as malice",
                       "Theft of equipment, data or licences, which insiders find easy because they already have access",
-                      "Unauthorised software brings legal and malware risks: unlicensed copies break copyright and may hide malware"
+                      "Unauthorised software brings legal and malware risks: unlicensed copies break copyright and may hide malware",
+                      "Theft or loss covers physical equipment, data and software licences, so stock checks and licence records matter",
+                      "Unauthorised software can clash with approved software and interfere with the running of the network, so systems slow down or crash",
+                      "It can be used for spying, harassment or illegal activity, or to avoid monitoring and auditing, so misuse goes unseen"
+                    ],
+                    "confusable": [
+                      "A1.1.4",
+                      "A1.1.2",
+                      "A1.1.3"
                     ]
                   },
                   {
@@ -16875,6 +16883,9 @@ const INLINE_UNITS = {
                       "Fire, flood, power loss or terrorism can strike without warning, so they must be planned for",
                       "Destroys hardware and the data on it, so systems are down until both are replaced",
                       "Reduce with off-site backups, UPS and fire suppression, so data survives and systems keep running"
+                    ],
+                    "confusable": [
+                      "A1.1.1"
                     ]
                   },
                   {
@@ -16887,6 +16898,11 @@ const INLINE_UNITS = {
                       "Equipment not physically secured, so devices and data can simply be picked up and taken",
                       "Visitors not vetted, so an attacker can walk in posing as a contractor or delivery driver",
                       "Visiting untrustworthy websites can download malware onto work systems"
+                    ],
+                    "confusable": [
+                      "A1.1.4",
+                      "A1.2.5",
+                      "A1.1.1"
                     ]
                   },
                   {
@@ -16899,6 +16915,15 @@ const INLINE_UNITS = {
                       "Human factors such as negligence and poor training cause it, e.g. emailing data to the wrong person",
                       "Worse with weak monitoring, because leaks go unnoticed and can't be stopped or reported in time",
                       "Usually a sign of a weak security culture, where staff don't see security as their responsibility"
+                    ],
+                    "aka": [
+                      "Accidental data loss",
+                      "Accidental disclosure",
+                      "Accidental loss of data"
+                    ],
+                    "confusable": [
+                      "A1.1.1",
+                      "A1.1.3"
                     ]
                   }
                 ]
@@ -16917,11 +16942,18 @@ const INLINE_UNITS = {
                       "Macro viruses hide in document macros, so opening an infected Word or Excel file runs them",
                       "Worm spreads across networks by itself, so it can infect many machines with no user action",
                       "Rootkit hides deep in the OS, so it is very hard for antivirus to detect or remove",
-                      "Polymorphic viruses change their code each time they spread, so they can evade signature-based antivirus"
+                      "Polymorphic viruses change their code each time they spread, so they can evade signature-based antivirus",
+                      "Boot sector viruses infect the start-up code of a disk, so they load before the OS and its antivirus",
+                      "Web script viruses run from code planted on web pages, so simply visiting an infected page can trigger them",
+                      "A trojan pretends to be useful software so users install it themselves; unlike a worm it doesn't copy itself",
+                      "Browser hijackers change the home page or search engine, sending users to sites the attacker chooses"
                     ],
                     "aka": [
                       "Virus",
                       "Computer virus"
+                    ],
+                    "confusable": [
+                      "A1.2.2"
                     ]
                   },
                   {
@@ -16934,7 +16966,8 @@ const INLINE_UNITS = {
                       "Keylogger records keystrokes, so passwords and card numbers can be stolen as they are typed",
                       "System monitor captures all activity, e.g. screenshots, emails and chats",
                       "Stalkerware tracks a phone's location, letting someone secretly follow a victim's movements",
-                      "Tracking cookies follow browsing, building a profile of the user's interests for advertisers"
+                      "Tracking cookies follow browsing, building a profile of the user's interests for advertisers",
+                      "Web beacons are tiny hidden images in emails or pages that report when, where and by whom they are opened"
                     ]
                   },
                   {
@@ -16946,7 +16979,8 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "PUP (potentially unwanted program) is installed alongside other software, often without the user noticing",
                       "Legitimate adware funds free apps with the user's consent, so users get the app without paying",
-                      "Deceptive adware can be illegal, because it installs without consent or tricks users into clicking"
+                      "Deceptive adware can be illegal, because it installs without consent or tricks users into clicking",
+                      "Abusive or deceptive adware can be legal or illegal, depending on whether users were told and agreed"
                     ]
                   },
                   {
@@ -16959,7 +16993,9 @@ const INLINE_UNITS = {
                       "Encryptors scramble files so they can't be opened until a ransom is paid for the key",
                       "Lockers lock the whole screen, so the device can't be used at all",
                       "Leakware threatens to publish data, so even organisations with backups are pressured to pay",
-                      "Defend with offline backups, patching and training, so data can be restored and fewer attacks get in"
+                      "Defend with offline backups, patching and training, so data can be restored and fewer attacks get in",
+                      "Scareware shows fake virus warnings to frighten users into paying for a useless \"fix\"",
+                      "Leakware (doxware) copies data first, so the attacker can threaten to publish it"
                     ]
                   },
                   {
@@ -16972,6 +17008,13 @@ const INLINE_UNITS = {
                       "Controlled remotely by the attacker, usually without the owner knowing their device is infected",
                       "Many bots together form a botnet, giving the attacker the power of thousands of devices",
                       "Used for spam and DDoS, because huge numbers of devices can send mail or flood a target at once"
+                    ],
+                    "aka": [
+                      "Bot",
+                      "Botnet"
+                    ],
+                    "confusable": [
+                      "A1.2.2"
                     ]
                   },
                   {
@@ -16984,7 +17027,15 @@ const INLINE_UNITS = {
                       "DoS: one machine floods a target with traffic, so genuine users can't get through",
                       "DDoS: a botnet floods it from thousands of devices, so it is much harder to block than one source",
                       "Data theft and data tampering, so information is stolen or changed without anyone noticing",
-                      "Cyberwarfare by states targets other countries' systems, e.g. to spy or disrupt"
+                      "Cyberwarfare by states targets other countries' systems, e.g. to spy or disrupt",
+                      "Hackers can be commercial groups, governments or individuals, working for profit, spying or personal reasons",
+                      "Back-end tampering changes databases and data stores; front-end tampering changes web pages and other public displays",
+                      "Browser hijack takes over a browser to redirect users or inject adverts, so they land on attacker-controlled pages"
+                    ],
+                    "confusable": [
+                      "A1.2.3",
+                      "A1.2.1e",
+                      "A1.2.1a"
                     ]
                   },
                   {
@@ -16998,6 +17049,9 @@ const INLINE_UNITS = {
                       "AI-generated fakes (e.g. deepfakes) can spread false information or trick staff",
                       "Hijacking machinery, vehicles or IoT devices, which can cause physical harm",
                       "Can target national infrastructure (power, water, transport), affecting whole populations"
+                    ],
+                    "confusable": [
+                      "A1.2.2"
                     ]
                   },
                   {
@@ -17005,12 +17059,17 @@ const INLINE_UNITS = {
                     "term": "Social Engineering",
                     "definition": "Tricking people into giving away secure information instead of attacking technology.",
                     "examples": "A fake bank email; a call pretending to be IT support.",
-                    "examTip": "Know the variants: phishing, vishing, smishing, whaling, spear phishing.",
+                    "examTip": "Know the variants: phishing, vishing, smishing, whaling, spear phishing, DNS spoofing, pretexting/impersonation.",
                     "keyFacts": [
                       "Phishing (email), vishing (phone) and smishing (text) all trick people into giving details or clicking links",
                       "Whaling targets senior staff and spear phishing targets one person, using research to seem convincing",
                       "Pretexting uses a made-up story (e.g. posing as IT support) to get information",
-                      "Best defence is training, because these attacks target people, not technology"
+                      "Best defence is training, because these attacks target people, not technology",
+                      "DNS spoofing gives a fake IP address for a real domain name, so users land on a lookalike site that harvests their logins"
+                    ],
+                    "confusable": [
+                      "A1.2.5",
+                      "B3.4.1"
                     ]
                   },
                   {
@@ -17022,7 +17081,18 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Area access by tailgating, forced entry or impersonation gets an attacker into restricted spaces",
                       "Device access through unattended devices, shoulder surfing or theft exposes data without any hacking",
-                      "Devices in public places are most exposed, because anyone can watch or grab them"
+                      "Devices in public places are most exposed, because anyone can watch or grab them",
+                      "Coercion means threatening or pressuring a member of staff into letting an attacker in",
+                      "Lost devices, and devices or interfaces installed in public areas (kiosks, exposed ports), give access without breaking in"
+                    ],
+                    "aka": [
+                      "Physical threats",
+                      "Physical security"
+                    ],
+                    "confusable": [
+                      "A1.2.4",
+                      "A2.1.6",
+                      "A1.1.3"
                     ]
                   }
                 ]
@@ -17052,7 +17122,10 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Lost profits and higher insurance, because sales stop and insurers see the organisation as riskier",
                       "Compensation and refunds to customers whose data or service was affected",
-                      "Fines and legal fees, e.g. from the ICO under GDPR or from customers suing"
+                      "Fines and legal fees, e.g. from the ICO under GDPR or from customers suing",
+                      "Cash flow problems, because money stops coming in while bills still have to be paid",
+                      "Compensation can include identity-protection or credit-score costs for customers, payments for failing to deliver contracted goods, and discounts or write-offs to win customers back",
+                      "Legal liability also covers penalty payments and the cost of meeting statutory requirements during an investigation"
                     ]
                   },
                   {
@@ -17125,6 +17198,10 @@ const INLINE_UNITS = {
                       "Focuses on web application security, the risks to websites and online services",
                       "Top 10 is updated regularly, so it reflects the latest attack trends",
                       "Used as a checklist for pen testing, so testers check the most common weaknesses first"
+                    ],
+                    "aka": [
+                      "OWASP",
+                      "OWASP Top 10"
                     ]
                   }
                 ]
@@ -17148,7 +17225,11 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Three port categories: well-known (0–1023), registered and dynamic, so admins know which should be open",
                       "Risks include open ports, spoofing and DoS, because every open port is a way in for attackers",
-                      "External storage can bring in malware, e.g. an infected USB stick plugged into a network PC"
+                      "External storage can bring in malware, e.g. an infected USB stick plugged into a network PC",
+                      "External storage includes USB flash drives, SD cards, external hard drives and SSDs, plus optical discs and magnetic tape used for backups"
+                    ],
+                    "confusable": [
+                      "B3.1.2-3"
                     ]
                   },
                   {
@@ -17156,12 +17237,18 @@ const INLINE_UNITS = {
                     "term": "Organisational Vulnerabilities",
                     "definition": "Weaknesses in how permissions, passwords and accounts are managed.",
                     "examples": "Everyone having admin rights; not disabling a leaver's account.",
-                    "examTip": "Password policy points (length, characters, reuse, age) are easy marks.",
+                    "examTip": "Password policy points (min/max length, characters, reuse, no names or birthdays, minimum age, no sharing) are easy marks.",
                     "keyFacts": [
                       "Permissions (read, write, execute, modify) set too widely let staff change data they shouldn't",
-                      "Password policy (length, characters, reuse, age) makes passwords harder to guess or crack",
+                      "Password policy sets minimum and maximum length, character rules and how often passwords can be reused, so they are harder to guess",
                       "Lock unused accounts and remove leavers, so old logins can't be used by attackers or ex-staff",
-                      "Browser auto-fill is a risk, because anyone using the device can log in with saved passwords"
+                      "Auto-fill by a browser is riskier than dedicated password-manager software, because anyone using the unlocked browser can fill in saved logins",
+                      "It also bans personal names and birthdays, sets a minimum password age and prevents sharing or several logons with one password",
+                      "Password managers can be on one device, synchronised between devices or cloud based, and can generate strong passwords"
+                    ],
+                    "confusable": [
+                      "A2.1.7",
+                      "C1.1.1c"
                     ]
                   },
                   {
@@ -17174,7 +17261,14 @@ const INLINE_UNITS = {
                       "Safe downloads: trusted source, HTTPS, malware scan and hash check, so the file hasn't been tampered with",
                       "Illegal copies get no updates, so their security flaws are never fixed",
                       "Zero-day: a new flaw attacked before a fix or patch is available and applied, so there is a window when systems are exposed",
-                      "SQL injection and missing patches let attackers read or change databases through badly written code"
+                      "SQL injection and missing patches let attackers read or change databases through badly written code",
+                      "Malicious or deceptive installers bundle malware or unwanted programs with the software the user meant to install",
+                      "Illegal copies may hide backdoors or malware as well as missing security updates",
+                      "Internet-facing databases with poor or no protection, and design flaws in web interfaces, expose data directly to attackers"
+                    ],
+                    "confusable": [
+                      "A2.1.4",
+                      "A2.1.5"
                     ]
                   },
                   {
@@ -17187,6 +17281,10 @@ const INLINE_UNITS = {
                       "Unsupported versions no longer get security updates, so new flaws stay open forever",
                       "Missing patches leave known flaws open, which attackers actively scan for",
                       "Wrong security settings (e.g. default admin passwords) make systems easy to break into"
+                    ],
+                    "confusable": [
+                      "A2.1.3",
+                      "A2.1.5"
                     ]
                   },
                   {
@@ -17199,6 +17297,10 @@ const INLINE_UNITS = {
                       "Updates come from the manufacturer (OEM), not just the OS maker, so patches can arrive late",
                       "Older devices stop getting updates, even though people keep using them for years",
                       "Known flaws stay unpatched, so attackers can exploit them on those devices"
+                    ],
+                    "confusable": [
+                      "A2.1.3",
+                      "A2.1.4"
                     ]
                   },
                   {
@@ -17210,6 +17312,9 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Theft of devices holding data, so unencrypted data can be read by whoever takes them",
                       "Poor security for restricted areas, so intruders can reach servers and network equipment"
+                    ],
+                    "confusable": [
+                      "A1.2.5"
                     ]
                   },
                   {
@@ -17227,6 +17332,9 @@ const INLINE_UNITS = {
                       "Process vulnerabilities",
                       "People-process vulnerabilities",
                       "Process of how people use the system"
+                    ],
+                    "confusable": [
+                      "A2.1.2"
                     ]
                   },
                   {
@@ -17238,7 +17346,14 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Cloud: wrong settings, third-party access and reliance on the provider can expose data or cut off access",
                       "IoT: weak encryption, default passwords and no patches make devices easy to hack",
-                      "IoT: set up by non-IT staff and always listening, so insecure devices can join the network unnoticed"
+                      "IoT: set up by non-IT staff and always listening, so insecure devices can join the network unnoticed",
+                      "Cloud data moves outside the organisation's network over the internet, so it can be intercepted, stolen or tampered with",
+                      "IoT devices may have flawed control interfaces and may not work with network security systems, so they can't be monitored properly",
+                      "Smart devices that are always listening can send voice data, so conversations may be eavesdropped"
+                    ],
+                    "confusable": [
+                      "B1.4.2",
+                      "B1.4.3b"
                     ]
                   }
                 ]
@@ -17266,9 +17381,13 @@ const INLINE_UNITS = {
                     "examples": "Attacking over Wi-Fi or Bluetooth; exploiting a router.",
                     "examTip": "An attack vector is the \"way in\".",
                     "keyFacts": [
-                      "Wireless (Wi-Fi, Bluetooth, cellular, NFC, RFID) can be attacked from outside the building",
+                      "Wireless: Wi-Fi (IEEE 802.11), Bluetooth, cellular, satellite link, infra-red (IR), NFC and RFID can all be attacked from outside the building",
                       "Internet connections expose systems to attackers anywhere in the world",
-                      "Internal devices (router, switch, access point) give control of traffic if compromised"
+                      "Internal devices (router, switch, access point) give control of traffic if compromised",
+                      "Internet connections (copper cable, optical fibre, Wi-Fi, cellular/5G) and their devices (modems, router-modems, wireless and 5G routers) are entry points"
+                    ],
+                    "confusable": [
+                      "B3.3"
                     ]
                   }
                 ]
@@ -17287,7 +17406,11 @@ const INLINE_UNITS = {
                       "Port scanner and network mapper show which devices and open ports exist, revealing ways in",
                       "Registry checker finds suspicious or wrong settings in Windows that malware may have changed",
                       "Website vulnerability scanner tests sites for common flaws like SQL injection",
-                      "Phishing simulations test users, showing who needs more training"
+                      "Phishing simulations test users, showing who needs more training",
+                      "Vulnerability detection and management software scans for known weaknesses and tracks each one until it is fixed"
+                    ],
+                    "confusable": [
+                      "A2.6"
                     ]
                   },
                   {
@@ -17300,6 +17423,9 @@ const INLINE_UNITS = {
                       "Done before implementation, so design flaws are fixed before they cost money to change",
                       "Shows due diligence, proving the organisation took reasonable care over security",
                       "Third-party certification gives customers and partners confidence the system is secure"
+                    ],
+                    "aka": [
+                      "Third-party review"
                     ]
                   },
                   {
@@ -17312,6 +17438,13 @@ const INLINE_UNITS = {
                       "Uses a range of attack techniques, so it finds weaknesses a real attacker would use",
                       "Checks against known lists (OWASP Top 10), so the most common weaknesses are covered",
                       "Produces a report listing weaknesses and fixes, so the organisation knows what to do next"
+                    ],
+                    "aka": [
+                      "Pen testing",
+                      "Ethical hacking"
+                    ],
+                    "confusable": [
+                      "A2.4"
                     ]
                   },
                   {
@@ -17347,7 +17480,15 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Protects personal data and privacy, giving people control over their information",
                       "Applies to stored and transferred data, so data must be protected at rest and in transit",
-                      "Covers anything that identifies a person, e.g. name, email, IP address or photo"
+                      "Covers anything that identifies a person, e.g. name, email, IP address or photo",
+                      "Covers personally identifying information (PII), so privacy must be protected wherever the data is held or sent"
+                    ],
+                    "confusable": [
+                      "A3.1.2",
+                      "A3.3.1a",
+                      "A3.3.1b",
+                      "A3.3.1c",
+                      "C1.1.4"
                     ]
                   },
                   {
@@ -17359,7 +17500,16 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Unauthorised access is an offence, even if nothing is changed or stolen",
                       "Changing data without permission is an offence, e.g. altering or deleting records",
-                      "Covers hacking and creating malware, so writing or spreading viruses is a crime"
+                      "Covers hacking and creating malware, so writing or spreading viruses is a crime",
+                      "The spec describes it as protecting personal data held by organisations from unauthorised access and modification",
+                      "Organisations must exercise due care to meet their security obligations under GDPR, so poor security can leave them liable"
+                    ],
+                    "aka": [
+                      "Computer Misuse Act",
+                      "CMA"
+                    ],
+                    "confusable": [
+                      "A3.1.1"
                     ]
                   }
                 ]
@@ -17379,6 +17529,12 @@ const INLINE_UNITS = {
                       "Limited purpose and accurate, so data is only used for the reason it was collected and kept correct",
                       "Minimum data for the minimum time, so less is at risk if there is a breach",
                       "Kept confidential and intact, so data is secured against loss, theft and damage"
+                    ],
+                    "aka": [
+                      "Data protection principles"
+                    ],
+                    "confusable": [
+                      "A3.1.1"
                     ]
                   },
                   {
@@ -17391,6 +17547,13 @@ const INLINE_UNITS = {
                       "Consent or a contract, e.g. a customer agrees, or the data is needed to deliver their order",
                       "Legitimate interest or vital interest, e.g. fraud prevention, or protecting someone's life",
                       "Legal requirement or public interest, e.g. sharing data with HMRC, or tasks for the public good"
+                    ],
+                    "aka": [
+                      "Legal reasons for processing",
+                      "Lawful bases"
+                    ],
+                    "confusable": [
+                      "A3.1.1"
                     ]
                   },
                   {
@@ -17404,6 +17567,13 @@ const INLINE_UNITS = {
                       "Right to correct, erase or restrict, so wrong data is fixed and unwanted data removed",
                       "Right to object and to portability, so people can stop some uses and take their data elsewhere",
                       "Not subject to solely automated decisions, so a person can ask for a human to review the decision"
+                    ],
+                    "aka": [
+                      "GDPR rights",
+                      "Data subject rights"
+                    ],
+                    "confusable": [
+                      "A3.1.1"
                     ]
                   }
                 ]
@@ -17425,10 +17595,12 @@ const INLINE_UNITS = {
                     "examples": "Card entry; fingerprint scanners; CCTV; locked server cabinets.",
                     "examTip": "Group them: locks, card entry, biometrics, surveillance, training.",
                     "keyFacts": [
-                      "Locks, mechanical or electronic, stop unauthorised people entering rooms",
-                      "Card entry (NFC, RFID, QR, chip) controls and logs who goes where",
+                      "Locks can be mechanical, electronic or network-connected, so access can be changed and logged remotely",
+                      "Card entry (NFC, RFID, barcode/QR code, magnetic stripe or chip) controls and logs who goes where",
                       "Biometrics (fingerprint, iris, face, voice) can't be lent or lost like a card",
-                      "CCTV, guards and alarms deter intruders and provide evidence"
+                      "CCTV, guards and alarms deter intruders and provide evidence",
+                      "Alarms on buildings, restricted areas and devices, plus protected cabling and locked cabinets, stop tampering with equipment",
+                      "Staff training, so people challenge strangers and don't hold secure doors open"
                     ]
                   },
                   {
@@ -17441,7 +17613,18 @@ const INLINE_UNITS = {
                       "Types: full, differential and incremental, which trade backup speed against restore speed",
                       "On-site, off-site and cloud: off-site and cloud copies survive a fire or flood at the main site",
                       "RAID and archiving are not backups, because RAID copies deletions and corruption instantly",
-                      "Restore a file, an image or the whole system, depending on how much was lost"
+                      "Restore a file, an image or the whole system, depending on how much was lost",
+                      "Hot site: a ready copy of systems that can take over almost at once; warm site: equipment in place, but data must be loaded first",
+                      "Automated backups run on a schedule and are not forgotten; manual backups are flexible but easy to skip",
+                      "Archiving moves old data to long-term storage to free space, whereas a backup is a copy kept to restore from",
+                      "Data resilience means data stays available despite failures, e.g. through RAID, replication and backups"
+                    ],
+                    "aka": [
+                      "Backups",
+                      "Data backup"
+                    ],
+                    "confusable": [
+                      "C1.1.3"
                     ]
                   },
                   {
@@ -17455,6 +17638,10 @@ const INLINE_UNITS = {
                       "Heuristics spot suspicious behaviour, so new malware without a signature can still be caught",
                       "File integrity checks spot changed system files, which can be a sign of infection",
                       "Responses (warn, block, quarantine, delete) stop the threat spreading"
+                    ],
+                    "aka": [
+                      "Antivirus",
+                      "Antivirus software"
                     ]
                   },
                   {
@@ -17468,6 +17655,13 @@ const INLINE_UNITS = {
                       "Application-layer awareness lets it understand traffic from specific apps, so it can block risky ones",
                       "Inbound and outbound rules stop attacks coming in and data leaking out",
                       "Filtering by address blocks known malicious IP addresses"
+                    ],
+                    "aka": [
+                      "Firewall",
+                      "Firewalls"
+                    ],
+                    "confusable": [
+                      "A4.3"
                     ]
                   },
                   {
@@ -17480,7 +17674,21 @@ const INLINE_UNITS = {
                       "Single-factor uses one check, while multi-factor needs two or more, so a stolen password isn't enough",
                       "Factors are knowledge (password), possession (phone or token) and inherence (fingerprint)",
                       "Tokens (USB key, contactless card, code generator) prove the user has a physical item",
-                      "Certificate-based authentication proves a device or server is genuine with a certificate signed by a Certificate Authority (PKI)"
+                      "Certificate-based authentication proves a device or server is genuine with a certificate signed by a Certificate Authority (PKI)",
+                      "Kerberos authenticates users on Windows and Linux networks with time-limited tickets, so passwords aren't sent to every service",
+                      "Basic key exchange: client request, server response, the client authenticates the response, then the keys are exchanged",
+                      "Tokens can be connected (USB key, smartcard and reader), contactless (Bluetooth dongle) or disconnected (an app or bank device that makes codes)",
+                      "TLS (and older SSL) use server and client/device certificates issued through PKI by a CA; a self-signed certificate has no CA vouching for it",
+                      "Location (IP address, MAC address, GPS) and behaviour (how you sign or type) can be extra factors"
+                    ],
+                    "aka": [
+                      "User authentication",
+                      "Multi-factor authentication",
+                      "MFA"
+                    ],
+                    "confusable": [
+                      "A4.1.6",
+                      "B3.4.2-3"
                     ]
                   },
                   {
@@ -17494,6 +17702,9 @@ const INLINE_UNITS = {
                       "Role-based access is set by job role, so new staff get the right access automatically",
                       "Rule-based access applies rules to each user, e.g. only during working hours",
                       "Applies to apps, files and devices, so every resource is protected"
+                    ],
+                    "confusable": [
+                      "A4.1.5"
                     ]
                   },
                   {
@@ -17517,7 +17728,13 @@ const INLINE_UNITS = {
                       "GPS and tracking software help locate lost or stolen devices",
                       "Screen locks after time or failed logins, so an unattended device can't be used",
                       "Wipe after too many failed attempts, so a thief can't keep guessing the passcode",
-                      "Remote lock and wipe, so data on a lost device is protected even if it isn't found"
+                      "Remote lock and wipe, so data on a lost device is protected even if it isn't found",
+                      "Phone home: the device reports its location when it next connects, and tracking software logs where it has been"
+                    ],
+                    "aka": [
+                      "Device-based security",
+                      "Device security",
+                      "Finding lost devices"
                     ]
                   }
                 ]
@@ -17548,7 +17765,14 @@ const INLINE_UNITS = {
                       "Symmetric uses one secret key (e.g. AES), so it is fast, but the key must be shared securely",
                       "Asymmetric uses public and private keys (e.g. RSA), so no secret key has to be shared",
                       "Used in VPNs, HTTPS and TOR, so traffic can't be read as it crosses the internet",
-                      "End-to-end encryption in messaging means only sender and recipient can read messages"
+                      "End-to-end encryption in messaging means only sender and recipient can read messages",
+                      "Diffie-Hellman key exchange lets two parties agree a shared secret key over an open network without ever sending the key",
+                      "TOR (The Onion Router) wraps traffic in layers of encryption and passes it through relays, hiding who is talking to whom",
+                      "Digital certificates from certificate authorities prove a public key belongs to the real site, which is how HTTPS is trusted",
+                      "Encryption is built into smart, mobile and embedded devices, and secure message apps use end-to-end encryption"
+                    ],
+                    "confusable": [
+                      "A4.3"
                     ]
                   }
                 ]
@@ -17567,7 +17791,13 @@ const INLINE_UNITS = {
                       "MAC filtering and hiding the SSID add small obstacles, but both are easily bypassed by spoofing or scanning",
                       "Use WPA2/WPA3, so traffic is strongly encrypted",
                       "Attacks include Evil Twin, piggybacking and sniffing, which steal access or data",
-                      "Change defaults and use VPNs and firewalls, so known default passwords can't be used"
+                      "Change defaults and use VPNs and firewalls, so known default passwords can't be used",
+                      "Wi-Fi Protected Setup (WPS) joins devices with a button or PIN, but the PIN can be brute-forced, so it should be turned off",
+                      "Block and allow lists control which devices may connect, and unsecured access points let anyone piggyback on the network"
+                    ],
+                    "confusable": [
+                      "A4.2.2",
+                      "A4.1.4"
                     ]
                   },
                   {
@@ -17614,6 +17844,9 @@ const INLINE_UNITS = {
                       "WAN covers a large area, linking sites in different cities or countries",
                       "SAN is a network just for storage, and PAN links one person's devices nearby",
                       "The internet is the global WAN, so anything connected to it is exposed to attackers worldwide"
+                    ],
+                    "confusable": [
+                      "B1.1.3"
                     ]
                   },
                   {
@@ -17639,6 +17872,9 @@ const INLINE_UNITS = {
                       "Protocols and access points must be compatible, or some devices can't connect",
                       "Admin of channels and IP addresses prevents clashes and interference between devices",
                       "Signal strength and interference affect wireless reliability, so access points must be placed carefully"
+                    ],
+                    "confusable": [
+                      "B1.1.1"
                     ]
                   },
                   {
@@ -17680,7 +17916,10 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Physical topologies (star, extended star, hierarchical, mesh) decide how devices are cabled together",
                       "Logical topology (bus or ring) is how data actually travels, which can differ from the cabling",
-                      "In a star, one broken cable doesn't stop the network, because each device has its own link"
+                      "In a star, one broken cable doesn't stop the network, because each device has its own link",
+                      "Ad-hoc topology mixes wired and wireless links, e.g. for BYOD devices joining as needed, so it is flexible but hard to control",
+                      "Wireless mesh nodes relay traffic for each other, so there is no single point of failure, but every node must be secured",
+                      "Extended star and hierarchical topologies link several stars in layers, so segments can be secured separately"
                     ]
                   },
                   {
@@ -17728,6 +17967,10 @@ const INLINE_UNITS = {
                     "aka": [
                       "Cloud computing",
                       "Cloud security issues"
+                    ],
+                    "confusable": [
+                      "A2.1.8",
+                      "B1.4.3b"
                     ]
                   },
                   {
@@ -17740,7 +17983,13 @@ const INLINE_UNITS = {
                       "Company data on a private device can leak if the device is lost or shared with family",
                       "Enforcing password policy is harder on devices the organisation doesn't own",
                       "Keeping it patched depends on the owner, so devices may run with known flaws",
-                      "Wiping company data when no longer needed (e.g. when staff leave) stops data leaving with them"
+                      "Wiping company data when no longer needed (e.g. when staff leave) stops data leaving with them",
+                      "Organisational and personal apps share the device, so company data can leak into personal apps",
+                      "Tracing and auditing how data is used and moved is hard on a device the organisation doesn't control",
+                      "The owner's privacy matters too, so monitoring a personal device must be limited and agreed"
+                    ],
+                    "confusable": [
+                      "B1.4.3b"
                     ]
                   },
                   {
@@ -17753,7 +18002,16 @@ const INLINE_UNITS = {
                       "SDN gives central management and segmentation, so the whole network can be controlled from one place",
                       "SAN needs redundancy, access control and encryption, because it holds the organisation's key data",
                       "IoT has default passwords and no patches, so devices can be hijacked into botnets",
-                      "Remote working brings shared devices and home Wi-Fi, which are less secure than the office"
+                      "Remote working brings shared devices and home Wi-Fi, which are less secure than the office",
+                      "SDN also automates configuration and reduces hardware needs, because the network is controlled by software",
+                      "IoT low-power wireless such as Zigbee and Bluetooth 5 can form meshes, but is easy to intercept or interfere with and has range issues",
+                      "Networked cameras, smart hubs and TVs can be used to spy, and medical equipment, appliances, machinery and vehicles are now exposed",
+                      "Remote workers rely on third-party communication systems such as video calls, and on the cloud to store and share data"
+                    ],
+                    "confusable": [
+                      "B1.4.3a",
+                      "A2.1.8",
+                      "B1.4.2"
                     ]
                   }
                 ]
@@ -17777,7 +18035,8 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Mobile devices (phone, laptop, tablet, smartwatch) are easily lost, so they need encryption and remote wipe",
                       "Fixed devices (server, PC, printer, NAS) stay on site, so physical security protects them",
-                      "Multifunction devices combine several functions, so one compromised device exposes several services"
+                      "Multifunction devices combine several functions, so one compromised device exposes several services",
+                      "Mobile devices also include handheld consoles, smartwatches, fitness trackers, digital cameras and VR/AR headsets, which all connect and store data"
                     ]
                   },
                   {
@@ -17790,7 +18049,11 @@ const INLINE_UNITS = {
                       "Switch (managed or unmanaged) connects devices in a LAN; managed switches can be configured for security",
                       "Router and gateway connect different networks, deciding where traffic goes",
                       "Bridge, repeater and access point extend or join networks, including wireless access",
-                      "Modem (DSL, fibre, wireless) connects the network to the internet provider"
+                      "Modem (DSL, fibre, wireless) connects the network to the internet provider",
+                      "USB hubs can be active (with their own power supply) or passive (powered by the computer)"
+                    ],
+                    "confusable": [
+                      "B3.3"
                     ]
                   },
                   {
@@ -17802,7 +18065,8 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Cable (Ethernet, USB) is hard to intercept without physical access, so it is more secure",
                       "Wireless (Wi-Fi, Bluetooth, NFC, 5G) is convenient but signals can be picked up by attackers nearby",
-                      "Fibre is very fast and hard to tap, and Li-Fi uses light, so it doesn't pass through walls"
+                      "Fibre is very fast and hard to tap, and Li-Fi uses light, so it doesn't pass through walls",
+                      "USB and Bluetooth have current types and legacy requirements, so older devices may force older, less secure versions"
                     ]
                   }
                 ]
@@ -17822,6 +18086,9 @@ const INLINE_UNITS = {
                       "Can carry malware onto the network when plugged in",
                       "Media fails over time, so data on it can be lost",
                       "Encrypt and dispose of securely, so lost or thrown-away media can't be read"
+                    ],
+                    "aka": [
+                      "External media"
                     ]
                   },
                   {
@@ -17832,8 +18099,9 @@ const INLINE_UNITS = {
                     "examTip": "Monitoring tools help spot incidents: link to forensics.",
                     "keyFacts": [
                       "Configured through a GUI, CLI or web interface, so admin access must be protected",
-                      "Monitoring (performance, logs, vulnerability scans, packet sniffing) spots problems and attacks early",
-                      "Remote working and document tools let staff collaborate, but must be secured"
+                      "Monitoring tools (remote admin tools, performance monitor, events and logs viewer, vulnerability scanner, packet sniffer) spot problems and attacks early",
+                      "Remote working and document tools let staff collaborate, but must be secured",
+                      "Network applications include remote working tools, databases, document management and network discovery/mapping tools"
                     ]
                   }
                 ]
@@ -17870,7 +18138,12 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Hardware ports are physical sockets, while software ports are numbers that identify services, e.g. 443",
                       "Header, payload and trailer: addresses, the data itself, and an error check",
-                      "TCP is reliable because it checks delivery; UDP is fast but gives no guarantee, so it suits streaming"
+                      "TCP is reliable because it checks delivery; UDP is fast but gives no guarantee, so it suits streaming",
+                      "Switch ports are hardware ports; IP port numbers are software (virtual) ports",
+                      "Packet types: TCP and UDP segments carried inside IP packets"
+                    ],
+                    "confusable": [
+                      "A2.1.1"
                     ]
                   },
                   {
@@ -17882,8 +18155,14 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "NAT types (static, dynamic, PAT) let many private devices share public addresses, which hides them",
                       "IPv4 is running out of addresses, so IPv6 provides vastly more",
-                      "APIPA 169.254.x means DHCP failed, so the device can't reach the wider network",
-                      "127.0.0.1 is the loopback address, used to test the device's own network software"
+                      "APIPA (169.254.0.1 to 169.254.254.255) means DHCP failed, so the device gives itself an address and cannot reach the wider network",
+                      "127.0.0.1 is the loopback address, used to test the device's own network software",
+                      "IPv4 addresses are 32 bits, written as four numbers from 0 to 255 separated by dots, e.g. 192.168.1.10",
+                      "IPv6 addresses are 128 bits, written as eight groups of hexadecimal digits separated by colons, e.g. 2001:db8::1"
+                    ],
+                    "aka": [
+                      "NAT",
+                      "Network Address Translation"
                     ]
                   }
                 ]
@@ -17902,7 +18181,14 @@ const INLINE_UNITS = {
                       "Limits access to devices and data, so users only reach their own segment",
                       "Stops attackers moving sideways from one compromised device to the rest of the network",
                       "Smaller attack surface, because each segment exposes less",
-                      "Easier to contain damage, because an infected segment can be cut off"
+                      "Easier to contain damage, because an infected segment can be cut off",
+                      "Domains form a hierarchy of domains and sub-domains, so policies set at the top apply to everything below",
+                      "Trust relationships let users in one domain use resources in another, so they must be granted carefully",
+                      "Access control is applied to each domain or segment, so permissions match who needs what"
+                    ],
+                    "aka": [
+                      "Segmentation",
+                      "Network segmentation"
                     ]
                   },
                   {
@@ -17915,6 +18201,10 @@ const INLINE_UNITS = {
                       "Server, router and switch form the core, so they must be configured and locked down securely",
                       "Wireless access point lets devices join the network, so it needs strong encryption",
                       "Firewall, bridge and gateway control and join traffic between networks"
+                    ],
+                    "confusable": [
+                      "B2.1.2",
+                      "A2.3"
                     ]
                   }
                 ]
@@ -17930,9 +18220,13 @@ const INLINE_UNITS = {
                     "examples": "www.example.com → its IP address.",
                     "examTip": "DNS can be attacked by spoofing or poisoning.",
                     "keyFacts": [
-                      "Turns names into IP addresses (and back), so users can type names, not numbers",
+                      "Resolution: check the cache, then a resolver asks a root server, the top-level domain server (e.g. .com), then the authoritative server for the IP",
                       "Results are cached, so lookups are faster, but a poisoned cache sends users to fake sites",
-                      "Supports IPv6, so it works with the newer, larger address system"
+                      "IPv6 DNS returns 128-bit addresses (AAAA records), so it works with the newer, larger address system",
+                      "Reverse DNS looks up the name for an IP address, e.g. to check where suspicious traffic comes from"
+                    ],
+                    "confusable": [
+                      "A1.2.4"
                     ]
                   },
                   {
@@ -17942,9 +18236,16 @@ const INLINE_UNITS = {
                     "examples": "Active Directory accounts; single sign-on.",
                     "examTip": "Types: single-factor, two-factor, multi-factor, SSO.",
                     "keyFacts": [
-                      "Active Directory and OpenLDAP store user accounts centrally, so access is managed in one place",
-                      "Single-factor, 2FA, MFA and SSO, where SSO means one login gives access to many systems",
+                      "Directory services (Active Directory, Open Directory, OpenLDAP) store accounts centrally for identity and access management",
+                      "Authentication types: single-factor, two-factor (TFA), multi-factor (MFA) and single sign-on (SSO), where one login opens many systems",
                       "PAP sends passwords in plain text; CHAP uses a challenge-response so the password isn't sent; EAP is a framework for stronger methods such as certificates"
+                    ],
+                    "aka": [
+                      "Directory services",
+                      "Authentication services"
+                    ],
+                    "confusable": [
+                      "A4.1.5"
                     ]
                   },
                   {
@@ -17955,9 +18256,14 @@ const INLINE_UNITS = {
                     "examTip": "DHCP has no built-in security, so a rogue DHCP server can be set up.",
                     "keyFacts": [
                       "Assigns IP, gateway and lease automatically, so devices join the network without manual set-up",
-                      "Config sets the address range, lease time and reservations, so key devices keep fixed addresses",
+                      "Config sets the address range, lease information, reservations (static addresses) and the server address, so key devices keep fixed addresses",
                       "No built-in security, so any device can request an address",
-                      "Open to spoofing: a rogue DHCP server can send traffic through an attacker"
+                      "Open to spoofing: a rogue DHCP server can send traffic through an attacker",
+                      "Allocation process: Discover, Offer, Request, Acknowledge (DORA), after which the client uses the address for its lease",
+                      "Dynamic allocation leases an address for a set time; automatic allocation gives a device a permanent address from the pool"
+                    ],
+                    "aka": [
+                      "Dynamic Host Configuration Protocol"
                     ]
                   },
                   {
@@ -17969,7 +18275,15 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Static routing is set by hand and dynamic routing adapts automatically to changes and failures",
                       "BGP routes traffic across the internet between large networks",
-                      "Remote access via VPN, so off-site users connect over an encrypted tunnel"
+                      "Remote access via VPN, so off-site users connect over an encrypted tunnel",
+                      "Routers keep routing tables listing each destination network and the next hop to reach it",
+                      "Interior Gateway Protocols route within one organisation; Exterior Gateway Protocols such as BGP route between networks",
+                      "Remote access can be by dial-up over telephone lines or by VPN over the internet",
+                      "A handshake between client and host/server sets up and authenticates the link before devices, files, desktops or apps can be used"
+                    ],
+                    "aka": [
+                      "Routing",
+                      "Remote access services"
                     ]
                   }
                 ]
@@ -17999,7 +18313,10 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Web uses HTTP/HTTPS, and only HTTPS encrypts the traffic",
                       "Mail (SMTP, POP, MIME) is unencrypted by default, so emails can be read if intercepted",
-                      "Email, VoIP, SMS and video calls all need securing, because they carry sensitive conversations"
+                      "Email, VoIP, SMS and video calls all need securing, because they carry sensitive conversations",
+                      "Web services use HTTP/HTTPS and XML messages, so apps on any OS or programming language can share data and functions",
+                      "To deliver mail, the sending server looks up the recipient domain's MX record in DNS to find the destination mail server",
+                      "Communications also include social networking, online collaboration tools and Communication as a Service (CaaS)"
                     ]
                   }
                 ]
@@ -18032,6 +18349,11 @@ const INLINE_UNITS = {
                       "Plan-Do-Check-Act loop from ISO 27001, so security keeps improving rather than standing still",
                       "Security as a repeating cycle, because threats change and the policy must keep up",
                       "Covers internet use, passwords, staff duties and training, so every area has clear rules"
+                    ],
+                    "confusable": [
+                      "C1.1.1b",
+                      "C1.1.1c",
+                      "C1.1.1d"
                     ]
                   },
                   {
@@ -18045,6 +18367,13 @@ const INLINE_UNITS = {
                       "Rules on sending confidential information, so data isn't leaked by email",
                       "No copyrighted or risky downloads, which avoids malware and legal action",
                       "The organisation may scan traffic and keep emails, so staff know they can be monitored"
+                    ],
+                    "aka": [
+                      "Acceptable use policy",
+                      "AUP"
+                    ],
+                    "confusable": [
+                      "C1.1.1a"
                     ]
                   },
                   {
@@ -18058,6 +18387,14 @@ const INLINE_UNITS = {
                       "A deny list of common passwords stops easily guessed choices like 'Password1'",
                       "Log attempts and lock out, so brute-force attacks are stopped and noticed",
                       "Use technology (e.g. MFA, password managers) to rely less on passwords alone"
+                    ],
+                    "aka": [
+                      "Password policy",
+                      "Password procedures"
+                    ],
+                    "confusable": [
+                      "A2.1.2",
+                      "C1.1.1a"
                     ]
                   },
                   {
@@ -18071,6 +18408,13 @@ const INLINE_UNITS = {
                       "Training is ongoing and flexible, so it fits around work and keeps up with threats",
                       "Incentives, not punishment, so staff report mistakes instead of hiding them",
                       "Refreshed for new threats, because attackers keep changing their methods"
+                    ],
+                    "aka": [
+                      "Staff security training",
+                      "Security training"
+                    ],
+                    "confusable": [
+                      "C1.1.1a"
                     ]
                   },
                   {
@@ -18096,7 +18440,12 @@ const INLINE_UNITS = {
                       "Sets which data, method and type (full, incremental, differential), so everything important is covered",
                       "Sets how often and where copies are stored, so recent data survives a site disaster",
                       "Names who is responsible, so backups aren't skipped or forgotten",
-                      "Test backups regularly, so they are known to restore when needed"
+                      "Test backups regularly, so they are known to restore when needed",
+                      "Meets legal and regulatory compliance, e.g. how long records must be kept and protected",
+                      "Sets out emergency and recovery procedures, so staff know who restores what, and in what order"
+                    ],
+                    "confusable": [
+                      "A4.1.2"
                     ]
                   },
                   {
@@ -18110,6 +18459,9 @@ const INLINE_UNITS = {
                       "Follow GDPR principles and rights, so personal data is handled lawfully",
                       "Train staff, so everyone knows how to handle personal data correctly",
                       "Applies to contractors too, because they may also handle the organisation's data"
+                    ],
+                    "confusable": [
+                      "A3.1.1"
                     ]
                   },
                   {
@@ -18122,7 +18474,14 @@ const INLINE_UNITS = {
                       "Contacts list (response lead, IT, management, legal, PR, HR, insurance), so the right people act fast",
                       "Triage and escalation rate the incident's severity, so serious ones reach senior staff quickly",
                       "Contain, mitigate, recover: stop the spread, reduce the damage, then restore normal service",
-                      "Review, report and close, so lessons are learned and the plan is improved"
+                      "Review, report and close, so lessons are learned and the plan is improved",
+                      "Communications: a contact phone number plus a backup, and a conference call facility, in case normal systems are down"
+                    ],
+                    "aka": [
+                      "Incident response policy"
+                    ],
+                    "confusable": [
+                      "C1.1.6"
                     ]
                   },
                   {
@@ -18135,7 +18494,11 @@ const INLINE_UNITS = {
                       "Clear purpose and scope, so everyone knows what the plan covers",
                       "Triage lists possible events and rates their severity, so the response matches the disaster",
                       "Choose which plan to activate, so staff follow the right steps for that event",
-                      "Clear roles and contacts, so no time is wasted working out who does what"
+                      "Clear roles and contacts, so no time is wasted working out who does what",
+                      "Sets monitoring and reporting requirements, so progress is tracked and managers kept informed until recovery is complete"
+                    ],
+                    "confusable": [
+                      "C1.1.5"
                     ]
                   },
                   {
@@ -18148,7 +18511,9 @@ const INLINE_UNITS = {
                       "Who authorises and who is accountable, so outside services aren't taken on without approval",
                       "Cloud: what's protected and how data protection is met, so GDPR still applies to data held by others",
                       "Vendors, licences and support agreements are recorded, so the organisation knows what it relies on",
-                      "SLAs set response and fix times, so the provider can be held to account if service fails"
+                      "SLAs set response and fix times, so the provider can be held to account if service fails",
+                      "Support terms: service time/availability, response time (until support starts), time to fix, and escalation procedures",
+                      "Cloud: acceptable use rules; software: licensing and support; hardware: maintenance and service agreements"
                     ]
                   }
                 ]
@@ -18181,7 +18546,14 @@ const INLINE_UNITS = {
                       "Collect passwords, chargers and cables, so the device can be accessed and kept powered",
                       "Keep its power state if possible, because turning it off loses data held in RAM",
                       "Isolate it with airplane mode or a Faraday bag, so it can't be remotely wiped or altered",
-                      "Package it and record chain of custody, so the evidence is admissible in court"
+                      "Package it and record chain of custody, so the evidence is admissible in court",
+                      "Establish legal permission before seizing, so the evidence is not ruled inadmissible",
+                      "If it may be communicating: photograph the screen, then turn it off or remove the battery/power, use airplane mode, disable wireless or use a Faraday bag",
+                      "Plan ahead for a range of devices and scenarios, so the right bags, cables and tools are ready"
+                    ],
+                    "aka": [
+                      "Confiscation",
+                      "Seizing devices"
                     ]
                   },
                   {
@@ -18194,7 +18566,15 @@ const INLINE_UNITS = {
                       "Take an exact (bit-for-bit) image, so analysis never touches the original evidence",
                       "Use forensic tools, which are tested and accepted in court",
                       "Review files, logs and user activity to build a timeline of what happened",
-                      "Look for malware activity, to find out how the attacker got in and what they did"
+                      "Look for malware activity, to find out how the attacker got in and what they did",
+                      "Malware analysis and alerts show what the malicious code did and when"
+                    ],
+                    "aka": [
+                      "Forensic imaging"
+                    ],
+                    "confusable": [
+                      "D2.1.1",
+                      "D2.1.3"
                     ]
                   },
                   {
@@ -18206,7 +18586,12 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Data keeps changing while the system runs, so evidence can be overwritten as you collect it",
                       "Risk of corrupting data, because the investigator's actions alter the live system",
-                      "RAM and remote data are hard to capture, but may hold vital evidence such as encryption keys"
+                      "RAM and remote data are hard to capture, but may hold vital evidence such as encryption keys",
+                      "Recovering corrupted data and preventing further corruption is harder on a running system",
+                      "Temporary files can be lost if the system is shut down or keeps running, so they must be captured early"
+                    ],
+                    "aka": [
+                      "Live forensics"
                     ]
                   },
                   {
@@ -18257,7 +18642,19 @@ const INLINE_UNITS = {
                       "Keep a clean original for comparison, so changes made by an attacker can be spotted",
                       "Hash copies to prove they're unchanged, because matching hashes show nothing was altered",
                       "Capture disk, files and memory, so no evidence is missed",
-                      "Include deleted and temporary files, which often hold evidence the attacker tried to hide"
+                      "Include deleted and temporary files, which often hold evidence the attacker tried to hide",
+                      "Whole disk/machine images can be made with or without a \"boot\" facility, i.e. a copy that can be started up",
+                      "Snapshots can include memory (RAM), BIOS, memory cards and SIM cards, virtual discs and machines, and process output",
+                      "Network information such as open ports, IP addresses and user logins shows who was connected and how",
+                      "System-generated data: System Volume Information, hibernation files, shadow copies, crash dumps, page files and sync files"
+                    ],
+                    "aka": [
+                      "System snapshots",
+                      "Snapshots"
+                    ],
+                    "confusable": [
+                      "D1.1.1b",
+                      "D2.1.3"
                     ]
                   },
                   {
@@ -18271,6 +18668,9 @@ const INLINE_UNITS = {
                       "Collected by a competent person, so the methods can stand up in court",
                       "Chain of custody for every action, showing who had the evidence at all times",
                       "Record who made each decision, so every step can be explained later"
+                    ],
+                    "confusable": [
+                      "D2.1.3"
                     ]
                   },
                   {
@@ -18283,6 +18683,11 @@ const INLINE_UNITS = {
                       "Record every action from seizure, so any change can be explained",
                       "Altered data may be inadmissible, because the court can't trust it",
                       "Work from copies, not the original, so the original evidence stays untouched"
+                    ],
+                    "confusable": [
+                      "D2.1.2",
+                      "D1.1.1b",
+                      "D2.1.1"
                     ]
                   },
                   {
@@ -18294,7 +18699,15 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Photos, video and time-stamped screenshots show exactly what was found and when",
                       "Know your tools' error rates, so you can judge how far to trust their results",
-                      "Manually review positives, so innocent files aren't wrongly flagged as evidence"
+                      "Manually review positives, so innocent files aren't wrongly flagged as evidence",
+                      "Date-time stamps and metadata show when each file was created, changed or accessed",
+                      "Define file signatures and search criteria first, so tools look for the right evidence",
+                      "Feed false positives back to improve the detection method, and further check positives that pass the filter",
+                      "High false-positive rates cause alert fatigue, so real alerts get ignored"
+                    ],
+                    "aka": [
+                      "Visual evidence",
+                      "False positives"
                     ]
                   }
                 ]
@@ -18327,6 +18740,9 @@ const INLINE_UNITS = {
                       "Unusual logins and DNS requests suggest stolen accounts or malware contacting its controller",
                       "Spikes in file reads and odd ports can mean data is being copied out",
                       "Suspicious file changes can mean malware has altered system files"
+                    ],
+                    "aka": [
+                      "Indicators of compromise"
                     ]
                   },
                   {
@@ -18334,12 +18750,18 @@ const INLINE_UNITS = {
                     "term": "Writing Security Reports",
                     "definition": "A structured report on the incident with recommendations to stop it happening again.",
                     "examples": "A report analysing what went wrong and recommending policy and training changes.",
-                    "examTip": "Structure: title, contents, intro, headings, conclusions, citations.",
+                    "examTip": "Structure: title, contents, intro, headings, bullets/numbering, conclusions, footnotes, citations.",
                     "keyFacts": [
                       "Clear structure, so managers can quickly find what happened and what to do",
                       "Explain what went wrong and why detection was slow, so the same gaps aren't left open",
                       "Recommend improved policies, so procedures stop it happening again",
-                      "Improve physical, software, hardware and training measures, so every weak area is addressed"
+                      "Improve physical, software, hardware and training measures, so every weak area is addressed",
+                      "Incident analysis covers errors or omissions in procedures and preventative measures, unforeseen problems, delays in detection or alerting, and remedial actions",
+                      "Structure: title, contents, introduction, headings and sub-headings, consistent bullets and numbering, conclusions, footnotes and citations"
+                    ],
+                    "aka": [
+                      "Security report",
+                      "Security reports"
                     ]
                   }
                 ]
@@ -20687,6 +21109,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Insiders can damage systems on purpose or by mistake, including theft and installing unauthorised software."
+        },
+        {
+          "q": "A member of staff installs an unapproved screen-recording tool so their activity isn't picked up by the company's monitoring. Which internal threat is this?",
+          "options": [
+            "Employee sabotage (unauthorised software)",
+            "Accidental or deliberate damage",
+            "Weak security measures and unsafe practices",
+            "Accidental disclosure of credentials"
+          ],
+          "answer": 0,
+          "why": "Using unauthorised software to avoid or interfere with monitoring and auditing is part of employee sabotage (A1.1.1)."
+        },
+        {
+          "q": "An employee installs an unlicensed tool that clashes with the accounts software and slows the whole network. Apart from the legal risk, what problem does the spec link to this?",
+          "options": [
+            "Compatibility issues and interference with the network",
+            "Loss of intellectual property to a rival",
+            "A window of exploitation before a patch",
+            "Poor reviews on social media"
+          ],
+          "answer": 0,
+          "why": "Unauthorised software can cause compatibility problems and interfere with the running of the network or other software."
         }
       ],
       "A1.1.2": [
@@ -20726,6 +21170,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Data or logins exposed through human error, not a deliberate attack."
+        },
+        {
+          "q": "Staff at a clinic were never shown how to send patient files securely, so one emails a file to the wrong address. Which human factor caused this accidental disclosure?",
+          "options": [
+            "Poor training",
+            "Terrorism",
+            "Unauthorised software",
+            "Forced entry"
+          ],
+          "answer": 0,
+          "why": "Accidental loss or disclosure is usually caused by human factors: negligence, poor training or not following procedures."
         }
       ],
       "A1.2.1a": [
@@ -20739,6 +21194,39 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "A virus attaches to a file and copies itself when the file is run."
+        },
+        {
+          "q": "Malware hides in the start-up code of a disk, so it loads before the operating system and its antivirus. Which type of virus is this?",
+          "options": [
+            "Boot sector virus",
+            "Macro virus",
+            "Web script virus",
+            "Polymorphic virus"
+          ],
+          "answer": 0,
+          "why": "A boot sector virus infects the code a disk runs at start-up, so it runs before the OS."
+        },
+        {
+          "q": "A download that pretends to be a free PDF converter secretly opens a backdoor for an attacker, but it does not copy itself to other machines. What is it?",
+          "options": [
+            "Trojan",
+            "Worm",
+            "Boot sector virus",
+            "Web script virus"
+          ],
+          "answer": 0,
+          "why": "A trojan disguises itself as useful software so the user installs it. Unlike a worm, it does not replicate."
+        },
+        {
+          "q": "After a user installs a free toolbar, their home page and search engine keep changing to a site full of adverts. Which type of malware is this?",
+          "options": [
+            "Browser hijacker",
+            "Keylogger",
+            "Boot sector virus",
+            "Encryptor"
+          ],
+          "answer": 0,
+          "why": "A browser hijacker changes browser settings to send users to sites the attacker chooses."
         }
       ],
       "A1.2.1b": [
@@ -20752,6 +21240,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Spyware secretly collects information about a user and sends it to a third party."
+        },
+        {
+          "q": "A marketing email contains a tiny invisible image that tells the sender when and where the email was opened. What is this?",
+          "options": [
+            "A web beacon",
+            "A macro virus",
+            "Scareware",
+            "A rootkit"
+          ],
+          "answer": 0,
+          "why": "Web beacons (and tracking cookies) are listed under spyware: they quietly report on the user's activity."
         }
       ],
       "A1.2.1c": [
@@ -20765,6 +21264,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Adware displays or downloads adverts, from legitimate to deceptive."
+        },
+        {
+          "q": "Extra software is installed alongside a free video player without the user really noticing, and adds an unwanted toolbar. What is this called?",
+          "options": [
+            "Potentially unwanted program (PUP)",
+            "Rootkit hiding in the OS",
+            "Keylogger recording keystrokes",
+            "Encryptor scrambling files"
+          ],
+          "answer": 0,
+          "why": "A PUP is a form of adware that arrives bundled with other software, often without clear consent."
         }
       ],
       "A1.2.1d": [
@@ -20778,6 +21288,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Ransomware locks or encrypts data and demands payment."
+        },
+        {
+          "q": "A pop-up claims the PC has 37 viruses and demands £49.99 for a 'cleaner'. No files have been encrypted and the screen still works. Which type of ransomware is this?",
+          "options": [
+            "Scareware",
+            "Encryptor",
+            "Locker",
+            "Leakware"
+          ],
+          "answer": 0,
+          "why": "Scareware frightens users with fake warnings into paying. Encryptors scramble files and lockers lock the screen."
+        },
+        {
+          "q": "Criminals copy a firm's customer data, then threaten to publish it unless paid, even though the firm can restore from backups. Which type of ransomware is this?",
+          "options": [
+            "Leakware (doxware)",
+            "Encryptor",
+            "Scareware",
+            "Screen locker"
+          ],
+          "answer": 0,
+          "why": "Leakware threatens to publish stolen data, so backups alone don't remove the pressure to pay."
         }
       ],
       "A1.2.1e": [
@@ -20804,6 +21336,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Hacking is gaining unauthorised access to systems or data."
+        },
+        {
+          "q": "Criminals break into a shop's web server and change the prices shown on its public product pages. Which kind of data tampering is this?",
+          "options": [
+            "Front-end tampering",
+            "Back-end tampering",
+            "Data poisoning",
+            "DNS spoofing"
+          ],
+          "answer": 0,
+          "why": "Front-end tampering changes web pages and other public-facing displays; back-end tampering changes databases."
+        },
+        {
+          "q": "A state-backed group breaks into another country's government networks to spy on them and disrupt services. What is this called?",
+          "options": [
+            "Cyberwarfare",
+            "Browser hijack",
+            "Scareware",
+            "Pretexting"
+          ],
+          "answer": 0,
+          "why": "Cyberwarfare is hacking by governments against other states' systems."
         }
       ],
       "A1.2.3": [
@@ -20817,6 +21371,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Sabotage is deliberately damaging or corrupting data, systems or infrastructure."
+        },
+        {
+          "q": "A rival posts an AI-generated video that falsely shows a company's chief executive making offensive remarks. Which form of sabotage is this?",
+          "options": [
+            "A fake made using AI",
+            "Data poisoning",
+            "Data destruction",
+            "Hijacking machinery"
+          ],
+          "answer": 0,
+          "why": "The spec lists fakes (images, video, audio, documents) made with traditional software or AI as sabotage."
+        },
+        {
+          "q": "Attackers take control of a water company's treatment controls and change the chemical levels. What is this?",
+          "options": [
+            "Hijacking critical infrastructure",
+            "Data theft from a database",
+            "Deceptive adware installation",
+            "Shoulder surfing at a terminal"
+          ],
+          "answer": 0,
+          "why": "Damage to or hijacking of industrial processes and critical infrastructure is a form of sabotage."
         }
       ],
       "A1.2.4": [
@@ -20830,6 +21406,50 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Social engineering tricks people, rather than technology, into giving away secure information."
+        },
+        {
+          "q": "Staff receive a text message, apparently from their bank, with a link to 'confirm' their account details. What is this attack?",
+          "options": [
+            "Smishing",
+            "Vishing",
+            "Whaling",
+            "Pretexting"
+          ],
+          "answer": 0,
+          "why": "Smishing is phishing by SMS text. Vishing uses phone calls."
+        },
+        {
+          "q": "A finance director receives a carefully researched email, apparently from the company chair, asking for an urgent payment. What is this attack?",
+          "options": [
+            "Whaling",
+            "Smishing",
+            "Vishing",
+            "DNS spoofing"
+          ],
+          "answer": 0,
+          "why": "Whaling is spear phishing aimed at senior staff, who have authority over money and data."
+        },
+        {
+          "q": "An attacker studies one HR officer's social media, then emails her a fake CV that mentions her recent conference talk. What is this?",
+          "options": [
+            "Spear phishing",
+            "Whaling",
+            "Smishing",
+            "DNS spoofing"
+          ],
+          "answer": 0,
+          "why": "Spear phishing targets one person using research to make the message convincing. She is not a senior executive, so it isn't whaling."
+        },
+        {
+          "q": "Users type their bank's correct web address but land on a lookalike site, because a DNS server returned a fake IP address. Which technique is this?",
+          "options": [
+            "DNS spoofing",
+            "Vishing",
+            "Whaling",
+            "Tailgating"
+          ],
+          "answer": 0,
+          "why": "DNS spoofing gives a false IP address for a real domain, sending users to the attacker's site."
         }
       ],
       "A1.2.5": [
@@ -20843,6 +21463,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Physical threats involve getting into secure areas, e.g. tailgating or shoulder surfing."
+        },
+        {
+          "q": "Criminals threaten a cleaner until they agree to let them into the server room at night. Which physical threat is this?",
+          "options": [
+            "Coercion",
+            "Tailgating",
+            "Shoulder surfing",
+            "Forced entry"
+          ],
+          "answer": 0,
+          "why": "Coercion means pressuring or threatening someone into giving access to a secure area."
+        },
+        {
+          "q": "A self-service kiosk in a library has an exposed USB port that anyone can plug a device into. Which physical threat does the spec call this?",
+          "options": [
+            "Device or interface in a public area",
+            "Tailgating into a secure area",
+            "Coercion of a member of staff",
+            "Forced entry to the building"
+          ],
+          "answer": 0,
+          "why": "Devices and interfaces installed in public areas give unauthorised access to devices without breaking in."
         }
       ],
       "A1.3.1": [
@@ -20869,6 +21511,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Financial loss is the money an incident costs: lost income, compensation and legal costs."
+        },
+        {
+          "q": "After a breach, a bank pays for two years of identity protection for every affected customer. Which part of financial loss is this?",
+          "options": [
+            "Compensation",
+            "Loss of profits",
+            "Increased insurance costs",
+            "Fines"
+          ],
+          "answer": 0,
+          "why": "Costs of remedial actions such as identity protection are compensation paid to customers."
+        },
+        {
+          "q": "A company has to pay staff time and costs to meet a regulator's statutory investigation into a breach. Which kind of financial loss is this?",
+          "options": [
+            "Legal liability",
+            "Compensation",
+            "Cash flow problems",
+            "Discounts to regain customers"
+          ],
+          "answer": 0,
+          "why": "Legal liability includes fines, penalty payments, legal fees and the cost of statutory requirements in investigations."
         }
       ],
       "A1.3.3": [
@@ -20947,6 +21611,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Network vulnerabilities include open firewall ports and external storage."
+        },
+        {
+          "q": "Port 80 is used by HTTP. Which category of firewall port is it?",
+          "options": [
+            "Well-known (assigned)",
+            "Registered",
+            "Dynamic/private",
+            "Temporary"
+          ],
+          "answer": 0,
+          "why": "Well-known (assigned) ports, such as 80 for HTTP, are reserved for common services."
+        },
+        {
+          "q": "Which list contains only external storage devices named in the spec?",
+          "options": [
+            "USB drive, SD card, SSD and magnetic tape",
+            "Router, switch and access point",
+            "RAID, NAS and SAN",
+            "Firewall, gateway and bridge"
+          ],
+          "answer": 0,
+          "why": "External storage covers USB/flash drives, SD cards, external hard drives, SSDs, and optical disk and tape used for backups."
         }
       ],
       "A2.1.2": [
@@ -20960,6 +21646,39 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Organisational vulnerabilities come from how permissions, passwords and accounts are managed."
+        },
+        {
+          "q": "A policy stops staff changing a new password straight back to their old one. Which rule does this?",
+          "options": [
+            "Minimum password age",
+            "Maximum password length",
+            "Character restrictions",
+            "Lockout of inactive accounts"
+          ],
+          "answer": 0,
+          "why": "A minimum password age means a password must be kept for a set time before it can be changed again."
+        },
+        {
+          "q": "An app stores all of a user's passwords, syncs them between phone and laptop, and creates long random ones. What is it?",
+          "options": [
+            "A password manager",
+            "Browser auto-fill",
+            "A deny list",
+            "An account lockout"
+          ],
+          "answer": 0,
+          "why": "Password managers can be on one device, synchronised or cloud based, and can generate passwords."
+        },
+        {
+          "q": "Why is letting a shared office PC's browser auto-fill logins riskier than using a locked password manager?",
+          "options": [
+            "Anyone using the browser can log in as the user",
+            "Browsers can't store long passwords",
+            "It switches off the firewall",
+            "It breaks the minimum length rule"
+          ],
+          "answer": 0,
+          "why": "Browser auto-fill works for whoever is at the keyboard, while dedicated software needs its own unlock."
         }
       ],
       "A2.1.3": [
@@ -20973,6 +21692,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Software vulnerabilities come from untrustworthy, outdated or badly made software."
+        },
+        {
+          "q": "A download site's installer adds a hidden cryptocurrency miner alongside the program the user wanted. Which software vulnerability is this?",
+          "options": [
+            "A malicious/deceptive installer",
+            "A zero-day exploit",
+            "Missing security patches",
+            "An SQL injection attack"
+          ],
+          "answer": 0,
+          "why": "Malicious or deceptive installers bundle malware or unwanted software with the program."
+        },
+        {
+          "q": "A company's customer database can be reached from the internet using only the default login. Which software vulnerability is this?",
+          "options": [
+            "Poorly protected internet-facing data",
+            "A deceptive installer",
+            "An illegal copy with no updates",
+            "A zero-day exploit"
+          ],
+          "answer": 0,
+          "why": "The spec lists poor or no protection on internet-facing data systems under data storage and processing software."
         }
       ],
       "A2.1.4": [
@@ -21038,6 +21779,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Cloud services and IoT devices bring their own risks, such as default passwords and misconfiguration."
+        },
+        {
+          "q": "Files travel from the office to a cloud service across the internet. Which extra risk does the spec link to this?",
+          "options": [
+            "Interception, theft or tampering in transit",
+            "Default passwords on IoT devices",
+            "Smart speakers always listening",
+            "Deployment by non-IT staff"
+          ],
+          "answer": 0,
+          "why": "Cloud data moves outside the organisation's network, so it can be intercepted, stolen or tampered with."
+        },
+        {
+          "q": "A smart thermostat on the office network can't be seen or controlled by the company's network security tools. Which IoT issue is this?",
+          "options": [
+            "Poor compatibility with network security",
+            "Weak encryption on transmissions",
+            "Default passwords",
+            "Third-party cloud access"
+          ],
+          "answer": 0,
+          "why": "IoT devices may have poor or no compatibility with network security systems."
         }
       ],
       "A2.2": [
@@ -21064,6 +21827,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "An attack vector is the route an attacker uses to reach a system."
+        },
+        {
+          "q": "Which list contains only wireless attack vectors from the spec?",
+          "options": [
+            "Bluetooth, satellite link, infra-red and RFID",
+            "Router, switch and access point",
+            "Copper cable, fibre and modem",
+            "USB drive, SD card and SSD"
+          ],
+          "answer": 0,
+          "why": "Wireless vectors: Wi-Fi, Bluetooth, cellular, satellite link, infra-red, NFC and RFID."
+        },
+        {
+          "q": "An attacker targets a company's fibre router-modem from the internet. Which group of attack vectors is this device in?",
+          "options": [
+            "Internet connection devices",
+            "Wireless vectors (NFC/RFID)",
+            "External storage devices",
+            "Assessment tools"
+          ],
+          "answer": 0,
+          "why": "Modems, router-modems, wireless routers and 5G routers are internet connection devices (A2.3.2)."
         }
       ],
       "A2.4": [
@@ -21077,6 +21862,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Vulnerability assessment tools such as port scanners find weaknesses first."
+        },
+        {
+          "q": "Software regularly scans a company's systems for known weaknesses and tracks each one until it is patched. Which tool is this?",
+          "options": [
+            "Vulnerability management software",
+            "Website vulnerability scanner",
+            "Registry checker",
+            "Network mapper"
+          ],
+          "answer": 0,
+          "why": "Vulnerability detection and management software finds known weaknesses and tracks them to a fix."
+        },
+        {
+          "q": "IT sends staff a harmless fake phishing email to see who clicks the link. Which assessment method is this?",
+          "options": [
+            "Assessing user vulnerabilities",
+            "Port scanning",
+            "Registry checking",
+            "Website vulnerability scanning"
+          ],
+          "answer": 0,
+          "why": "Assessing user vulnerabilities tests people, not just systems, and shows who needs training."
         }
       ],
       "A2.5": [
@@ -21142,6 +21949,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "The CMA makes unauthorised access to, and modification of, computer material a crime."
+        },
+        {
+          "q": "Under the Computer Misuse Act, what responsibility does the spec give organisations?",
+          "options": [
+            "Take due care to meet their GDPR security duties",
+            "Report every virus to the police",
+            "Appoint a Data Protection Officer",
+            "Encrypt every email they send"
+          ],
+          "answer": 0,
+          "why": "Organisations must exercise due care to comply with their security obligations under GDPR."
         }
       ],
       "A3.3.1a": [
@@ -21194,6 +22012,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Physical measures protect equipment, sites and restricted areas."
+        },
+        {
+          "q": "A data centre's door locks can be changed and checked from the security office across the network. What kind of lock is this?",
+          "options": [
+            "Network-connected lock",
+            "Mechanical lock",
+            "Magnetic stripe card",
+            "Biometric scanner"
+          ],
+          "answer": 0,
+          "why": "Site locks can be mechanical, electronic or network connected."
+        },
+        {
+          "q": "Which of these is a physical measure that protects the network itself rather than the building?",
+          "options": [
+            "Protected cabling and cabinets",
+            "Role-based access control",
+            "Heuristic scanning",
+            "Diffie-Hellman key exchange"
+          ],
+          "answer": 0,
+          "why": "Protected cabling and locked cabinets stop people tapping or unplugging network equipment."
         }
       ],
       "A4.1.2": [
@@ -21207,6 +22047,39 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Backups let data be restored after loss, corruption or attack."
+        },
+        {
+          "q": "After a fire, a company switches to a second site already running up-to-date copies of its systems, and is working again within minutes. What is this?",
+          "options": [
+            "A hot site",
+            "A warm site",
+            "An archive",
+            "A differential backup"
+          ],
+          "answer": 0,
+          "why": "A hot site can take over almost at once. A warm site has equipment but data must be loaded first."
+        },
+        {
+          "q": "A standby site has servers and network kit installed, but the latest data must be restored onto them before work can resume. What is this?",
+          "options": [
+            "A warm site",
+            "A hot site",
+            "RAID mirroring",
+            "An archive"
+          ],
+          "answer": 0,
+          "why": "A warm site is partly ready: hardware is in place, but systems and data must be brought up to date."
+        },
+        {
+          "q": "Old project files that are rarely needed are moved off the main server to long-term storage to free space. What is this?",
+          "options": [
+            "Archiving",
+            "Incremental backup",
+            "RAID mirroring",
+            "Bare-metal restore"
+          ],
+          "answer": 0,
+          "why": "Archiving moves old data to long-term storage; a backup is a copy kept so data can be restored."
         }
       ],
       "A4.1.3": [
@@ -21246,6 +22119,61 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "MFA checks users are who they claim, using more than one factor."
+        },
+        {
+          "q": "On a Windows domain, users get time-limited tickets after logging in, so their password isn't sent to each service. What is this?",
+          "options": [
+            "Kerberos",
+            "PAP",
+            "A self-signed certificate",
+            "A disconnected token"
+          ],
+          "answer": 0,
+          "why": "Kerberos is the network authentication system for Windows and Linux-based networks."
+        },
+        {
+          "q": "In the basic key exchange process, what happens straight after the server responds to the client's request?",
+          "options": [
+            "The client authenticates the response",
+            "The keys are exchanged",
+            "The client sends a new request",
+            "The session is closed"
+          ],
+          "answer": 0,
+          "why": "Order: client request, server response, authentication of the server response, then key exchange."
+        },
+        {
+          "q": "A bank gives a customer a small device that shows a new code every 30 seconds without being plugged in. Which type of security token is this?",
+          "options": [
+            "Disconnected token",
+            "Connected token",
+            "Contactless token",
+            "Client certificate"
+          ],
+          "answer": 0,
+          "why": "A disconnected token generates codes on its own. Connected tokens plug in; contactless ones use e.g. Bluetooth."
+        },
+        {
+          "q": "A company's web server uses a certificate the company created itself rather than one from a Certificate Authority. Why do browsers warn about it?",
+          "options": [
+            "It is self-signed, so no CA vouches for it",
+            "It uses TLS rather than older SSL",
+            "It was issued through the PKI",
+            "It is a client/device certificate"
+          ],
+          "answer": 0,
+          "why": "A self-signed certificate isn't backed by a CA, so the browser can't confirm the server is genuine."
+        },
+        {
+          "q": "A banking app checks the rhythm of how the user types as an extra check. Which authentication factor is this?",
+          "options": [
+            "Behaviour",
+            "Knowledge",
+            "Possession",
+            "Location"
+          ],
+          "answer": 0,
+          "why": "Behaviour factors include how a signature or pattern is made and how a keyboard is used."
         }
       ],
       "A4.1.6": [
@@ -21298,6 +22226,39 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Communications encryption protects data in transit."
+        },
+        {
+          "q": "Two computers agree a shared secret key across the internet without ever sending the key itself. Which method does this?",
+          "options": [
+            "Diffie-Hellman key exchange",
+            "AES symmetric encryption",
+            "Digital Rights Management",
+            "File and folder encryption"
+          ],
+          "answer": 0,
+          "why": "Diffie-Hellman is an asymmetric method for agreeing a secret key over an open network."
+        },
+        {
+          "q": "A journalist sends traffic through several encrypted relays so websites can't tell where it comes from. What is being used?",
+          "options": [
+            "TOR (The Onion Router)",
+            "A self-signed certificate",
+            "Storage encryption",
+            "MAC filtering"
+          ],
+          "answer": 0,
+          "why": "TOR wraps traffic in layers of encryption and passes it between relays, hiding its origin."
+        },
+        {
+          "q": "How does a browser know that a website's public key really belongs to that bank?",
+          "options": [
+            "A certificate signed by a certificate authority",
+            "The site uses a symmetric AES key",
+            "The page loads very quickly",
+            "The address contains the word 'secure'"
+          ],
+          "answer": 0,
+          "why": "Digital certificates from certificate authorities link a public key to the real organisation."
         }
       ],
       "A4.3": [
@@ -21311,6 +22272,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "WLAN protection includes WPA3, changing default passwords and MAC filtering."
+        },
+        {
+          "q": "A router lets devices join by pressing a button or typing an 8-digit PIN. Why do experts advise turning this feature off?",
+          "options": [
+            "The WPS PIN can be guessed by brute force",
+            "It permanently disables WPA3",
+            "It makes the SSID visible",
+            "It blocks MAC filtering"
+          ],
+          "answer": 0,
+          "why": "Wi-Fi Protected Setup (WPS) is convenient, but its PIN method can be brute-forced."
+        },
+        {
+          "q": "Only devices whose hardware addresses are on an approved list can join the office Wi-Fi. Which mitigation is this?",
+          "options": [
+            "An allow list for device access",
+            "An Evil Twin access point",
+            "Piggybacking",
+            "Wireless sniffing"
+          ],
+          "answer": 0,
+          "why": "Block and allow lists for device access are a spec mitigation for attacks on Wi-Fi."
         }
       ],
       "A4.4": [
@@ -21402,6 +22385,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "In a star topology, the central device is a single point of failure."
+        },
+        {
+          "q": "Visitors' and staff's own devices join a mix of wired and wireless links as needed, with no fixed plan. Which physical topology is this?",
+          "options": [
+            "Ad-hoc",
+            "Extended star",
+            "Hierarchical",
+            "Logical ring"
+          ],
+          "answer": 0,
+          "why": "The spec describes ad-hoc as a mix of wired and wireless for BYOD."
+        },
+        {
+          "q": "Each wireless node relays traffic for its neighbours, so losing one node doesn't stop the network. Which topology is this?",
+          "options": [
+            "Wireless mesh",
+            "Star",
+            "Logical bus",
+            "Hierarchical"
+          ],
+          "answer": 0,
+          "why": "In a wireless mesh, nodes pass traffic for each other, so there is no single point of failure."
         }
       ],
       "B1.3": [
@@ -21454,6 +22459,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "BYOD mixes personal and company data on devices the organisation doesn't control."
+        },
+        {
+          "q": "Company files on a sales rep's own phone get shared into a personal chat app. Which BYOD issue does this show?",
+          "options": [
+            "Organisational v personal applications",
+            "Patches, maintenance and updates",
+            "Erasing data after use",
+            "Password policy"
+          ],
+          "answer": 0,
+          "why": "Company and personal apps share a BYOD device, so data can move between them."
+        },
+        {
+          "q": "Why is tracing and auditing how company data is used harder under BYOD?",
+          "options": [
+            "The organisation can't fully monitor the device",
+            "Company apps can't run on phones",
+            "Personal phones can't use Wi-Fi",
+            "BYOD always uses peer-to-peer"
+          ],
+          "answer": 0,
+          "why": "The device belongs to the employee, so monitoring is limited by ownership and privacy."
         }
       ],
       "B1.4.3b": [
@@ -21467,6 +22494,39 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Remote working and IoT bring risks such as insecure home networks. A VPN encrypts the connection."
+        },
+        {
+          "q": "A network team changes the settings of 200 switches at once from one software console, without adding hardware. Which trend is this?",
+          "options": [
+            "Software-Defined Networking (SDN)",
+            "Storage Area Network (SAN)",
+            "Bring Your Own Device (BYOD)",
+            "Peer-to-peer networking"
+          ],
+          "answer": 0,
+          "why": "SDN gives remote management and automation, and reduces hardware requirements."
+        },
+        {
+          "q": "Smart light bulbs use a low-power wireless technology that forms a mesh between them. Which security issue does the spec link to this?",
+          "options": [
+            "Easy to intercept or interfere with",
+            "It needs fibre cabling",
+            "It always uses WPA3",
+            "It can't reach the internet"
+          ],
+          "answer": 0,
+          "why": "Zigbee, Bluetooth 5 and similar technologies offer mesh capability but are easy to intercept and have range issues."
+        },
+        {
+          "q": "A home worker's client meetings all run through a third-party video-call service. Which remote-working weakness is this?",
+          "options": [
+            "Reliance on a third party's security",
+            "Need for a storage area network",
+            "Loss of SDN automation",
+            "Zigbee mesh interference"
+          ],
+          "answer": 0,
+          "why": "Remote working relies on third-party communication systems such as video calls, with their own weaknesses."
         }
       ],
       "B2.1.1": [
@@ -21480,6 +22540,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "End-user devices are the ones people use directly, both mobile and fixed."
+        },
+        {
+          "q": "Which of these is an end-user mobile device listed in the spec?",
+          "options": [
+            "A VR headset",
+            "A managed switch",
+            "A repeater",
+            "A DSL modem"
+          ],
+          "answer": 0,
+          "why": "Mobile devices include phones, laptops, tablets, consoles, smartwatches, cameras and VR/AR sets."
         }
       ],
       "B2.1.2": [
@@ -21493,6 +22564,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Connectivity devices direct traffic. A router joins networks; a switch connects devices within a LAN."
+        },
+        {
+          "q": "A USB hub has its own power supply so it can run several external drives. Which type of hub is it?",
+          "options": [
+            "Active USB hub",
+            "Passive USB hub",
+            "Repeater",
+            "Bridge"
+          ],
+          "answer": 0,
+          "why": "Active hubs have their own power; passive hubs draw power from the computer."
+        },
+        {
+          "q": "Which connectivity device can be set up with VLANs and have its unused ports turned off?",
+          "options": [
+            "Managed switch",
+            "Unmanaged switch",
+            "Passive USB hub",
+            "Repeater"
+          ],
+          "answer": 0,
+          "why": "A managed switch can be configured for security; an unmanaged switch just forwards traffic."
         }
       ],
       "B2.1.3": [
@@ -21506,6 +22599,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Connection media carry the data. Fibre is fast, long-range and hard to intercept."
+        },
+        {
+          "q": "An old barcode scanner only supports an early version of Bluetooth, so the newer, more secure version can't be used. What does the spec call this?",
+          "options": [
+            "A legacy requirement",
+            "Li-Fi interference",
+            "A cellular dead zone",
+            "An optical fibre fault"
+          ],
+          "answer": 0,
+          "why": "USB and Bluetooth have current types and legacy requirements, which can force older, weaker versions."
         }
       ],
       "B2.2": [
@@ -21532,6 +22636,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Software components include OSs, monitoring tools and applications running on the network."
+        },
+        {
+          "q": "An admin tracks CPU, memory and bandwidth use on the servers over a week to spot problems early. Which tool is this?",
+          "options": [
+            "Performance monitor",
+            "Packet sniffer",
+            "Document management system",
+            "Network mapper"
+          ],
+          "answer": 0,
+          "why": "A performance monitor is one of the network monitoring, management and troubleshooting tools."
+        },
+        {
+          "q": "A tool finds every device on the network and draws a map of how they are connected. Which network application is this?",
+          "options": [
+            "Network discovery/mapping tool",
+            "Performance monitor",
+            "Events and logs viewer",
+            "Document management system"
+          ],
+          "answer": 0,
+          "why": "Network discovery/mapping tools are listed as network applications."
         }
       ],
       "B3.1.1": [
@@ -21545,6 +22671,63 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "TCP splits data into packets and IP addresses and routes them."
+        },
+        {
+          "q": "In the four-layer TCP/IP model, which layer do TCP and UDP work at?",
+          "options": [
+            "Transport",
+            "Application",
+            "Internet",
+            "Network access"
+          ],
+          "answer": 0,
+          "why": "TCP and UDP are transport protocols; IP works at the internet layer."
+        }
+      ],
+      "B3.1.2-3": [
+        {
+          "q": "A technician plugs a PC's network cable into socket 12 on a switch. What kind of port is this?",
+          "options": [
+            "A hardware (switch) port",
+            "A software (IP) port",
+            "A dynamic port number",
+            "A registered port number"
+          ],
+          "answer": 0,
+          "why": "Hardware ports are physical sockets such as switch ports; IP ports are software/virtual."
+        },
+        {
+          "q": "Which part of a packet holds the actual data being sent?",
+          "options": [
+            "Payload",
+            "Header",
+            "Trailer",
+            "Port"
+          ],
+          "answer": 0,
+          "why": "The payload (body/content) is the data. The header holds addresses; the trailer holds error checks."
+        },
+        {
+          "q": "A live video call keeps going even if a few packets are lost, because speed matters more than perfect delivery. Which protocol suits it?",
+          "options": [
+            "UDP",
+            "TCP",
+            "PAP",
+            "DHCP"
+          ],
+          "answer": 0,
+          "why": "UDP is fast with no delivery guarantee; TCP checks delivery and resends, which adds delay."
+        },
+        {
+          "q": "Which part of a packet carries the source and destination addresses?",
+          "options": [
+            "Header",
+            "Payload",
+            "Trailer",
+            "Footer"
+          ],
+          "answer": 0,
+          "why": "The header holds addressing and control information."
         }
       ],
       "B3.1.4": [
@@ -21558,6 +22741,50 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "NAT maps private internal addresses to one public address, which also hides internal devices."
+        },
+        {
+          "q": "How many bits long is an IPv6 address?",
+          "options": [
+            "128",
+            "32",
+            "64",
+            "48"
+          ],
+          "answer": 0,
+          "why": "IPv6 uses 128-bit addresses; IPv4 uses 32 bits."
+        },
+        {
+          "q": "How is an IPv4 address written?",
+          "options": [
+            "Four numbers 0-255 separated by dots",
+            "Eight groups of hex digits with colons",
+            "Six pairs of hex digits with dashes",
+            "One long 128-bit binary string"
+          ],
+          "answer": 0,
+          "why": "IPv4 is dotted decimal, e.g. 192.168.1.10. Eight hex groups with colons is IPv6."
+        },
+        {
+          "q": "A PC shows the address 169.254.12.7. What does this tell the technician?",
+          "options": [
+            "It couldn't get an address from DHCP",
+            "It is using the loopback address",
+            "It has a public IP address",
+            "It is on a Class A private range"
+          ],
+          "answer": 0,
+          "why": "169.254.x.x is APIPA, which a device uses when DHCP fails."
+        },
+        {
+          "q": "Many home devices share one public IP, and each connection is told apart by a port number. Which type of NAT is this?",
+          "options": [
+            "Port Address Translation (PAT)",
+            "Static NAT (one-to-one)",
+            "Dynamic NAT (from a pool)",
+            "APIPA self-assignment"
+          ],
+          "answer": 0,
+          "why": "PAT maps many private addresses to one public address using port numbers."
         }
       ],
       "B3.2": [
@@ -21571,6 +22798,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Segmentation controls access and limits how far an attacker can spread."
+        },
+        {
+          "q": "Users in a company's sales domain need to open files held in the finance domain. What must be set up between the domains?",
+          "options": [
+            "A trust relationship",
+            "A routing table",
+            "A DHCP reservation",
+            "A static NAT entry"
+          ],
+          "answer": 0,
+          "why": "Trust relationships let users in one domain access resources in another."
+        },
+        {
+          "q": "A company domain has sub-domains for each country office, and policies set at the top apply to all of them. What feature of domains is this?",
+          "options": [
+            "Hierarchy",
+            "Trust relationship",
+            "Lateral movement",
+            "Reverse DNS"
+          ],
+          "answer": 0,
+          "why": "Domains and sub-domains form a hierarchy."
         }
       ],
       "B3.3": [
@@ -21597,6 +22846,74 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "DNS turns domain names into IP addresses. Poisoned DNS can redirect users to fake sites."
+        },
+        {
+          "q": "A resolver has no cached answer for www.shop.co.uk. After asking a root server, which server does it ask next?",
+          "options": [
+            "The top-level domain (.uk) server",
+            "The domain's authoritative server",
+            "The local DHCP server",
+            "The default gateway"
+          ],
+          "answer": 0,
+          "why": "Root server, then the top-level domain server, then the authoritative server for the domain."
+        },
+        {
+          "q": "A security tool takes an attacker's IP address and looks up the domain name linked to it. What is this?",
+          "options": [
+            "Reverse DNS lookup",
+            "DNS cache poisoning",
+            "Forward DNS resolution",
+            "DHCP lease renewal"
+          ],
+          "answer": 0,
+          "why": "Reverse DNS resolution finds the name for an IP address."
+        }
+      ],
+      "B3.4.2-3": [
+        {
+          "q": "Staff log in once in the morning and can then open email, the HR system and file shares without logging in again. What is this?",
+          "options": [
+            "Single sign-on (SSO)",
+            "Two-factor authentication",
+            "PAP",
+            "OpenLDAP"
+          ],
+          "answer": 0,
+          "why": "SSO means one login gives access to many systems."
+        },
+        {
+          "q": "A company keeps all user accounts and permissions in one central system so IT can manage access in one place. Which service is this?",
+          "options": [
+            "A directory service (Active Directory)",
+            "A DHCP server with reservations",
+            "A DNS server with a cache",
+            "A router with a routing table"
+          ],
+          "answer": 0,
+          "why": "Directory services (Active Directory, Open Directory, OpenLDAP) provide identity and access management."
+        },
+        {
+          "q": "Which authentication protocol sends the password across the network in plain text?",
+          "options": [
+            "PAP",
+            "CHAP",
+            "EAP",
+            "Kerberos"
+          ],
+          "answer": 0,
+          "why": "PAP (RFC 1334) sends passwords unencrypted. CHAP uses a challenge-response."
+        },
+        {
+          "q": "How does CHAP protect the password during login?",
+          "options": [
+            "Challenge-response: the password isn't sent",
+            "It sends the password in plain text",
+            "It removes the need for a password",
+            "It hides the network's SSID"
+          ],
+          "answer": 0,
+          "why": "CHAP (RFC 1994) proves the user knows the password without sending it."
         }
       ],
       "B3.4.4": [
@@ -21610,6 +22927,96 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "DHCP automatically gives devices an IP address and network settings."
+        },
+        {
+          "q": "A laptop joining a network broadcasts a DHCP Discover and receives an Offer. What does it send next?",
+          "options": [
+            "A Request",
+            "An Acknowledge",
+            "A second Discover",
+            "A DNS query"
+          ],
+          "answer": 0,
+          "why": "DORA: Discover, Offer, Request, Acknowledge."
+        },
+        {
+          "q": "The office printer must always receive 192.168.1.50 from DHCP. What should be configured?",
+          "options": [
+            "A reservation (static address)",
+            "A shorter lease time",
+            "Dynamic allocation",
+            "A larger address range"
+          ],
+          "answer": 0,
+          "why": "A reservation ties a fixed address to one device."
+        },
+        {
+          "q": "A DHCP server gives each device an address from the pool that it then keeps permanently. Which allocation is this?",
+          "options": [
+            "Automatic allocation",
+            "Dynamic allocation",
+            "APIPA",
+            "Port Address Translation"
+          ],
+          "answer": 0,
+          "why": "Automatic allocation is permanent; dynamic allocation is leased for a set time."
+        }
+      ],
+      "B3.4.5-6": [
+        {
+          "q": "A router has to decide which next hop to use for each destination network. Where does it look this up?",
+          "options": [
+            "Its routing table",
+            "Its DNS cache",
+            "Its DHCP lease list",
+            "Its MAC filter list"
+          ],
+          "answer": 0,
+          "why": "Routing tables list destination networks and the next hop for each."
+        },
+        {
+          "q": "Which protocol routes traffic between the large independent networks that make up the internet?",
+          "options": [
+            "BGP (an exterior gateway protocol)",
+            "An interior gateway protocol",
+            "DHCP",
+            "PAP"
+          ],
+          "answer": 0,
+          "why": "EGPs such as BGP work between networks; IGPs work within one organisation."
+        },
+        {
+          "q": "When a link fails, a company's routers find another path automatically. Which type of routing is this?",
+          "options": [
+            "Dynamic (adaptive) routing",
+            "Static routing",
+            "Dial-up remote access",
+            "Reverse DNS"
+          ],
+          "answer": 0,
+          "why": "Dynamic routing adapts to changes; static routes are set by hand."
+        },
+        {
+          "q": "A farm office with no broadband connects to its supplier's system over a telephone line. Which type of remote access is this?",
+          "options": [
+            "Dial-up",
+            "VPN over the internet",
+            "Single sign-on",
+            "Static routing"
+          ],
+          "answer": 0,
+          "why": "Remote access can be by dial-up (telecoms services) or by VPN (over the internet)."
+        },
+        {
+          "q": "Before a remote worker can use their office desktop, the client and server exchange messages to set up and authenticate the link. What is this?",
+          "options": [
+            "The handshake/connection process",
+            "The routing table lookup",
+            "A DHCP Discover broadcast",
+            "A domain trust relationship"
+          ],
+          "answer": 0,
+          "why": "Remote access services use a handshake between client and host/server."
         }
       ],
       "B3.5.1": [
@@ -21636,6 +23043,39 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Mail protocols such as SMTP and POP lack built-in encryption, so TLS (e.g. SMTPS or STARTTLS) or end-to-end encryption must be added."
+        },
+        {
+          "q": "A shop's stock app on Linux and a supplier's ordering system on Windows exchange data as XML messages over HTTPS. What is this?",
+          "options": [
+            "A web service",
+            "A print service",
+            "A file server",
+            "Dial-up access"
+          ],
+          "answer": 0,
+          "why": "Web services use HTTP/HTTPS and XML, and work regardless of OS or programming language."
+        },
+        {
+          "q": "How does a mail server find which server should receive email for @school.org.uk?",
+          "options": [
+            "It looks up the domain's MX record in DNS",
+            "It asks the local DHCP server",
+            "It uses the print queue",
+            "It sends it to every server"
+          ],
+          "answer": 0,
+          "why": "Finding the destination server means a DNS lookup for the domain's mail exchanger (MX)."
+        },
+        {
+          "q": "A company rents its phone, video and messaging system as a cloud service instead of running its own. What is this?",
+          "options": [
+            "Communication as a Service (CaaS)",
+            "A print server",
+            "A storage area network",
+            "Peer-to-peer networking"
+          ],
+          "answer": 0,
+          "why": "CaaS provides communications services from the cloud."
         }
       ],
       "C1.1.1a": [
@@ -21714,6 +23154,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "A backup policy states what is backed up, how, how often and by whom."
+        },
+        {
+          "q": "A backup policy says exactly who restores data, and in what order, after a server failure. Which part of the policy is this?",
+          "options": [
+            "Emergency/recovery procedures",
+            "Selection of data",
+            "Backup type",
+            "Frequency/scheduling"
+          ],
+          "answer": 0,
+          "why": "A backup policy includes emergency and recovery procedures as well as how backups are made."
+        },
+        {
+          "q": "Why must a backup policy cover legal and regulatory compliance?",
+          "options": [
+            "Some records must be kept and protected by law",
+            "Backups are illegal without it",
+            "It makes backups run faster",
+            "It replaces the need to test restores"
+          ],
+          "answer": 0,
+          "why": "Laws such as GDPR and record-keeping rules affect what is kept, for how long and how securely."
         }
       ],
       "C1.1.4": [
@@ -21740,6 +23202,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "The incident response policy is the plan for responding to a security incident."
+        },
+        {
+          "q": "An incident response policy lists a contact number plus a backup number and a conference call facility. Why?",
+          "options": [
+            "Normal phones or email may be down",
+            "To cut phone bills",
+            "For the backup policy",
+            "So triage can be skipped"
+          ],
+          "answer": 0,
+          "why": "The communications section makes sure the team can still talk if usual systems are affected."
         }
       ],
       "C1.1.6": [
@@ -21753,6 +23226,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Disaster recovery restores systems and operations after a major disruption."
+        },
+        {
+          "q": "Which section of a disaster recovery policy says how progress is tracked and who receives updates until recovery is complete?",
+          "options": [
+            "Monitoring and reporting requirements",
+            "Purpose and scope of the policy",
+            "Contact lists for the team",
+            "Triage list of possible events"
+          ],
+          "answer": 0,
+          "why": "The spec lists monitoring and reporting requirements as part of the disaster recovery policy."
+        },
+        {
+          "q": "Disaster recovery triage rates a flooded server room as severe. Which plans can triage activate?",
+          "options": [
+            "Incident response, business continuity or DR",
+            "Backup, audit or data protection",
+            "Internet use, password or training",
+            "Pen test, audit or third-party review"
+          ],
+          "answer": 0,
+          "why": "Triage can activate the cyber security incident response, the business continuity plan or the disaster recovery plan."
         }
       ],
       "C1.1.7": [
@@ -21766,6 +23261,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "The external services policy governs outside providers, often through a service level agreement."
+        },
+        {
+          "q": "A contract says the support company must start work on a fault within 2 hours and fix it within 8. Which part of an external services policy is this?",
+          "options": [
+            "Support: response and fix times",
+            "Cloud acceptable use rules",
+            "Software licensing terms",
+            "Data protection requirements"
+          ],
+          "answer": 0,
+          "why": "Support terms cover service time, response time, time to fix and escalation."
+        },
+        {
+          "q": "If a supplier hasn't fixed a fault in the agreed time, the policy says who to contact next. What is this?",
+          "options": [
+            "An escalation procedure",
+            "The response time",
+            "Service availability",
+            "Licensing"
+          ],
+          "answer": 0,
+          "why": "Escalation procedures say how unresolved problems are passed up the chain."
         }
       ],
       "D1.1.1a": [
@@ -21779,6 +23296,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "A Faraday bag blocks signals, so the device can't be remotely wiped or changed. Then the chain of custody is recorded."
+        },
+        {
+          "q": "Before seizing an employee's personal phone, what must investigators establish?",
+          "options": [
+            "That they have legal permission",
+            "That the battery is fully charged",
+            "That the phone is unlocked",
+            "That the screen is undamaged"
+          ],
+          "answer": 0,
+          "why": "Establishing legal permissions is part of meeting the requirements for forensics."
+        },
+        {
+          "q": "A seized laptop is still sending data out over Wi-Fi. Which action isolates it while keeping its current state?",
+          "options": [
+            "Disable wireless or use airplane mode",
+            "Install new antivirus on it",
+            "Log in and browse its files",
+            "Connect it to the office network"
+          ],
+          "answer": 0,
+          "why": "Isolate a communicating device: airplane mode, disable wireless or a Faraday bag."
         }
       ],
       "D1.1.1b": [
@@ -21792,6 +23331,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Investigators make an exact bit-for-bit image and work on the copy, keeping the original intact."
+        },
+        {
+          "q": "During analysis an investigator studies the malware's activity and the alerts it triggered. Why?",
+          "options": [
+            "To find how the attacker got in and what they did",
+            "To speed up the suspect computer",
+            "To delete all evidence of the attack",
+            "To renew the antivirus licence"
+          ],
+          "answer": 0,
+          "why": "Malware analysis and alerts help build a picture of the attack."
         }
       ],
       "D1.1.2": [
@@ -21805,6 +23355,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Live forensics must capture volatile data such as RAM before it is lost, without altering the system."
+        },
+        {
+          "q": "Why could shutting down a live server to collect evidence lose information?",
+          "options": [
+            "RAM and temporary files can be lost",
+            "The hard drive is wiped at shutdown",
+            "Logs are encrypted by the OS",
+            "The hash value is deleted"
+          ],
+          "answer": 0,
+          "why": "Data in active memory and temporary files may be lost when a system is switched off."
         }
       ],
       "D1.1.3": [
@@ -21844,6 +23405,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Matching hashes prove the snapshot is identical to the original, so it can be relied on."
+        },
+        {
+          "q": "Which of these is system-generated data an investigator should capture?",
+          "options": [
+            "Hibernation file and page file",
+            "The user's printed letters",
+            "The company's backup policy",
+            "The office floor plan"
+          ],
+          "answer": 0,
+          "why": "System-generated data includes System Volume Information, hibernation files, shadow copies, crash dumps and page files."
+        },
+        {
+          "q": "Why would an investigator record open ports, IP addresses and user logins in a snapshot?",
+          "options": [
+            "They show who was connected and how",
+            "They make the image smaller",
+            "They replace the hash value",
+            "They are needed to reinstall the OS"
+          ],
+          "answer": 0,
+          "why": "Network information is part of a system snapshot."
         }
       ],
       "D2.1.2": [
@@ -21870,6 +23453,52 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Altered data may be inadmissible, so every change must be recorded. Ideally, investigators work only on a copy."
+        }
+      ],
+      "D2.1.4-5": [
+        {
+          "q": "An investigator takes screenshots of a chat and also records each file's date-time stamps and metadata. Why the metadata?",
+          "options": [
+            "It shows when files were made or changed",
+            "It makes the screenshot clearer",
+            "It encrypts the evidence",
+            "It removes false positives"
+          ],
+          "answer": 0,
+          "why": "Visual evidence includes photos, videos, screenshots, date-time stamps and metadata."
+        },
+        {
+          "q": "A scanning tool flags 5,000 harmless files a day, and analysts start ignoring its alerts. What is this?",
+          "options": [
+            "Alert fatigue",
+            "Chain of custody",
+            "Live forensics",
+            "A trust relationship"
+          ],
+          "answer": 0,
+          "why": "High false-positive rates cause alert fatigue, so real alerts can be missed."
+        },
+        {
+          "q": "After a tool wrongly flags holiday photos as evidence, the team reports this so the tool can be tuned. What is this step?",
+          "options": [
+            "Feeding back false positives",
+            "Recording a chain of custody",
+            "Taking a whole-disk image",
+            "Writing contemporaneous notes"
+          ],
+          "answer": 0,
+          "why": "Feeding false positive data back improves the detection method."
+        },
+        {
+          "q": "Before searching a drive, an investigator defines the file signatures and search terms to look for. Why?",
+          "options": [
+            "So the tool finds relevant evidence",
+            "To make the drive run faster",
+            "To change the evidence safely",
+            "To avoid needing a hash"
+          ],
+          "answer": 0,
+          "why": "Defining file signatures and search criteria keeps findings relevant."
         }
       ],
       "D2.2.1": [
@@ -21909,6 +23538,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "A security report analyses the incident and recommends how to stop it happening again."
+        },
+        {
+          "q": "A report finds an attack ran for three weeks before anyone noticed. Which part of the incident analysis is this?",
+          "options": [
+            "Delays in detection/alerting",
+            "Report structure",
+            "Footnotes and citations",
+            "Contents page"
+          ],
+          "answer": 0,
+          "why": "Incident analysis identifies errors or delays in detection and alerting."
+        },
+        {
+          "q": "Which list contains only items of general report structure from the spec?",
+          "options": [
+            "Title, contents, conclusions, citations",
+            "Triage, containment, recovery",
+            "Discover, offer, request, acknowledge",
+            "Plan, do, check, act"
+          ],
+          "answer": 0,
+          "why": "Report structure: title, contents, introduction, headings, bullets/numbering, conclusions, footnotes, citations."
         }
       ]
     }

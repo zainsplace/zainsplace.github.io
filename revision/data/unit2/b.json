@@ -23,6 +23,9 @@
                 "WAN covers a large area, linking sites in different cities or countries",
                 "SAN is a network just for storage, and PAN links one person's devices nearby",
                 "The internet is the global WAN, so anything connected to it is exposed to attackers worldwide"
+              ],
+              "confusable": [
+                "B1.1.3"
               ]
             },
             {
@@ -48,6 +51,9 @@
                 "Protocols and access points must be compatible, or some devices can't connect",
                 "Admin of channels and IP addresses prevents clashes and interference between devices",
                 "Signal strength and interference affect wireless reliability, so access points must be placed carefully"
+              ],
+              "confusable": [
+                "B1.1.1"
               ]
             },
             {
@@ -89,7 +95,10 @@
               "keyFacts": [
                 "Physical topologies (star, extended star, hierarchical, mesh) decide how devices are cabled together",
                 "Logical topology (bus or ring) is how data actually travels, which can differ from the cabling",
-                "In a star, one broken cable doesn't stop the network, because each device has its own link"
+                "In a star, one broken cable doesn't stop the network, because each device has its own link",
+                "Ad-hoc topology mixes wired and wireless links, e.g. for BYOD devices joining as needed, so it is flexible but hard to control",
+                "Wireless mesh nodes relay traffic for each other, so there is no single point of failure, but every node must be secured",
+                "Extended star and hierarchical topologies link several stars in layers, so segments can be secured separately"
               ]
             },
             {
@@ -137,6 +146,10 @@
               "aka": [
                 "Cloud computing",
                 "Cloud security issues"
+              ],
+              "confusable": [
+                "A2.1.8",
+                "B1.4.3b"
               ]
             },
             {
@@ -149,7 +162,13 @@
                 "Company data on a private device can leak if the device is lost or shared with family",
                 "Enforcing password policy is harder on devices the organisation doesn't own",
                 "Keeping it patched depends on the owner, so devices may run with known flaws",
-                "Wiping company data when no longer needed (e.g. when staff leave) stops data leaving with them"
+                "Wiping company data when no longer needed (e.g. when staff leave) stops data leaving with them",
+                "Organisational and personal apps share the device, so company data can leak into personal apps",
+                "Tracing and auditing how data is used and moved is hard on a device the organisation doesn't control",
+                "The owner's privacy matters too, so monitoring a personal device must be limited and agreed"
+              ],
+              "confusable": [
+                "B1.4.3b"
               ]
             },
             {
@@ -162,7 +181,16 @@
                 "SDN gives central management and segmentation, so the whole network can be controlled from one place",
                 "SAN needs redundancy, access control and encryption, because it holds the organisation's key data",
                 "IoT has default passwords and no patches, so devices can be hijacked into botnets",
-                "Remote working brings shared devices and home Wi-Fi, which are less secure than the office"
+                "Remote working brings shared devices and home Wi-Fi, which are less secure than the office",
+                "SDN also automates configuration and reduces hardware needs, because the network is controlled by software",
+                "IoT low-power wireless such as Zigbee and Bluetooth 5 can form meshes, but is easy to intercept or interfere with and has range issues",
+                "Networked cameras, smart hubs and TVs can be used to spy, and medical equipment, appliances, machinery and vehicles are now exposed",
+                "Remote workers rely on third-party communication systems such as video calls, and on the cloud to store and share data"
+              ],
+              "confusable": [
+                "B1.4.3a",
+                "A2.1.8",
+                "B1.4.2"
               ]
             }
           ]
@@ -186,7 +214,8 @@
               "keyFacts": [
                 "Mobile devices (phone, laptop, tablet, smartwatch) are easily lost, so they need encryption and remote wipe",
                 "Fixed devices (server, PC, printer, NAS) stay on site, so physical security protects them",
-                "Multifunction devices combine several functions, so one compromised device exposes several services"
+                "Multifunction devices combine several functions, so one compromised device exposes several services",
+                "Mobile devices also include handheld consoles, smartwatches, fitness trackers, digital cameras and VR/AR headsets, which all connect and store data"
               ]
             },
             {
@@ -199,7 +228,11 @@
                 "Switch (managed or unmanaged) connects devices in a LAN; managed switches can be configured for security",
                 "Router and gateway connect different networks, deciding where traffic goes",
                 "Bridge, repeater and access point extend or join networks, including wireless access",
-                "Modem (DSL, fibre, wireless) connects the network to the internet provider"
+                "Modem (DSL, fibre, wireless) connects the network to the internet provider",
+                "USB hubs can be active (with their own power supply) or passive (powered by the computer)"
+              ],
+              "confusable": [
+                "B3.3"
               ]
             },
             {
@@ -211,7 +244,8 @@
               "keyFacts": [
                 "Cable (Ethernet, USB) is hard to intercept without physical access, so it is more secure",
                 "Wireless (Wi-Fi, Bluetooth, NFC, 5G) is convenient but signals can be picked up by attackers nearby",
-                "Fibre is very fast and hard to tap, and Li-Fi uses light, so it doesn't pass through walls"
+                "Fibre is very fast and hard to tap, and Li-Fi uses light, so it doesn't pass through walls",
+                "USB and Bluetooth have current types and legacy requirements, so older devices may force older, less secure versions"
               ]
             }
           ]
@@ -231,6 +265,9 @@
                 "Can carry malware onto the network when plugged in",
                 "Media fails over time, so data on it can be lost",
                 "Encrypt and dispose of securely, so lost or thrown-away media can't be read"
+              ],
+              "aka": [
+                "External media"
               ]
             },
             {
@@ -241,8 +278,9 @@
               "examTip": "Monitoring tools help spot incidents: link to forensics.",
               "keyFacts": [
                 "Configured through a GUI, CLI or web interface, so admin access must be protected",
-                "Monitoring (performance, logs, vulnerability scans, packet sniffing) spots problems and attacks early",
-                "Remote working and document tools let staff collaborate, but must be secured"
+                "Monitoring tools (remote admin tools, performance monitor, events and logs viewer, vulnerability scanner, packet sniffer) spot problems and attacks early",
+                "Remote working and document tools let staff collaborate, but must be secured",
+                "Network applications include remote working tools, databases, document management and network discovery/mapping tools"
               ]
             }
           ]
@@ -279,7 +317,12 @@
               "keyFacts": [
                 "Hardware ports are physical sockets, while software ports are numbers that identify services, e.g. 443",
                 "Header, payload and trailer: addresses, the data itself, and an error check",
-                "TCP is reliable because it checks delivery; UDP is fast but gives no guarantee, so it suits streaming"
+                "TCP is reliable because it checks delivery; UDP is fast but gives no guarantee, so it suits streaming",
+                "Switch ports are hardware ports; IP port numbers are software (virtual) ports",
+                "Packet types: TCP and UDP segments carried inside IP packets"
+              ],
+              "confusable": [
+                "A2.1.1"
               ]
             },
             {
@@ -291,8 +334,14 @@
               "keyFacts": [
                 "NAT types (static, dynamic, PAT) let many private devices share public addresses, which hides them",
                 "IPv4 is running out of addresses, so IPv6 provides vastly more",
-                "APIPA 169.254.x means DHCP failed, so the device can't reach the wider network",
-                "127.0.0.1 is the loopback address, used to test the device's own network software"
+                "APIPA (169.254.0.1 to 169.254.254.255) means DHCP failed, so the device gives itself an address and cannot reach the wider network",
+                "127.0.0.1 is the loopback address, used to test the device's own network software",
+                "IPv4 addresses are 32 bits, written as four numbers from 0 to 255 separated by dots, e.g. 192.168.1.10",
+                "IPv6 addresses are 128 bits, written as eight groups of hexadecimal digits separated by colons, e.g. 2001:db8::1"
+              ],
+              "aka": [
+                "NAT",
+                "Network Address Translation"
               ]
             }
           ]
@@ -311,7 +360,14 @@
                 "Limits access to devices and data, so users only reach their own segment",
                 "Stops attackers moving sideways from one compromised device to the rest of the network",
                 "Smaller attack surface, because each segment exposes less",
-                "Easier to contain damage, because an infected segment can be cut off"
+                "Easier to contain damage, because an infected segment can be cut off",
+                "Domains form a hierarchy of domains and sub-domains, so policies set at the top apply to everything below",
+                "Trust relationships let users in one domain use resources in another, so they must be granted carefully",
+                "Access control is applied to each domain or segment, so permissions match who needs what"
+              ],
+              "aka": [
+                "Segmentation",
+                "Network segmentation"
               ]
             },
             {
@@ -324,6 +380,10 @@
                 "Server, router and switch form the core, so they must be configured and locked down securely",
                 "Wireless access point lets devices join the network, so it needs strong encryption",
                 "Firewall, bridge and gateway control and join traffic between networks"
+              ],
+              "confusable": [
+                "B2.1.2",
+                "A2.3"
               ]
             }
           ]
@@ -339,9 +399,13 @@
               "examples": "www.example.com → its IP address.",
               "examTip": "DNS can be attacked by spoofing or poisoning.",
               "keyFacts": [
-                "Turns names into IP addresses (and back), so users can type names, not numbers",
+                "Resolution: check the cache, then a resolver asks a root server, the top-level domain server (e.g. .com), then the authoritative server for the IP",
                 "Results are cached, so lookups are faster, but a poisoned cache sends users to fake sites",
-                "Supports IPv6, so it works with the newer, larger address system"
+                "IPv6 DNS returns 128-bit addresses (AAAA records), so it works with the newer, larger address system",
+                "Reverse DNS looks up the name for an IP address, e.g. to check where suspicious traffic comes from"
+              ],
+              "confusable": [
+                "A1.2.4"
               ]
             },
             {
@@ -351,9 +415,16 @@
               "examples": "Active Directory accounts; single sign-on.",
               "examTip": "Types: single-factor, two-factor, multi-factor, SSO.",
               "keyFacts": [
-                "Active Directory and OpenLDAP store user accounts centrally, so access is managed in one place",
-                "Single-factor, 2FA, MFA and SSO, where SSO means one login gives access to many systems",
+                "Directory services (Active Directory, Open Directory, OpenLDAP) store accounts centrally for identity and access management",
+                "Authentication types: single-factor, two-factor (TFA), multi-factor (MFA) and single sign-on (SSO), where one login opens many systems",
                 "PAP sends passwords in plain text; CHAP uses a challenge-response so the password isn't sent; EAP is a framework for stronger methods such as certificates"
+              ],
+              "aka": [
+                "Directory services",
+                "Authentication services"
+              ],
+              "confusable": [
+                "A4.1.5"
               ]
             },
             {
@@ -364,9 +435,14 @@
               "examTip": "DHCP has no built-in security, so a rogue DHCP server can be set up.",
               "keyFacts": [
                 "Assigns IP, gateway and lease automatically, so devices join the network without manual set-up",
-                "Config sets the address range, lease time and reservations, so key devices keep fixed addresses",
+                "Config sets the address range, lease information, reservations (static addresses) and the server address, so key devices keep fixed addresses",
                 "No built-in security, so any device can request an address",
-                "Open to spoofing: a rogue DHCP server can send traffic through an attacker"
+                "Open to spoofing: a rogue DHCP server can send traffic through an attacker",
+                "Allocation process: Discover, Offer, Request, Acknowledge (DORA), after which the client uses the address for its lease",
+                "Dynamic allocation leases an address for a set time; automatic allocation gives a device a permanent address from the pool"
+              ],
+              "aka": [
+                "Dynamic Host Configuration Protocol"
               ]
             },
             {
@@ -378,7 +454,15 @@
               "keyFacts": [
                 "Static routing is set by hand and dynamic routing adapts automatically to changes and failures",
                 "BGP routes traffic across the internet between large networks",
-                "Remote access via VPN, so off-site users connect over an encrypted tunnel"
+                "Remote access via VPN, so off-site users connect over an encrypted tunnel",
+                "Routers keep routing tables listing each destination network and the next hop to reach it",
+                "Interior Gateway Protocols route within one organisation; Exterior Gateway Protocols such as BGP route between networks",
+                "Remote access can be by dial-up over telephone lines or by VPN over the internet",
+                "A handshake between client and host/server sets up and authenticates the link before devices, files, desktops or apps can be used"
+              ],
+              "aka": [
+                "Routing",
+                "Remote access services"
               ]
             }
           ]
@@ -408,7 +492,10 @@
               "keyFacts": [
                 "Web uses HTTP/HTTPS, and only HTTPS encrypts the traffic",
                 "Mail (SMTP, POP, MIME) is unencrypted by default, so emails can be read if intercepted",
-                "Email, VoIP, SMS and video calls all need securing, because they carry sensitive conversations"
+                "Email, VoIP, SMS and video calls all need securing, because they carry sensitive conversations",
+                "Web services use HTTP/HTTPS and XML messages, so apps on any OS or programming language can share data and functions",
+                "To deliver mail, the sending server looks up the recipient domain's MX record in DNS to find the destination mail server",
+                "Communications also include social networking, online collaboration tools and Communication as a Service (CaaS)"
               ]
             }
           ]

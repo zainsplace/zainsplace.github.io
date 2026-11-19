@@ -22,6 +22,11 @@
                 "Plan-Do-Check-Act loop from ISO 27001, so security keeps improving rather than standing still",
                 "Security as a repeating cycle, because threats change and the policy must keep up",
                 "Covers internet use, passwords, staff duties and training, so every area has clear rules"
+              ],
+              "confusable": [
+                "C1.1.1b",
+                "C1.1.1c",
+                "C1.1.1d"
               ]
             },
             {
@@ -35,6 +40,13 @@
                 "Rules on sending confidential information, so data isn't leaked by email",
                 "No copyrighted or risky downloads, which avoids malware and legal action",
                 "The organisation may scan traffic and keep emails, so staff know they can be monitored"
+              ],
+              "aka": [
+                "Acceptable use policy",
+                "AUP"
+              ],
+              "confusable": [
+                "C1.1.1a"
               ]
             },
             {
@@ -48,6 +60,14 @@
                 "A deny list of common passwords stops easily guessed choices like 'Password1'",
                 "Log attempts and lock out, so brute-force attacks are stopped and noticed",
                 "Use technology (e.g. MFA, password managers) to rely less on passwords alone"
+              ],
+              "aka": [
+                "Password policy",
+                "Password procedures"
+              ],
+              "confusable": [
+                "A2.1.2",
+                "C1.1.1a"
               ]
             },
             {
@@ -61,6 +81,13 @@
                 "Training is ongoing and flexible, so it fits around work and keeps up with threats",
                 "Incentives, not punishment, so staff report mistakes instead of hiding them",
                 "Refreshed for new threats, because attackers keep changing their methods"
+              ],
+              "aka": [
+                "Staff security training",
+                "Security training"
+              ],
+              "confusable": [
+                "C1.1.1a"
               ]
             },
             {
@@ -86,7 +113,12 @@
                 "Sets which data, method and type (full, incremental, differential), so everything important is covered",
                 "Sets how often and where copies are stored, so recent data survives a site disaster",
                 "Names who is responsible, so backups aren't skipped or forgotten",
-                "Test backups regularly, so they are known to restore when needed"
+                "Test backups regularly, so they are known to restore when needed",
+                "Meets legal and regulatory compliance, e.g. how long records must be kept and protected",
+                "Sets out emergency and recovery procedures, so staff know who restores what, and in what order"
+              ],
+              "confusable": [
+                "A4.1.2"
               ]
             },
             {
@@ -100,6 +132,9 @@
                 "Follow GDPR principles and rights, so personal data is handled lawfully",
                 "Train staff, so everyone knows how to handle personal data correctly",
                 "Applies to contractors too, because they may also handle the organisation's data"
+              ],
+              "confusable": [
+                "A3.1.1"
               ]
             },
             {
@@ -112,7 +147,14 @@
                 "Contacts list (response lead, IT, management, legal, PR, HR, insurance), so the right people act fast",
                 "Triage and escalation rate the incident's severity, so serious ones reach senior staff quickly",
                 "Contain, mitigate, recover: stop the spread, reduce the damage, then restore normal service",
-                "Review, report and close, so lessons are learned and the plan is improved"
+                "Review, report and close, so lessons are learned and the plan is improved",
+                "Communications: a contact phone number plus a backup, and a conference call facility, in case normal systems are down"
+              ],
+              "aka": [
+                "Incident response policy"
+              ],
+              "confusable": [
+                "C1.1.6"
               ]
             },
             {
@@ -125,7 +167,11 @@
                 "Clear purpose and scope, so everyone knows what the plan covers",
                 "Triage lists possible events and rates their severity, so the response matches the disaster",
                 "Choose which plan to activate, so staff follow the right steps for that event",
-                "Clear roles and contacts, so no time is wasted working out who does what"
+                "Clear roles and contacts, so no time is wasted working out who does what",
+                "Sets monitoring and reporting requirements, so progress is tracked and managers kept informed until recovery is complete"
+              ],
+              "confusable": [
+                "C1.1.5"
               ]
             },
             {
@@ -138,7 +184,9 @@
                 "Who authorises and who is accountable, so outside services aren't taken on without approval",
                 "Cloud: what's protected and how data protection is met, so GDPR still applies to data held by others",
                 "Vendors, licences and support agreements are recorded, so the organisation knows what it relies on",
-                "SLAs set response and fix times, so the provider can be held to account if service fails"
+                "SLAs set response and fix times, so the provider can be held to account if service fails",
+                "Support terms: service time/availability, response time (until support starts), time to fix, and escalation procedures",
+                "Cloud: acceptable use rules; software: licensing and support; hardware: maintenance and service agreements"
               ]
             }
           ]

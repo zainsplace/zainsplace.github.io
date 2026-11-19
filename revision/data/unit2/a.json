@@ -21,7 +21,15 @@
               "keyFacts": [
                 "Deliberate (revenge, theft) or accidental, so an organisation must guard against honest mistakes as well as malice",
                 "Theft of equipment, data or licences, which insiders find easy because they already have access",
-                "Unauthorised software brings legal and malware risks: unlicensed copies break copyright and may hide malware"
+                "Unauthorised software brings legal and malware risks: unlicensed copies break copyright and may hide malware",
+                "Theft or loss covers physical equipment, data and software licences, so stock checks and licence records matter",
+                "Unauthorised software can clash with approved software and interfere with the running of the network, so systems slow down or crash",
+                "It can be used for spying, harassment or illegal activity, or to avoid monitoring and auditing, so misuse goes unseen"
+              ],
+              "confusable": [
+                "A1.1.4",
+                "A1.1.2",
+                "A1.1.3"
               ]
             },
             {
@@ -34,6 +42,9 @@
                 "Fire, flood, power loss or terrorism can strike without warning, so they must be planned for",
                 "Destroys hardware and the data on it, so systems are down until both are replaced",
                 "Reduce with off-site backups, UPS and fire suppression, so data survives and systems keep running"
+              ],
+              "confusable": [
+                "A1.1.1"
               ]
             },
             {
@@ -46,6 +57,11 @@
                 "Equipment not physically secured, so devices and data can simply be picked up and taken",
                 "Visitors not vetted, so an attacker can walk in posing as a contractor or delivery driver",
                 "Visiting untrustworthy websites can download malware onto work systems"
+              ],
+              "confusable": [
+                "A1.1.4",
+                "A1.2.5",
+                "A1.1.1"
               ]
             },
             {
@@ -58,6 +74,15 @@
                 "Human factors such as negligence and poor training cause it, e.g. emailing data to the wrong person",
                 "Worse with weak monitoring, because leaks go unnoticed and can't be stopped or reported in time",
                 "Usually a sign of a weak security culture, where staff don't see security as their responsibility"
+              ],
+              "aka": [
+                "Accidental data loss",
+                "Accidental disclosure",
+                "Accidental loss of data"
+              ],
+              "confusable": [
+                "A1.1.1",
+                "A1.1.3"
               ]
             }
           ]
@@ -76,11 +101,18 @@
                 "Macro viruses hide in document macros, so opening an infected Word or Excel file runs them",
                 "Worm spreads across networks by itself, so it can infect many machines with no user action",
                 "Rootkit hides deep in the OS, so it is very hard for antivirus to detect or remove",
-                "Polymorphic viruses change their code each time they spread, so they can evade signature-based antivirus"
+                "Polymorphic viruses change their code each time they spread, so they can evade signature-based antivirus",
+                "Boot sector viruses infect the start-up code of a disk, so they load before the OS and its antivirus",
+                "Web script viruses run from code planted on web pages, so simply visiting an infected page can trigger them",
+                "A trojan pretends to be useful software so users install it themselves; unlike a worm it doesn't copy itself",
+                "Browser hijackers change the home page or search engine, sending users to sites the attacker chooses"
               ],
               "aka": [
                 "Virus",
                 "Computer virus"
+              ],
+              "confusable": [
+                "A1.2.2"
               ]
             },
             {
@@ -93,7 +125,8 @@
                 "Keylogger records keystrokes, so passwords and card numbers can be stolen as they are typed",
                 "System monitor captures all activity, e.g. screenshots, emails and chats",
                 "Stalkerware tracks a phone's location, letting someone secretly follow a victim's movements",
-                "Tracking cookies follow browsing, building a profile of the user's interests for advertisers"
+                "Tracking cookies follow browsing, building a profile of the user's interests for advertisers",
+                "Web beacons are tiny hidden images in emails or pages that report when, where and by whom they are opened"
               ]
             },
             {
@@ -105,7 +138,8 @@
               "keyFacts": [
                 "PUP (potentially unwanted program) is installed alongside other software, often without the user noticing",
                 "Legitimate adware funds free apps with the user's consent, so users get the app without paying",
-                "Deceptive adware can be illegal, because it installs without consent or tricks users into clicking"
+                "Deceptive adware can be illegal, because it installs without consent or tricks users into clicking",
+                "Abusive or deceptive adware can be legal or illegal, depending on whether users were told and agreed"
               ]
             },
             {
@@ -118,7 +152,9 @@
                 "Encryptors scramble files so they can't be opened until a ransom is paid for the key",
                 "Lockers lock the whole screen, so the device can't be used at all",
                 "Leakware threatens to publish data, so even organisations with backups are pressured to pay",
-                "Defend with offline backups, patching and training, so data can be restored and fewer attacks get in"
+                "Defend with offline backups, patching and training, so data can be restored and fewer attacks get in",
+                "Scareware shows fake virus warnings to frighten users into paying for a useless \"fix\"",
+                "Leakware (doxware) copies data first, so the attacker can threaten to publish it"
               ]
             },
             {
@@ -131,6 +167,13 @@
                 "Controlled remotely by the attacker, usually without the owner knowing their device is infected",
                 "Many bots together form a botnet, giving the attacker the power of thousands of devices",
                 "Used for spam and DDoS, because huge numbers of devices can send mail or flood a target at once"
+              ],
+              "aka": [
+                "Bot",
+                "Botnet"
+              ],
+              "confusable": [
+                "A1.2.2"
               ]
             },
             {
@@ -143,7 +186,15 @@
                 "DoS: one machine floods a target with traffic, so genuine users can't get through",
                 "DDoS: a botnet floods it from thousands of devices, so it is much harder to block than one source",
                 "Data theft and data tampering, so information is stolen or changed without anyone noticing",
-                "Cyberwarfare by states targets other countries' systems, e.g. to spy or disrupt"
+                "Cyberwarfare by states targets other countries' systems, e.g. to spy or disrupt",
+                "Hackers can be commercial groups, governments or individuals, working for profit, spying or personal reasons",
+                "Back-end tampering changes databases and data stores; front-end tampering changes web pages and other public displays",
+                "Browser hijack takes over a browser to redirect users or inject adverts, so they land on attacker-controlled pages"
+              ],
+              "confusable": [
+                "A1.2.3",
+                "A1.2.1e",
+                "A1.2.1a"
               ]
             },
             {
@@ -157,6 +208,9 @@
                 "AI-generated fakes (e.g. deepfakes) can spread false information or trick staff",
                 "Hijacking machinery, vehicles or IoT devices, which can cause physical harm",
                 "Can target national infrastructure (power, water, transport), affecting whole populations"
+              ],
+              "confusable": [
+                "A1.2.2"
               ]
             },
             {
@@ -164,12 +218,17 @@
               "term": "Social Engineering",
               "definition": "Tricking people into giving away secure information instead of attacking technology.",
               "examples": "A fake bank email; a call pretending to be IT support.",
-              "examTip": "Know the variants: phishing, vishing, smishing, whaling, spear phishing.",
+              "examTip": "Know the variants: phishing, vishing, smishing, whaling, spear phishing, DNS spoofing, pretexting/impersonation.",
               "keyFacts": [
                 "Phishing (email), vishing (phone) and smishing (text) all trick people into giving details or clicking links",
                 "Whaling targets senior staff and spear phishing targets one person, using research to seem convincing",
                 "Pretexting uses a made-up story (e.g. posing as IT support) to get information",
-                "Best defence is training, because these attacks target people, not technology"
+                "Best defence is training, because these attacks target people, not technology",
+                "DNS spoofing gives a fake IP address for a real domain name, so users land on a lookalike site that harvests their logins"
+              ],
+              "confusable": [
+                "A1.2.5",
+                "B3.4.1"
               ]
             },
             {
@@ -181,7 +240,18 @@
               "keyFacts": [
                 "Area access by tailgating, forced entry or impersonation gets an attacker into restricted spaces",
                 "Device access through unattended devices, shoulder surfing or theft exposes data without any hacking",
-                "Devices in public places are most exposed, because anyone can watch or grab them"
+                "Devices in public places are most exposed, because anyone can watch or grab them",
+                "Coercion means threatening or pressuring a member of staff into letting an attacker in",
+                "Lost devices, and devices or interfaces installed in public areas (kiosks, exposed ports), give access without breaking in"
+              ],
+              "aka": [
+                "Physical threats",
+                "Physical security"
+              ],
+              "confusable": [
+                "A1.2.4",
+                "A2.1.6",
+                "A1.1.3"
               ]
             }
           ]
@@ -211,7 +281,10 @@
               "keyFacts": [
                 "Lost profits and higher insurance, because sales stop and insurers see the organisation as riskier",
                 "Compensation and refunds to customers whose data or service was affected",
-                "Fines and legal fees, e.g. from the ICO under GDPR or from customers suing"
+                "Fines and legal fees, e.g. from the ICO under GDPR or from customers suing",
+                "Cash flow problems, because money stops coming in while bills still have to be paid",
+                "Compensation can include identity-protection or credit-score costs for customers, payments for failing to deliver contracted goods, and discounts or write-offs to win customers back",
+                "Legal liability also covers penalty payments and the cost of meeting statutory requirements during an investigation"
               ]
             },
             {
@@ -284,6 +357,10 @@
                 "Focuses on web application security, the risks to websites and online services",
                 "Top 10 is updated regularly, so it reflects the latest attack trends",
                 "Used as a checklist for pen testing, so testers check the most common weaknesses first"
+              ],
+              "aka": [
+                "OWASP",
+                "OWASP Top 10"
               ]
             }
           ]
@@ -307,7 +384,11 @@
               "keyFacts": [
                 "Three port categories: well-known (0–1023), registered and dynamic, so admins know which should be open",
                 "Risks include open ports, spoofing and DoS, because every open port is a way in for attackers",
-                "External storage can bring in malware, e.g. an infected USB stick plugged into a network PC"
+                "External storage can bring in malware, e.g. an infected USB stick plugged into a network PC",
+                "External storage includes USB flash drives, SD cards, external hard drives and SSDs, plus optical discs and magnetic tape used for backups"
+              ],
+              "confusable": [
+                "B3.1.2-3"
               ]
             },
             {
@@ -315,12 +396,18 @@
               "term": "Organisational Vulnerabilities",
               "definition": "Weaknesses in how permissions, passwords and accounts are managed.",
               "examples": "Everyone having admin rights; not disabling a leaver's account.",
-              "examTip": "Password policy points (length, characters, reuse, age) are easy marks.",
+              "examTip": "Password policy points (min/max length, characters, reuse, no names or birthdays, minimum age, no sharing) are easy marks.",
               "keyFacts": [
                 "Permissions (read, write, execute, modify) set too widely let staff change data they shouldn't",
-                "Password policy (length, characters, reuse, age) makes passwords harder to guess or crack",
+                "Password policy sets minimum and maximum length, character rules and how often passwords can be reused, so they are harder to guess",
                 "Lock unused accounts and remove leavers, so old logins can't be used by attackers or ex-staff",
-                "Browser auto-fill is a risk, because anyone using the device can log in with saved passwords"
+                "Auto-fill by a browser is riskier than dedicated password-manager software, because anyone using the unlocked browser can fill in saved logins",
+                "It also bans personal names and birthdays, sets a minimum password age and prevents sharing or several logons with one password",
+                "Password managers can be on one device, synchronised between devices or cloud based, and can generate strong passwords"
+              ],
+              "confusable": [
+                "A2.1.7",
+                "C1.1.1c"
               ]
             },
             {
@@ -333,7 +420,14 @@
                 "Safe downloads: trusted source, HTTPS, malware scan and hash check, so the file hasn't been tampered with",
                 "Illegal copies get no updates, so their security flaws are never fixed",
                 "Zero-day: a new flaw attacked before a fix or patch is available and applied, so there is a window when systems are exposed",
-                "SQL injection and missing patches let attackers read or change databases through badly written code"
+                "SQL injection and missing patches let attackers read or change databases through badly written code",
+                "Malicious or deceptive installers bundle malware or unwanted programs with the software the user meant to install",
+                "Illegal copies may hide backdoors or malware as well as missing security updates",
+                "Internet-facing databases with poor or no protection, and design flaws in web interfaces, expose data directly to attackers"
+              ],
+              "confusable": [
+                "A2.1.4",
+                "A2.1.5"
               ]
             },
             {
@@ -346,6 +440,10 @@
                 "Unsupported versions no longer get security updates, so new flaws stay open forever",
                 "Missing patches leave known flaws open, which attackers actively scan for",
                 "Wrong security settings (e.g. default admin passwords) make systems easy to break into"
+              ],
+              "confusable": [
+                "A2.1.3",
+                "A2.1.5"
               ]
             },
             {
@@ -358,6 +456,10 @@
                 "Updates come from the manufacturer (OEM), not just the OS maker, so patches can arrive late",
                 "Older devices stop getting updates, even though people keep using them for years",
                 "Known flaws stay unpatched, so attackers can exploit them on those devices"
+              ],
+              "confusable": [
+                "A2.1.3",
+                "A2.1.4"
               ]
             },
             {
@@ -369,6 +471,9 @@
               "keyFacts": [
                 "Theft of devices holding data, so unencrypted data can be read by whoever takes them",
                 "Poor security for restricted areas, so intruders can reach servers and network equipment"
+              ],
+              "confusable": [
+                "A1.2.5"
               ]
             },
             {
@@ -386,6 +491,9 @@
                 "Process vulnerabilities",
                 "People-process vulnerabilities",
                 "Process of how people use the system"
+              ],
+              "confusable": [
+                "A2.1.2"
               ]
             },
             {
@@ -397,7 +505,14 @@
               "keyFacts": [
                 "Cloud: wrong settings, third-party access and reliance on the provider can expose data or cut off access",
                 "IoT: weak encryption, default passwords and no patches make devices easy to hack",
-                "IoT: set up by non-IT staff and always listening, so insecure devices can join the network unnoticed"
+                "IoT: set up by non-IT staff and always listening, so insecure devices can join the network unnoticed",
+                "Cloud data moves outside the organisation's network over the internet, so it can be intercepted, stolen or tampered with",
+                "IoT devices may have flawed control interfaces and may not work with network security systems, so they can't be monitored properly",
+                "Smart devices that are always listening can send voice data, so conversations may be eavesdropped"
+              ],
+              "confusable": [
+                "B1.4.2",
+                "B1.4.3b"
               ]
             }
           ]
@@ -425,9 +540,13 @@
               "examples": "Attacking over Wi-Fi or Bluetooth; exploiting a router.",
               "examTip": "An attack vector is the \"way in\".",
               "keyFacts": [
-                "Wireless (Wi-Fi, Bluetooth, cellular, NFC, RFID) can be attacked from outside the building",
+                "Wireless: Wi-Fi (IEEE 802.11), Bluetooth, cellular, satellite link, infra-red (IR), NFC and RFID can all be attacked from outside the building",
                 "Internet connections expose systems to attackers anywhere in the world",
-                "Internal devices (router, switch, access point) give control of traffic if compromised"
+                "Internal devices (router, switch, access point) give control of traffic if compromised",
+                "Internet connections (copper cable, optical fibre, Wi-Fi, cellular/5G) and their devices (modems, router-modems, wireless and 5G routers) are entry points"
+              ],
+              "confusable": [
+                "B3.3"
               ]
             }
           ]
@@ -446,7 +565,11 @@
                 "Port scanner and network mapper show which devices and open ports exist, revealing ways in",
                 "Registry checker finds suspicious or wrong settings in Windows that malware may have changed",
                 "Website vulnerability scanner tests sites for common flaws like SQL injection",
-                "Phishing simulations test users, showing who needs more training"
+                "Phishing simulations test users, showing who needs more training",
+                "Vulnerability detection and management software scans for known weaknesses and tracks each one until it is fixed"
+              ],
+              "confusable": [
+                "A2.6"
               ]
             },
             {
@@ -459,6 +582,9 @@
                 "Done before implementation, so design flaws are fixed before they cost money to change",
                 "Shows due diligence, proving the organisation took reasonable care over security",
                 "Third-party certification gives customers and partners confidence the system is secure"
+              ],
+              "aka": [
+                "Third-party review"
               ]
             },
             {
@@ -471,6 +597,13 @@
                 "Uses a range of attack techniques, so it finds weaknesses a real attacker would use",
                 "Checks against known lists (OWASP Top 10), so the most common weaknesses are covered",
                 "Produces a report listing weaknesses and fixes, so the organisation knows what to do next"
+              ],
+              "aka": [
+                "Pen testing",
+                "Ethical hacking"
+              ],
+              "confusable": [
+                "A2.4"
               ]
             },
             {
@@ -506,7 +639,15 @@
               "keyFacts": [
                 "Protects personal data and privacy, giving people control over their information",
                 "Applies to stored and transferred data, so data must be protected at rest and in transit",
-                "Covers anything that identifies a person, e.g. name, email, IP address or photo"
+                "Covers anything that identifies a person, e.g. name, email, IP address or photo",
+                "Covers personally identifying information (PII), so privacy must be protected wherever the data is held or sent"
+              ],
+              "confusable": [
+                "A3.1.2",
+                "A3.3.1a",
+                "A3.3.1b",
+                "A3.3.1c",
+                "C1.1.4"
               ]
             },
             {
@@ -518,7 +659,16 @@
               "keyFacts": [
                 "Unauthorised access is an offence, even if nothing is changed or stolen",
                 "Changing data without permission is an offence, e.g. altering or deleting records",
-                "Covers hacking and creating malware, so writing or spreading viruses is a crime"
+                "Covers hacking and creating malware, so writing or spreading viruses is a crime",
+                "The spec describes it as protecting personal data held by organisations from unauthorised access and modification",
+                "Organisations must exercise due care to meet their security obligations under GDPR, so poor security can leave them liable"
+              ],
+              "aka": [
+                "Computer Misuse Act",
+                "CMA"
+              ],
+              "confusable": [
+                "A3.1.1"
               ]
             }
           ]
@@ -538,6 +688,12 @@
                 "Limited purpose and accurate, so data is only used for the reason it was collected and kept correct",
                 "Minimum data for the minimum time, so less is at risk if there is a breach",
                 "Kept confidential and intact, so data is secured against loss, theft and damage"
+              ],
+              "aka": [
+                "Data protection principles"
+              ],
+              "confusable": [
+                "A3.1.1"
               ]
             },
             {
@@ -550,6 +706,13 @@
                 "Consent or a contract, e.g. a customer agrees, or the data is needed to deliver their order",
                 "Legitimate interest or vital interest, e.g. fraud prevention, or protecting someone's life",
                 "Legal requirement or public interest, e.g. sharing data with HMRC, or tasks for the public good"
+              ],
+              "aka": [
+                "Legal reasons for processing",
+                "Lawful bases"
+              ],
+              "confusable": [
+                "A3.1.1"
               ]
             },
             {
@@ -563,6 +726,13 @@
                 "Right to correct, erase or restrict, so wrong data is fixed and unwanted data removed",
                 "Right to object and to portability, so people can stop some uses and take their data elsewhere",
                 "Not subject to solely automated decisions, so a person can ask for a human to review the decision"
+              ],
+              "aka": [
+                "GDPR rights",
+                "Data subject rights"
+              ],
+              "confusable": [
+                "A3.1.1"
               ]
             }
           ]
@@ -584,10 +754,12 @@
               "examples": "Card entry; fingerprint scanners; CCTV; locked server cabinets.",
               "examTip": "Group them: locks, card entry, biometrics, surveillance, training.",
               "keyFacts": [
-                "Locks, mechanical or electronic, stop unauthorised people entering rooms",
-                "Card entry (NFC, RFID, QR, chip) controls and logs who goes where",
+                "Locks can be mechanical, electronic or network-connected, so access can be changed and logged remotely",
+                "Card entry (NFC, RFID, barcode/QR code, magnetic stripe or chip) controls and logs who goes where",
                 "Biometrics (fingerprint, iris, face, voice) can't be lent or lost like a card",
-                "CCTV, guards and alarms deter intruders and provide evidence"
+                "CCTV, guards and alarms deter intruders and provide evidence",
+                "Alarms on buildings, restricted areas and devices, plus protected cabling and locked cabinets, stop tampering with equipment",
+                "Staff training, so people challenge strangers and don't hold secure doors open"
               ]
             },
             {
@@ -600,7 +772,18 @@
                 "Types: full, differential and incremental, which trade backup speed against restore speed",
                 "On-site, off-site and cloud: off-site and cloud copies survive a fire or flood at the main site",
                 "RAID and archiving are not backups, because RAID copies deletions and corruption instantly",
-                "Restore a file, an image or the whole system, depending on how much was lost"
+                "Restore a file, an image or the whole system, depending on how much was lost",
+                "Hot site: a ready copy of systems that can take over almost at once; warm site: equipment in place, but data must be loaded first",
+                "Automated backups run on a schedule and are not forgotten; manual backups are flexible but easy to skip",
+                "Archiving moves old data to long-term storage to free space, whereas a backup is a copy kept to restore from",
+                "Data resilience means data stays available despite failures, e.g. through RAID, replication and backups"
+              ],
+              "aka": [
+                "Backups",
+                "Data backup"
+              ],
+              "confusable": [
+                "C1.1.3"
               ]
             },
             {
@@ -614,6 +797,10 @@
                 "Heuristics spot suspicious behaviour, so new malware without a signature can still be caught",
                 "File integrity checks spot changed system files, which can be a sign of infection",
                 "Responses (warn, block, quarantine, delete) stop the threat spreading"
+              ],
+              "aka": [
+                "Antivirus",
+                "Antivirus software"
               ]
             },
             {
@@ -627,6 +814,13 @@
                 "Application-layer awareness lets it understand traffic from specific apps, so it can block risky ones",
                 "Inbound and outbound rules stop attacks coming in and data leaking out",
                 "Filtering by address blocks known malicious IP addresses"
+              ],
+              "aka": [
+                "Firewall",
+                "Firewalls"
+              ],
+              "confusable": [
+                "A4.3"
               ]
             },
             {
@@ -639,7 +833,21 @@
                 "Single-factor uses one check, while multi-factor needs two or more, so a stolen password isn't enough",
                 "Factors are knowledge (password), possession (phone or token) and inherence (fingerprint)",
                 "Tokens (USB key, contactless card, code generator) prove the user has a physical item",
-                "Certificate-based authentication proves a device or server is genuine with a certificate signed by a Certificate Authority (PKI)"
+                "Certificate-based authentication proves a device or server is genuine with a certificate signed by a Certificate Authority (PKI)",
+                "Kerberos authenticates users on Windows and Linux networks with time-limited tickets, so passwords aren't sent to every service",
+                "Basic key exchange: client request, server response, the client authenticates the response, then the keys are exchanged",
+                "Tokens can be connected (USB key, smartcard and reader), contactless (Bluetooth dongle) or disconnected (an app or bank device that makes codes)",
+                "TLS (and older SSL) use server and client/device certificates issued through PKI by a CA; a self-signed certificate has no CA vouching for it",
+                "Location (IP address, MAC address, GPS) and behaviour (how you sign or type) can be extra factors"
+              ],
+              "aka": [
+                "User authentication",
+                "Multi-factor authentication",
+                "MFA"
+              ],
+              "confusable": [
+                "A4.1.6",
+                "B3.4.2-3"
               ]
             },
             {
@@ -653,6 +861,9 @@
                 "Role-based access is set by job role, so new staff get the right access automatically",
                 "Rule-based access applies rules to each user, e.g. only during working hours",
                 "Applies to apps, files and devices, so every resource is protected"
+              ],
+              "confusable": [
+                "A4.1.5"
               ]
             },
             {
@@ -676,7 +887,13 @@
                 "GPS and tracking software help locate lost or stolen devices",
                 "Screen locks after time or failed logins, so an unattended device can't be used",
                 "Wipe after too many failed attempts, so a thief can't keep guessing the passcode",
-                "Remote lock and wipe, so data on a lost device is protected even if it isn't found"
+                "Remote lock and wipe, so data on a lost device is protected even if it isn't found",
+                "Phone home: the device reports its location when it next connects, and tracking software logs where it has been"
+              ],
+              "aka": [
+                "Device-based security",
+                "Device security",
+                "Finding lost devices"
               ]
             }
           ]
@@ -707,7 +924,14 @@
                 "Symmetric uses one secret key (e.g. AES), so it is fast, but the key must be shared securely",
                 "Asymmetric uses public and private keys (e.g. RSA), so no secret key has to be shared",
                 "Used in VPNs, HTTPS and TOR, so traffic can't be read as it crosses the internet",
-                "End-to-end encryption in messaging means only sender and recipient can read messages"
+                "End-to-end encryption in messaging means only sender and recipient can read messages",
+                "Diffie-Hellman key exchange lets two parties agree a shared secret key over an open network without ever sending the key",
+                "TOR (The Onion Router) wraps traffic in layers of encryption and passes it through relays, hiding who is talking to whom",
+                "Digital certificates from certificate authorities prove a public key belongs to the real site, which is how HTTPS is trusted",
+                "Encryption is built into smart, mobile and embedded devices, and secure message apps use end-to-end encryption"
+              ],
+              "confusable": [
+                "A4.3"
               ]
             }
           ]
@@ -726,7 +950,13 @@
                 "MAC filtering and hiding the SSID add small obstacles, but both are easily bypassed by spoofing or scanning",
                 "Use WPA2/WPA3, so traffic is strongly encrypted",
                 "Attacks include Evil Twin, piggybacking and sniffing, which steal access or data",
-                "Change defaults and use VPNs and firewalls, so known default passwords can't be used"
+                "Change defaults and use VPNs and firewalls, so known default passwords can't be used",
+                "Wi-Fi Protected Setup (WPS) joins devices with a button or PIN, but the PIN can be brute-forced, so it should be turned off",
+                "Block and allow lists control which devices may connect, and unsecured access points let anyone piggyback on the network"
+              ],
+              "confusable": [
+                "A4.2.2",
+                "A4.1.4"
               ]
             },
             {
