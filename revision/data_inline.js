@@ -19012,6 +19012,209 @@ const INLINE_UNITS = {
           "back": "Expect attacks, least privilege, don't rely on secrecy, follow standards (ISO 27000)."
         },
         {
+          "id": "a35",
+          "section": "A",
+          "code": "A1.1",
+          "front": "Name the four types of internal threat.",
+          "back": "Employee sabotage, accidental or deliberate damage, weak security measures/unsafe practices, and accidental loss or disclosure."
+        },
+        {
+          "id": "a36",
+          "section": "A",
+          "code": "A1.2.4",
+          "front": "Phishing vs spear phishing vs whaling?",
+          "back": "Phishing: mass fake emails. Spear phishing: aimed at one person using research. Whaling: spear phishing aimed at senior executives."
+        },
+        {
+          "id": "a37",
+          "section": "A",
+          "code": "A1.2.1",
+          "front": "What is scareware?",
+          "back": "A form of ransomware that shows fake virus warnings to scare users into paying for a useless fix."
+        },
+        {
+          "id": "a38",
+          "section": "A",
+          "code": "A1.2.1",
+          "front": "What is a web beacon?",
+          "back": "A tiny hidden image in an email or web page that reports when and where it was opened: a form of spyware."
+        },
+        {
+          "id": "a39",
+          "section": "A",
+          "code": "A1.2.1",
+          "front": "Worm vs trojan?",
+          "back": "Worm: copies itself across networks with no user action. Trojan: pretends to be useful software and doesn't copy itself."
+        },
+        {
+          "id": "a40",
+          "section": "A",
+          "code": "A1.2.4",
+          "front": "What is DNS spoofing?",
+          "back": "Giving a fake IP address for a real domain name, so users land on a lookalike site that steals their details."
+        },
+        {
+          "id": "a41",
+          "section": "A",
+          "code": "A1.2.5",
+          "front": "Name four ways an attacker can get into a secure area.",
+          "back": "Tailgating, forced entry, impersonation and coercion."
+        },
+        {
+          "id": "a42",
+          "section": "A",
+          "code": "A1.3.2",
+          "front": "Give three kinds of compensation a breach can cost.",
+          "back": "Refunds, identity-protection/credit-score costs, payments for undelivered contracted services, discounts or write-offs to keep customers."
+        },
+        {
+          "id": "a43",
+          "section": "A",
+          "code": "A1.4.2",
+          "front": "What does NIST provide, according to the spec?",
+          "back": "News: reports and advisories on recent cyber security activity. NIST is in the USA."
+        },
+        {
+          "id": "a44",
+          "section": "A",
+          "code": "A2.1.2",
+          "front": "Name the types of password manager.",
+          "back": "On one device, synchronised between devices, cloud based, and ones that generate passwords."
+        },
+        {
+          "id": "a45",
+          "section": "A",
+          "code": "A2.1.2",
+          "front": "Why set a minimum password age?",
+          "back": "So users can't change a new password straight back to an old one."
+        },
+        {
+          "id": "a46",
+          "section": "A",
+          "code": "A2.1.3",
+          "front": "Give two risks of using illegal copies of software.",
+          "back": "No security support or updates, and they may contain backdoors or malware."
+        },
+        {
+          "id": "a47",
+          "section": "A",
+          "code": "A2.3",
+          "front": "Name the wireless attack vectors in the spec.",
+          "back": "Wi-Fi (IEEE 802.11), Bluetooth, cellular, satellite link, infra-red, NFC and RFID."
+        },
+        {
+          "id": "a48",
+          "section": "A",
+          "code": "A2.4",
+          "front": "Name the tools and methods for assessing vulnerabilities.",
+          "back": "Port scanner, network mapper, registry checker, website vulnerability scanner, vulnerability management software, assessing users."
+        },
+        {
+          "id": "a49",
+          "section": "A",
+          "code": "A3.3.1",
+          "front": "What does the Computer Misuse Act expect of organisations?",
+          "back": "To exercise due care to meet their security obligations under GDPR."
+        },
+        {
+          "id": "a50",
+          "section": "A",
+          "code": "A3.3.1",
+          "front": "Name the six legal reasons for processing personal data.",
+          "back": "Consent, contract, legitimate interest, vital interest, legal requirement and public interest."
+        },
+        {
+          "id": "a51",
+          "section": "A",
+          "code": "A4.1.2",
+          "front": "Hot site vs warm site?",
+          "back": "Hot: ready to take over almost at once. Warm: equipment in place, but systems and data must be loaded first."
+        },
+        {
+          "id": "a52",
+          "section": "A",
+          "code": "A4.1.2",
+          "front": "Archiving vs backup?",
+          "back": "Archiving moves old data to long-term storage to free space. A backup is a copy kept so data can be restored."
+        },
+        {
+          "id": "a53",
+          "section": "A",
+          "code": "A4.1.5",
+          "front": "What is Kerberos?",
+          "back": "Ticket-based network authentication for Windows and Linux, so passwords aren't sent to every service."
+        },
+        {
+          "id": "a54",
+          "section": "A",
+          "code": "A4.1.5",
+          "front": "What are the steps of the basic key exchange process?",
+          "back": "Client request, server response, authentication of the server's response, then key exchange."
+        },
+        {
+          "id": "a55",
+          "section": "A",
+          "code": "A4.1.5",
+          "front": "Name the three types of security token.",
+          "back": "Connected (USB key, smartcard + reader), contactless (Bluetooth dongle), disconnected (code-generating app or device)."
+        },
+        {
+          "id": "a56",
+          "section": "A",
+          "code": "A4.1.5",
+          "front": "What is a self-signed certificate?",
+          "back": "A certificate made by its owner, not a Certificate Authority, so browsers can't trust it automatically."
+        },
+        {
+          "id": "a57",
+          "section": "A",
+          "code": "A4.2.2",
+          "front": "What does Diffie-Hellman key exchange do?",
+          "back": "Lets two parties agree a shared secret key over an open network without ever sending the key."
+        },
+        {
+          "id": "a58",
+          "section": "A",
+          "code": "A4.2.2",
+          "front": "Why does HTTPS use both asymmetric and symmetric encryption?",
+          "back": "Asymmetric encryption safely sets up a shared session key; symmetric encryption then encrypts the data quickly."
+        },
+        {
+          "id": "a59",
+          "section": "A",
+          "code": "A4.2.2",
+          "front": "What is TOR?",
+          "back": "The Onion Router: traffic wrapped in layers of encryption and passed through relays, hiding who is talking to whom."
+        },
+        {
+          "id": "a60",
+          "section": "A",
+          "code": "A4.3",
+          "front": "Why turn off Wi-Fi Protected Setup (WPS)?",
+          "back": "Its PIN method can be brute-forced, letting an attacker join the network."
+        },
+        {
+          "id": "a61",
+          "section": "A",
+          "code": "A4.3",
+          "front": "Name four known wireless vulnerabilities.",
+          "back": "Unsecured access points, piggybacking, Evil Twin (fake access point), and sniffing/eavesdropping."
+        },
+        {
+          "id": "a62",
+          "section": "A",
+          "code": "A4.1.9",
+          "front": "Give four device-based security measures.",
+          "back": "Timed screen lock, lock after failed logins, wipe/factory reset after failed logins, remote lock/wipe of a lost device."
+        },
+        {
+          "id": "a63",
+          "section": "A",
+          "code": "A4.1.1",
+          "front": "Name the card entry types in the spec.",
+          "back": "NFC, RFID, barcode/QR code, magnetic stripe, and embedded chip."
+        },
+        {
           "id": "b1",
           "section": "B",
           "code": "B1.1.1",
@@ -19166,6 +19369,160 @@ const INLINE_UNITS = {
           "back": "Captures and inspects traffic: for troubleshooting, or by attackers to eavesdrop."
         },
         {
+          "id": "b23",
+          "section": "B",
+          "code": "B1.1.1",
+          "front": "LAN vs WLAN vs SAN?",
+          "back": "LAN: one site. WLAN: a LAN using Wi-Fi. SAN: a dedicated high-speed network just for storage."
+        },
+        {
+          "id": "b24",
+          "section": "B",
+          "code": "B1.2",
+          "front": "What is an ad-hoc topology?",
+          "back": "A mix of wired and wireless links set up as needed, e.g. for BYOD devices."
+        },
+        {
+          "id": "b25",
+          "section": "B",
+          "code": "B1.4.3",
+          "front": "Name four IoT security issues.",
+          "back": "Default passwords, missing patches, insecure APIs, easily intercepted Zigbee/Bluetooth 5, botnets, spying via cameras."
+        },
+        {
+          "id": "b26",
+          "section": "B",
+          "code": "B1.4.3",
+          "front": "Give three features of Software-Defined Networking (SDN).",
+          "back": "Segmentation, remote management, automation, scalability and reduced hardware."
+        },
+        {
+          "id": "b27",
+          "section": "B",
+          "code": "B3.1.1",
+          "front": "Name the four layers of the TCP/IP model.",
+          "back": "Application, transport, internet, and network access (link)."
+        },
+        {
+          "id": "b28",
+          "section": "B",
+          "code": "B3.1.4",
+          "front": "IPv4 vs IPv6 address format?",
+          "back": "IPv4: 32 bits, four numbers 0-255 with dots. IPv6: 128 bits, eight groups of hex digits with colons."
+        },
+        {
+          "id": "b29",
+          "section": "B",
+          "code": "B3.1.4",
+          "front": "What is the APIPA range and what does it mean?",
+          "back": "169.254.0.1 to 169.254.254.255: the device couldn't reach a DHCP server, so it gave itself an address."
+        },
+        {
+          "id": "b30",
+          "section": "B",
+          "code": "B3.2",
+          "front": "What is a trust relationship between domains?",
+          "back": "A link that lets users in one domain use resources in another."
+        },
+        {
+          "id": "b31",
+          "section": "B",
+          "code": "B3.4.1",
+          "front": "Describe DNS resolution.",
+          "back": "Check the cache; then a resolver asks a root server, the TLD server (.com), then the domain's authoritative server for the IP."
+        },
+        {
+          "id": "b32",
+          "section": "B",
+          "code": "B3.4.1",
+          "front": "What is reverse DNS?",
+          "back": "Looking up the domain name for an IP address."
+        },
+        {
+          "id": "b33",
+          "section": "B",
+          "code": "B3.4.2",
+          "front": "Name three directory services.",
+          "back": "Active Directory, Open Directory and OpenLDAP."
+        },
+        {
+          "id": "b34",
+          "section": "B",
+          "code": "B3.4.3",
+          "front": "PAP vs CHAP vs EAP?",
+          "back": "PAP: plain-text password. CHAP: challenge-response, password not sent. EAP: a framework for stronger methods."
+        },
+        {
+          "id": "b35",
+          "section": "B",
+          "code": "B3.4.3",
+          "front": "What is single sign-on (SSO)?",
+          "back": "One login that gives access to many systems."
+        },
+        {
+          "id": "b36",
+          "section": "B",
+          "code": "B3.4.4",
+          "front": "What are the four steps of DHCP allocation?",
+          "back": "Discover, Offer, Request, Acknowledge (DORA)."
+        },
+        {
+          "id": "b37",
+          "section": "B",
+          "code": "B3.4.4",
+          "front": "Dynamic vs automatic DHCP allocation?",
+          "back": "Dynamic: an address leased for a set time. Automatic: the device keeps a permanent address from the pool."
+        },
+        {
+          "id": "b38",
+          "section": "B",
+          "code": "B3.4.5",
+          "front": "IGP vs EGP?",
+          "back": "IGP: routes within one organisation's network. EGP (e.g. BGP): routes between networks across the internet."
+        },
+        {
+          "id": "b39",
+          "section": "B",
+          "code": "B3.4.5",
+          "front": "What is a routing table?",
+          "back": "A router's list of destination networks and the next hop to reach each one."
+        },
+        {
+          "id": "b40",
+          "section": "B",
+          "code": "B3.4.6",
+          "front": "Name two ways of providing remote access.",
+          "back": "Dial-up over telephone lines, or a VPN over the internet."
+        },
+        {
+          "id": "b41",
+          "section": "B",
+          "code": "B3.5.2",
+          "front": "What are web services?",
+          "back": "Apps sharing data and functions using HTTP/HTTPS and XML, whatever their OS or programming language."
+        },
+        {
+          "id": "b42",
+          "section": "B",
+          "code": "B3.5.2",
+          "front": "How does email find the right destination server?",
+          "back": "The sending server looks up the recipient domain's MX record in DNS to find its mail server."
+        },
+        {
+          "id": "b43",
+          "section": "B",
+          "code": "B3.5.2",
+          "front": "What is CaaS?",
+          "back": "Communication as a Service: phone, video and messaging rented from a cloud provider."
+        },
+        {
+          "id": "b44",
+          "section": "B",
+          "code": "B2.3",
+          "front": "Name the network monitoring tools in the spec.",
+          "back": "Remote access admin tools, performance monitor, events and logs viewer, vulnerability scanner, packet sniffer."
+        },
+        {
           "id": "c1",
           "section": "C",
           "code": "C1.1.1",
@@ -19234,6 +19591,69 @@ const INLINE_UNITS = {
           "code": "C1.1.4",
           "front": "Key elements of a data protection policy?",
           "back": "A Data Protection Officer, GDPR principles, staff training, and covering contractors."
+        },
+        {
+          "id": "c11",
+          "section": "C",
+          "code": "C1.1.1",
+          "front": "What happens at each stage of Plan-Do-Check-Act?",
+          "back": "Plan: find risks and set controls. Do: put them in place. Check: monitor and audit. Act: improve."
+        },
+        {
+          "id": "c12",
+          "section": "C",
+          "code": "C1.1",
+          "front": "Name the security-related IT policies in the spec.",
+          "back": "Cyber security (PDCA), security audits, backup, data protection, incident response, disaster recovery, external services."
+        },
+        {
+          "id": "c13",
+          "section": "C",
+          "code": "C1.1.6",
+          "front": "Incident response vs disaster recovery policy?",
+          "back": "Incident response: how to react to an attack or breach. Disaster recovery: how to restore systems after a major disruption."
+        },
+        {
+          "id": "c14",
+          "section": "C",
+          "code": "C1.1.6",
+          "front": "Which plans can disaster recovery triage activate?",
+          "back": "The cyber security incident response, the business continuity plan, or the disaster recovery plan."
+        },
+        {
+          "id": "c15",
+          "section": "C",
+          "code": "C1.1.5",
+          "front": "Which communications should an incident response policy set out?",
+          "back": "A contact phone number plus a backup, and a conference call facility."
+        },
+        {
+          "id": "c16",
+          "section": "C",
+          "code": "C1.1.7",
+          "front": "Which support terms go in an external services policy?",
+          "back": "Service time/availability, response time, time to fix, and escalation procedures."
+        },
+        {
+          "id": "c17",
+          "section": "C",
+          "code": "C1.1.2",
+          "front": "What does a security audit check against?",
+          "back": "Internal policies and external regulations and laws, within set goals and scope, then reports required improvements."
+        },
+        {
+          "id": "c18",
+          "section": "C",
+          "code": "C1.1.3",
+          "front": "What else should a backup policy cover besides data, method and schedule?",
+          "back": "Storage strategy, who is responsible, testing, legal/regulatory compliance, and emergency/recovery procedures."
+        },
+        {
+          "id": "c19",
+          "section": "C",
+          "code": "C1.1.4",
+          "front": "Who does a data protection policy apply to?",
+          "back": "Staff, and external contractors, consultants and vendors who handle the organisation's data."
         },
         {
           "id": "d1",
@@ -19318,6 +19738,76 @@ const INLINE_UNITS = {
           "code": "D1.1.1",
           "front": "Steps to isolate a seized device from networks?",
           "back": "Photograph the screen, then cut its connections (power off, airplane mode, Faraday bag)."
+        },
+        {
+          "id": "d13",
+          "section": "D",
+          "code": "D1.1.1",
+          "front": "What must be in place before seizing a device?",
+          "back": "Legal permission, and a plan for that kind of device: passwords/PINs, chargers and cables, packaging."
+        },
+        {
+          "id": "d14",
+          "section": "D",
+          "code": "D1.1.1",
+          "front": "How can a device that may be communicating be isolated?",
+          "back": "Photograph the screen, then power off or remove the battery, use airplane mode, disable wireless, or use a Faraday bag."
+        },
+        {
+          "id": "d15",
+          "section": "D",
+          "code": "D1.1.2",
+          "front": "Name four challenges of live forensics.",
+          "back": "Data changing in situ, risk of corruption, capturing RAM, capturing remote data, and losing temporary files."
+        },
+        {
+          "id": "d16",
+          "section": "D",
+          "code": "D1.1.4",
+          "front": "How is an incident scene documented?",
+          "back": "Secure it, then record plans, photos and diagrams, contemporaneous notes and witness statements."
+        },
+        {
+          "id": "d17",
+          "section": "D",
+          "code": "D2.1.1",
+          "front": "Give three examples of system-generated data.",
+          "back": "System Volume Information, hibernation files, shadow copies, crash dumps, page files, sync files."
+        },
+        {
+          "id": "d18",
+          "section": "D",
+          "code": "D2.1.4",
+          "front": "Name the forms of visual evidence.",
+          "back": "Photos, videos and screenshots, with date-time stamps and metadata."
+        },
+        {
+          "id": "d19",
+          "section": "D",
+          "code": "D2.1.5",
+          "front": "How do investigators guard against false positives?",
+          "back": "Define signatures and search criteria, know tool error rates, review positives manually, feed false positives back."
+        },
+        {
+          "id": "d20",
+          "section": "D",
+          "code": "D2.2.1",
+          "front": "What can forensic findings provide evidence of?",
+          "back": "A crime, a regulatory breach, a civil or contract breach, an internal policy breach, a cyber attack, or negligence."
+        },
+        {
+          "id": "d21",
+          "section": "D",
+          "code": "D2.3",
+          "front": "What should the incident analysis in a report identify?",
+          "back": "Errors in procedures and preventative measures, unforeseen problems, delays in detection, and remedial actions."
+        },
+        {
+          "id": "d22",
+          "section": "D",
+          "code": "D2.3",
+          "front": "Which protection measures should a report recommend improving?",
+          "back": "Physical, software, hardware, processes and procedures, and training."
         }
       ]
     },
@@ -20938,6 +21428,1248 @@ const INLINE_UNITS = {
             "reject": []
           },
           "context": ""
+        },
+        {
+          "id": "a-extra-1",
+          "part": "",
+          "section": "A",
+          "code": "A1.4",
+          "marks": 1,
+          "commandWord": "State",
+          "slots": 1,
+          "context": "",
+          "question": "State **one** type of information the National Cyber Security Centre (NCSC) publishes to help organisations keep up with changing threats.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for a correct answer.",
+            "points": [
+              "Latest threat reports",
+              "Malware analysis",
+              "News: reports and advisories on recent activity"
+            ],
+            "accept": [],
+            "reject": [
+              "Laws or fines (the NCSC is not a regulator)"
+            ]
+          },
+          "modelAnswer": "Threat reports on the latest attacks."
+        },
+        {
+          "id": "a-extra-2",
+          "part": "",
+          "section": "A",
+          "code": "A2.2",
+          "marks": 2,
+          "commandWord": "State",
+          "slots": 2,
+          "context": "",
+          "question": "State **two** sources of up-to-date information about known vulnerabilities in a company's router.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each correct source, up to 2 marks.",
+            "points": [
+              "The manufacturer's website",
+              "A forum or technical help website for IT professionals / cyber security specialists",
+              "A third-party website specialising in that hardware or software (e.g. a vulnerability database)"
+            ],
+            "accept": [],
+            "reject": [
+              "Social media posts",
+              "Asking staff"
+            ]
+          },
+          "modelAnswer": "1. The router manufacturer's website\n2. A cyber security professionals' forum"
+        },
+        {
+          "id": "a-extra-3",
+          "part": "",
+          "section": "A",
+          "code": "A2.3",
+          "marks": 2,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A warehouse uses RFID tags on its stock, Bluetooth barcode scanners and a Wi-Fi network.",
+          "question": "Explain **one** way the warehouse's wireless technology could be used as an attack vector.",
+          "traps": [
+            "An attack vector is the route in: link the wireless technology to how an attacker would use it."
+          ],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying a point and 1 more for a linked expansion, up to 2 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Bluetooth scanners can be reached by an attacker nearby without physical access",
+                "so data sent from the scanners could be intercepted or the devices attacked"
+              ],
+              [
+                "RFID tags can be read from a distance",
+                "so stock data could be copied or tags cloned without anyone noticing"
+              ],
+              [
+                "Wi-Fi signals leak beyond the building",
+                "so an attacker in the car park could try to join or eavesdrop on the network"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "Wi-Fi signals reach the car park (1), so an attacker outside could try to join the network or sniff the traffic without entering the building (1)."
+        },
+        {
+          "id": "a-extra-4",
+          "part": "",
+          "section": "A",
+          "code": "A2.4",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain **two** tools or methods an IT team could use to assess the vulnerabilities of its network before an attack happens.",
+          "traps": [
+            "The question asks how to find weaknesses, not how to block attacks."
+          ],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Port scanner",
+                "shows which ports are open, so unused ones can be closed before attackers find them"
+              ],
+              [
+                "Network mapper / system discovery",
+                "finds every device on the network, including unknown or rogue ones"
+              ],
+              [
+                "Vulnerability detection and management software",
+                "finds known weaknesses and tracks each one until it is patched"
+              ],
+              [
+                "Website vulnerability scanner",
+                "tests web apps for flaws such as SQL injection"
+              ],
+              [
+                "Registry checker",
+                "finds suspicious or wrong Windows settings that malware may have changed"
+              ],
+              [
+                "Assessing user vulnerabilities, e.g. a simulated phishing email",
+                "shows which staff need more training"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": [
+              "Antivirus, firewalls or backups: they protect, they do not assess"
+            ]
+          },
+          "modelAnswer": "1. A port scanner shows which ports are open (1), so the team can close any that are not needed before an attacker uses them (1).\n2. A simulated phishing email assesses user vulnerabilities (1), showing which staff click and need more training (1)."
+        },
+        {
+          "id": "a-extra-5",
+          "part": "",
+          "section": "A",
+          "code": "A2.5",
+          "marks": 2,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A hospital trust is about to build a new network for its patient records.",
+          "question": "Explain **one** benefit of having an independent third party review the network design before it is built.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying a point and 1 more for a linked expansion, up to 2 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Design flaws are found before implementation",
+                "so they are fixed cheaply instead of after the network is built and in use"
+              ],
+              [
+                "It establishes due diligence",
+                "showing the trust took reasonable care of patient data if there is a breach or an investigation"
+              ],
+              [
+                "It can lead to third-party certification",
+                "so patients and partners can trust that the network meets a recognised standard"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "An independent review shows due diligence (1), so if patient data were ever breached the trust could prove it took reasonable care over security (1)."
+        },
+        {
+          "id": "a-extra-6",
+          "part": "",
+          "section": "A",
+          "code": "A2.6",
+          "marks": 3,
+          "commandWord": "Describe",
+          "slots": 0,
+          "context": "",
+          "question": "Describe how penetration testing helps an online retailer protect its website.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each descriptive point, up to 3 marks.",
+            "points": [
+              "An authorised, simulated attack using a range of techniques to find weak spots",
+              "Checks the site against lists of known vulnerabilities, e.g. the OWASP Top 10",
+              "Produces a report, in an appropriate format, of the weaknesses found and how to fix them",
+              "Finds the weaknesses before real attackers do, so they can be fixed"
+            ],
+            "accept": [],
+            "reject": [
+              "Hacking without permission"
+            ]
+          },
+          "modelAnswer": "A tester is given permission to attack the website using the same techniques as criminals (1). They check it against known vulnerabilities such as the OWASP Top 10 (1) and write a report of what they found and how to fix it, so the retailer can close the gaps before a real attacker uses them (1)."
+        },
+        {
+          "id": "a-extra-7",
+          "part": "",
+          "section": "A",
+          "code": "A2.7",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A small online shop is worried that customers' card details could be stolen from its website.",
+          "question": "Explain **two** passive risk management measures the shop could use.",
+          "traps": [
+            "Passive measures transfer, avoid or accept the risk. Adding security controls is not passive."
+          ],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Risk transfer: commission a payment service provider to take the card payments",
+                "so card details are never stored by the shop and the provider carries that risk"
+              ],
+              [
+                "Risk avoidance: stop taking or storing card details",
+                "so the risk of those details being stolen no longer exists"
+              ],
+              [
+                "Risk acceptance: accept a small remaining risk",
+                "when protecting against it would cost more than the likely loss"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": [
+              "Adding firewalls, encryption or antivirus (these are active controls)",
+              "Insurance named on its own as the only measure (credit once as transfer)"
+            ]
+          },
+          "modelAnswer": "1. Transfer the risk by using a payment service provider (1), so customers' card details go to the provider and are never stored on the shop's website (1).\n2. Accept a small risk that remains (1), because extra protection would cost more than the loss it would prevent (1)."
+        },
+        {
+          "id": "a-extra-8",
+          "part": "",
+          "section": "A",
+          "code": "A3.1",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "An employee uses a colleague's login to look at customer records out of curiosity, then changes one customer's address for a friend.",
+          "question": "Explain how legislation applies to this incident.",
+          "traps": [
+            "Two laws apply: one to what the employee did, one to what the company must do."
+          ],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Computer Misuse Act 1990: using a colleague's login is unauthorised access",
+                "so the employee has committed an offence even though they work there"
+              ],
+              [
+                "Computer Misuse Act 1990: changing the customer's address is unauthorised modification of data",
+                "which is a further offence"
+              ],
+              [
+                "GDPR: the company must keep personal data confidential and accurate",
+                "so this is a personal data breach it may have to report, and it could be fined"
+              ],
+              [
+                "The company must take due care to meet its GDPR security obligations",
+                "e.g. stopping shared logins, or it could be held responsible"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. Using a colleague's login to read customer records is unauthorised access under the Computer Misuse Act (1), so the employee has committed a criminal offence (1).\n2. Under GDPR the company must keep customers' data confidential and accurate (1), so the changed address is a breach it must deal with and could be fined for (1)."
+        },
+        {
+          "id": "a-extra-9",
+          "part": "",
+          "section": "A",
+          "code": "A3.2",
+          "marks": 2,
+          "commandWord": "State",
+          "slots": 2,
+          "context": "",
+          "question": "State **two** areas that UK data protection and computer misuse legislation applies to.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each correct area, up to 2 marks.",
+            "points": [
+              "Protection of data, in storage and when transferred",
+              "Privacy / personally identifying information (PII)",
+              "Unauthorised access to computers or devices",
+              "Unauthorised access to and modification of data"
+            ],
+            "accept": [],
+            "reject": []
+          },
+          "modelAnswer": "1. Protecting data when it is stored and transferred\n2. Unauthorised access to computers"
+        },
+        {
+          "id": "a-extra-10",
+          "part": "",
+          "section": "A",
+          "code": "A4.2",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A firm's sales team carries laptops holding customer data and connects to head office over public Wi-Fi.",
+          "question": "Explain how encryption should be used to protect the customer data.",
+          "traps": [
+            "Cover data at rest (on the laptop) and data in transit (over the Wi-Fi)."
+          ],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Storage encryption (full-disk) on the laptops",
+                "so if a laptop is lost or stolen the data on it cannot be read"
+              ],
+              [
+                "A VPN for connections to head office",
+                "so traffic over public Wi-Fi is encrypted and unreadable if intercepted"
+              ],
+              [
+                "HTTPS/TLS for web-based systems",
+                "so data in transit is encrypted and the server is proved genuine by its certificate"
+              ],
+              [
+                "End-to-end encrypted messaging for sharing customer details",
+                "so only the sender and recipient can read the messages"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. The laptops should use full-disk storage encryption (1), so a laptop left on a train is useless to whoever finds it (1).\n2. Staff should connect through a VPN (1), so customer data sent over public Wi-Fi is encrypted and cannot be read if intercepted (1)."
+        },
+        {
+          "id": "a-extra-11",
+          "part": "",
+          "section": "A",
+          "code": "A4.2.2",
+          "marks": 2,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain **one** advantage of asymmetric encryption over symmetric encryption.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying a point and 1 more for a linked expansion, up to 2 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "No secret key has to be shared in advance",
+                "because the public key can be given to anyone and only the private key decrypts"
+              ],
+              [
+                "It supports digital certificates and signatures",
+                "so a website or sender can prove who they are"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": [
+              "\"It is faster\" (symmetric encryption is faster)"
+            ]
+          },
+          "modelAnswer": "The public key can be shared openly (1), so the two sides never have to send a secret key that could be intercepted (1)."
+        },
+        {
+          "id": "a-extra-12",
+          "part": "",
+          "section": "A",
+          "code": "A4.4",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A council is designing a new online system for residents' council tax accounts.",
+          "question": "Explain **two** principles the designers should follow so that security is built into the system.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Expect attacks to happen and plan for them",
+                "so defences and incident plans are designed in, not added after a breach"
+              ],
+              [
+                "Design the system to run on the fewest privileges",
+                "so a compromised account or process can only do limited damage"
+              ],
+              [
+                "Assume everyone will get access to the system design",
+                "so security depends on strong controls, not on hiding how it works"
+              ],
+              [
+                "Avoid reliance on secrecy / obscurity",
+                "because hidden details are eventually discovered"
+              ],
+              [
+                "Comply with information security standards such as ISO 27000",
+                "so the design meets a recognised benchmark and shows due diligence"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. The designers should expect attacks (1), so features such as logging and account lockout are part of the design from the start (1).\n2. The system should run on the fewest privileges (1), so a resident's account can only see their own council tax record if it is hijacked (1)."
+        },
+        {
+          "id": "a-extra-13",
+          "part": "",
+          "section": "A",
+          "code": "A4.1.5",
+          "marks": 4,
+          "commandWord": "Describe",
+          "slots": 0,
+          "context": "",
+          "question": "Describe the basic key exchange process used when a client connects securely to a server.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each step, in a sensible order, up to 4 marks.",
+            "points": [
+              "The client sends a request to the server",
+              "The server responds, e.g. with its certificate / public key",
+              "The client authenticates the server's response, e.g. checks the certificate with a Certificate Authority",
+              "Keys are exchanged to set up the encrypted session"
+            ],
+            "accept": [],
+            "reject": []
+          },
+          "modelAnswer": "The client sends a request to connect (1). The server responds with its certificate (1). The client checks that the response is genuine, for example that a trusted Certificate Authority signed the certificate (1). The two then exchange keys and use them to encrypt the session (1)."
+        },
+        {
+          "id": "a-extra-14",
+          "part": "",
+          "section": "A",
+          "code": "A4.1.2",
+          "marks": 9,
+          "commandWord": "Evaluate",
+          "slots": 0,
+          "context": "An online travel agent takes bookings 24 hours a day. It is deciding whether to pay for a hot site or a warm site for disaster recovery.",
+          "question": "Evaluate whether the travel agent should choose a hot site or a warm site.",
+          "traps": [
+            "Weigh both options against the scenario, then give a judgement that follows from your points."
+          ],
+          "markScheme": {
+            "type": "levels",
+            "focus": "A hot site against a warm site for an online travel agent that takes bookings all day, every day, ending with a supported judgement.",
+            "indicative": [
+              "Hot site: duplicate systems kept up to date, so it takes over almost at once and bookings carry on",
+              "Hot site: very little lost revenue or reputational damage during a disaster",
+              "Hot site: expensive, because a second set of systems must be run and kept in sync all the time",
+              "Warm site: cheaper; equipment is ready but systems and data must be restored first",
+              "Warm site: hours or longer of downtime, so lost bookings, refunds and complaints",
+              "Warm site depends on recent off-site or cloud backups being available and tested",
+              "How long the business can afford to be offline, and how likely a disaster is",
+              "Either option still needs a disaster recovery policy with triage, roles and testing",
+              "Judgement: a justified choice linked to the agent, e.g. hot site for the booking system and warm for less critical systems"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "A hot site would let the travel agent switch over almost immediately because its systems are already running and up to date. Customers could keep booking, so the agent would lose very little income or trust. However, it is the most expensive choice: a second set of servers has to be paid for and kept in sync all the time, even though it may never be used.\n\nA warm site is much cheaper because only the equipment is kept ready. The drawback is time: systems and the latest data must be restored before work can resume, which could take hours. For a business that takes bookings around the clock, that means lost sales, refunds and angry reviews. A warm site also relies on recent, tested backups being available off-site.\n\nThe right choice depends on how long the agent can afford to be offline. Because online booking is the whole business, even a few hours of downtime is costly. Overall, the agent should use a hot site for the booking system, where every minute matters, and a warm site for less critical systems such as internal HR, which balances cost against the risk of lost bookings."
+        },
+        {
+          "id": "b-extra-1",
+          "part": "",
+          "section": "B",
+          "code": "B1.2",
+          "marks": 2,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A college wants a network where students' own laptops and phones can join easily alongside the wired PCs.",
+          "question": "Explain **one** security risk of using an ad-hoc topology for this network.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying a point and 1 more for a linked expansion, up to 2 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Devices join as needed, with no fixed plan",
+                "so it is hard to control or monitor which devices are connected, and an infected laptop could join"
+              ],
+              [
+                "Wired and wireless links are mixed",
+                "so the wireless parts can be intercepted, and personal devices may not be patched"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "Devices join whenever they like with no fixed plan (1), so IT cannot easily see or control what is connected and an infected student laptop could spread malware (1)."
+        },
+        {
+          "id": "b-extra-2",
+          "part": "",
+          "section": "B",
+          "code": "B1.3",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A dental practice with eight PCs shares patient records directly between the PCs (peer-to-peer).",
+          "question": "Explain **two** security benefits to the practice of changing to a client/server network.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Accounts and permissions are controlled centrally on the server",
+                "so staff only see the records they need and leavers can be removed in one place"
+              ],
+              [
+                "Backups are made centrally from the server",
+                "so all patient records are backed up reliably, not left to each PC"
+              ],
+              [
+                "Security updates and antivirus can be managed centrally",
+                "so no PC is left unprotected"
+              ],
+              [
+                "Records are held on one server that can be kept in a locked room",
+                "so they are physically protected"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. User accounts would be managed on the server (1), so the practice manager can control who sees which patient records from one place (1).\n2. All records would be stored on the server (1), so they can be backed up every night in one go instead of relying on each PC (1)."
+        },
+        {
+          "id": "b-extra-3",
+          "part": "",
+          "section": "B",
+          "code": "B2.2",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain **two** security issues of staff using USB memory sticks to take work home.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Sticks are small and easily lost or stolen",
+                "so unencrypted data on them can be read by whoever finds them, breaching GDPR"
+              ],
+              [
+                "They can carry malware between home and work",
+                "so an infection on a home PC can be brought into the network"
+              ],
+              [
+                "Files can be copied quickly and without trace",
+                "so data can be leaked or intercepted"
+              ],
+              [
+                "Media can fail or become corrupted",
+                "so the only copy of someone's work may be lost"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense",
+              "Encryption or secure disposal given as part of the expansion"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. A memory stick can easily be lost on the way home (1), and if it isn't encrypted anyone who finds it can read the data (1).\n2. The stick could pick up malware from a home PC (1) and spread it to the network when it is plugged back in at work (1)."
+        },
+        {
+          "id": "b-extra-4",
+          "part": "",
+          "section": "B",
+          "code": "B2.3",
+          "marks": 2,
+          "commandWord": "State",
+          "slots": 2,
+          "context": "",
+          "question": "State **two** network monitoring, management or troubleshooting tools an administrator could use to investigate a slow network.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each correct tool, up to 2 marks.",
+            "points": [
+              "Performance monitor",
+              "Events and logs viewer",
+              "Network analyser / packet sniffer",
+              "Remote access administration tool",
+              "Vulnerability scanner"
+            ],
+            "accept": [],
+            "reject": []
+          },
+          "modelAnswer": "1. Performance monitor\n2. Packet sniffer"
+        },
+        {
+          "id": "b-extra-5",
+          "part": "",
+          "section": "B",
+          "code": "B3.1",
+          "marks": 3,
+          "commandWord": "Describe",
+          "slots": 0,
+          "context": "",
+          "question": "Describe the structure of a data packet.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each part described, up to 3 marks.",
+            "points": [
+              "Header: source and destination addresses and control information",
+              "Payload / body: the actual data being sent",
+              "Trailer / footer: error-checking information"
+            ],
+            "accept": [],
+            "reject": [
+              "Naming a part with no description (no mark)"
+            ]
+          },
+          "modelAnswer": "The header holds the source and destination addresses and control information (1). The payload is the actual data being carried (1). The trailer holds error-checking data so the receiver can tell if the packet was damaged (1)."
+        },
+        {
+          "id": "b-extra-6",
+          "part": "",
+          "section": "B",
+          "code": "B3.1",
+          "marks": 2,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain why a live video call uses UDP rather than TCP.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying a point and 1 more for a linked expansion, up to 2 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "UDP does not wait to resend lost packets",
+                "so there is less delay and the call stays smooth"
+              ],
+              [
+                "A few lost packets are barely noticed in a call",
+                "whereas TCP resending them would cause lag and freezing"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": [
+              "\"UDP is more secure\""
+            ]
+          },
+          "modelAnswer": "UDP doesn't check delivery or resend lost packets (1), so data arrives with less delay and the call keeps going even if a few packets are lost (1)."
+        },
+        {
+          "id": "b-extra-7",
+          "part": "",
+          "section": "B",
+          "code": "B3.5",
+          "marks": 2,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain **one** security weakness of email sent using SMTP and POP.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying a point and 1 more for a linked expansion, up to 2 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "The protocols lack built-in encryption",
+                "so messages can be read if they are intercepted unless TLS or end-to-end encryption is added"
+              ],
+              [
+                "Login details sent to the mail server are not encrypted by default",
+                "so an attacker sniffing the network could capture them"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "SMTP and POP have no built-in encryption (1), so an attacker who intercepts the traffic can read the emails unless TLS is added (1)."
+        },
+        {
+          "id": "b-extra-8",
+          "part": "",
+          "section": "B",
+          "code": "B3.4.1",
+          "marks": 3,
+          "commandWord": "Describe",
+          "slots": 0,
+          "context": "",
+          "question": "Describe how DNS finds the IP address for www.example.com when the answer is not already cached.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each step, up to 3 marks.",
+            "points": [
+              "The resolver asks a root server, which points it to the .com top-level domain server",
+              "The .com server points it to the authoritative name server for example.com",
+              "The authoritative server returns the IP address, which the resolver caches and passes back to the device"
+            ],
+            "accept": [],
+            "reject": []
+          },
+          "modelAnswer": "The resolver asks a root server, which tells it where the .com servers are (1). The .com server points it to the authoritative server for example.com (1). That server returns the IP address, which the resolver caches and gives to the browser so it can connect (1)."
+        },
+        {
+          "id": "b-extra-9",
+          "part": "",
+          "section": "B",
+          "code": "B3.4.4",
+          "marks": 4,
+          "commandWord": "Describe",
+          "slots": 0,
+          "context": "",
+          "question": "Describe how a laptop gets an IP address from a DHCP server.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each stage, up to 4 marks.",
+            "points": [
+              "Discover: the laptop broadcasts to find a DHCP server",
+              "Offer: the server offers an IP address and settings",
+              "Request: the laptop asks to use the offered address",
+              "Acknowledge: the server confirms, and the laptop uses the address for the lease time"
+            ],
+            "accept": [],
+            "reject": []
+          },
+          "modelAnswer": "The laptop broadcasts a Discover message to find a DHCP server (1). The server replies with an Offer of an address and settings (1). The laptop sends a Request to use it (1), and the server sends an Acknowledge, so the laptop can use the address for the length of the lease (1)."
+        },
+        {
+          "id": "b-extra-10",
+          "part": "",
+          "section": "B",
+          "code": "B3.4.3",
+          "marks": 2,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain why CHAP is more secure than PAP.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying a point and 1 more for a linked expansion, up to 2 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "PAP sends the password in plain text",
+                "so anyone sniffing the network can capture it"
+              ],
+              [
+                "CHAP uses a challenge-response",
+                "so the password itself is never sent and capturing the traffic does not reveal it"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "PAP sends the password across the network in plain text (1), whereas CHAP uses a challenge-response so the password is never sent and cannot be captured (1)."
+        },
+        {
+          "id": "b-extra-11",
+          "part": "",
+          "section": "B",
+          "code": "B1.4",
+          "marks": 9,
+          "commandWord": "Evaluate",
+          "slots": 0,
+          "context": "A marketing agency with 40 staff is considering letting staff use their own phones and laptops for work (BYOD). Staff handle confidential client files.",
+          "question": "Evaluate whether the agency should introduce BYOD.",
+          "traps": [
+            "Weigh the benefits against the security issues, then reach a judgement linked to the agency."
+          ],
+          "markScheme": {
+            "type": "levels",
+            "focus": "Allowing staff to use their own phones and laptops for work at a 40-person marketing agency, ending with a supported judgement.",
+            "indicative": [
+              "Benefits: lower hardware costs, staff use devices they know, easier flexible and remote working",
+              "Company data on a private device can leak if it is lost, stolen or used by family members",
+              "Password policy is hard to enforce on devices the agency does not own",
+              "Patches and updates depend on the owner, so devices may have known flaws",
+              "Organisational and personal apps mix, so client files may leak into personal apps",
+              "Data must be wiped when staff leave or the device is replaced; tracing and auditing data use is hard",
+              "The owner's privacy limits how far the agency can monitor the device",
+              "Mitigations: a BYOD policy, VPN, device encryption, screen lock and remote wipe, separating work apps",
+              "Judgement: a justified recommendation, e.g. BYOD only with enforced controls, or company devices for staff handling client data"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "BYOD would save the agency money on phones and laptops, and staff are often more productive on devices they already know. It also makes flexible and remote working easier, which suits a creative agency.\n\nHowever, client data would be stored on devices the agency does not control. A personal laptop might be shared with family or lost on a train, and the agency cannot easily enforce its password policy or make sure updates are installed, so devices may run with known flaws. Work and personal apps would sit side by side, so client files could end up in a personal chat or cloud account, and it would be hard to trace where data has gone. When someone leaves, the agency would need to wipe its data from a device it does not own, and staff may object to monitoring because of their own privacy.\n\nMany of these risks can be reduced. The agency could require a BYOD policy that staff sign, a VPN for remote access, device encryption, a screen lock, and remote wipe of work data.\n\nOverall, the agency should allow BYOD only if these controls are enforced. Without them, the savings would not be worth the risk of leaking client data and breaking GDPR."
+        },
+        {
+          "id": "c-extra-1",
+          "part": "",
+          "section": "C",
+          "code": "C1.1.5",
+          "marks": 2,
+          "commandWord": "State",
+          "slots": 2,
+          "context": "",
+          "question": "State **two** contacts that should be listed in a cyber security incident response policy.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each correct contact, up to 2 marks.",
+            "points": [
+              "Incident response team leader / provider",
+              "IT team leader / provider",
+              "Senior management",
+              "Legal",
+              "Public relations",
+              "Human resources",
+              "Insurance"
+            ],
+            "accept": [],
+            "reject": []
+          },
+          "modelAnswer": "1. Senior management\n2. The company's insurer"
+        },
+        {
+          "id": "c-extra-2",
+          "part": "",
+          "section": "C",
+          "code": "C1.1.7",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A company stores customer data with a cloud provider and pays an IT support company to fix faults.",
+          "question": "Explain **two** items that should be included in the company's external services policy.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Which cloud resources need protection and how data protection is met",
+                "so GDPR still applies to customer data held by the provider"
+              ],
+              [
+                "Acceptable use of the cloud service",
+                "so staff know what they may store and share there"
+              ],
+              [
+                "Support response times, fix times and escalation procedures",
+                "so the IT support company can be held to account if a fault is not fixed"
+              ],
+              [
+                "Authorisation and access control, and who is responsible and accountable",
+                "so only approved people can take on or manage outside services"
+              ],
+              [
+                "Contact details and incident response procedures",
+                "so the company and its providers act together quickly in a breach"
+              ],
+              [
+                "Software licensing and service agreements",
+                "so the company stays legal and knows what support it is paying for"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. Support terms such as a 4-hour response time and escalation procedures (1), so the IT support company can be held to account if a fault drags on (1).\n2. Which data may be stored in the cloud and how it is protected (1), so customer data still meets GDPR when a third party holds it (1)."
+        },
+        {
+          "id": "c-extra-3",
+          "part": "",
+          "section": "C",
+          "code": "C1.1.1",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain **two** reasons why a cyber security policy should follow the Plan-Do-Check-Act loop instead of being written once.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Threats keep changing",
+                "so a repeating cycle keeps the policy up to date with new attacks"
+              ],
+              [
+                "The Check stage monitors and audits the controls",
+                "so controls that are not working are found"
+              ],
+              [
+                "The Act stage makes improvements",
+                "which feed into the next Plan, so security keeps getting better"
+              ],
+              [
+                "It is based on ISO 27001",
+                "so the organisation follows a recognised international approach"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. Cyber threats change all the time (1), so a policy that is planned, checked and improved in a loop stays relevant instead of going out of date (1).\n2. The Check stage audits whether the controls work (1), so weaknesses are found and fixed in the Act stage before an attacker uses them (1)."
+        },
+        {
+          "id": "c-extra-4",
+          "part": "",
+          "section": "C",
+          "code": "C1.1.1",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain **two** features of an effective staff IT security training programme.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Leadership makes sure training is staffed, funded and resourced",
+                "so it actually happens and staff see it as important"
+              ],
+              [
+                "The programme is flexible",
+                "so everyone, including shift and part-time staff, can take part"
+              ],
+              [
+                "A range of resources and learning styles",
+                "so the messages reach different people"
+              ],
+              [
+                "Progress is tracked",
+                "so managers know who has not completed it"
+              ],
+              [
+                "Incentives rather than punishment",
+                "so staff report mistakes instead of hiding them"
+              ],
+              [
+                "Training is ongoing",
+                "to reinforce good habits and cover new threats"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. Training should use incentives rather than punishment (1), so staff report a suspicious email they clicked instead of hiding it (1).\n2. It should be ongoing (1), because attackers keep changing their methods and people forget (1)."
+        },
+        {
+          "id": "d-extra-1",
+          "part": "",
+          "section": "D",
+          "code": "D2.3",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "A company has recovered from a ransomware attack that spread for two days before it was noticed. An investigator is writing the security report.",
+          "question": "Explain **two** things the security report should identify in its analysis of the incident.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Errors or omissions in procedures",
+                "e.g. no check before staff opened attachments, so procedures can be fixed"
+              ],
+              [
+                "Errors or omissions in preventative measures",
+                "e.g. missing patches or no offline backup, so protection can be improved"
+              ],
+              [
+                "Unforeseen problems",
+                "so the plans cover them next time"
+              ],
+              [
+                "Errors or delays in detection and alerting",
+                "e.g. the attack ran for days unnoticed, so monitoring can be improved"
+              ],
+              [
+                "Remedial actions taken and still needed",
+                "so managers know what has been fixed and what remains"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. Delays in detection (1): the ransomware spread for two days before anyone noticed, so the report should recommend better monitoring and alerts (1).\n2. Errors in preventative measures (1): the backups were connected to the network and were encrypted too, so offline backups are needed (1)."
+        },
+        {
+          "id": "d-extra-2",
+          "part": "",
+          "section": "D",
+          "code": "D2.1",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain **two** ways an investigator can make sure findings are relevant and not false positives.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Define file signatures and search criteria carefully",
+                "so the tools look for the right evidence, not noise"
+              ],
+              [
+                "Know the error rates of the tools and data types",
+                "so they can judge how far to trust each result"
+              ],
+              [
+                "Manually review all positives",
+                "to filter out obvious false ones"
+              ],
+              [
+                "Investigate the filtered positives further",
+                "so only confirmed findings are reported"
+              ],
+              [
+                "Feed false positive data back",
+                "to improve the detection method for next time"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. The investigator should manually review every positive result (1), so innocent files wrongly flagged by the tool are removed (1).\n2. They should know the tool's error rate (1), so they can judge how reliable each finding is before using it as evidence (1)."
+        },
+        {
+          "id": "d-extra-3",
+          "part": "",
+          "section": "D",
+          "code": "D1.1",
+          "marks": 4,
+          "commandWord": "Explain",
+          "slots": 0,
+          "context": "",
+          "question": "Explain **two** challenges of collecting evidence from a server that must keep running.",
+          "traps": [],
+          "markScheme": {
+            "type": "chain",
+            "rule": "1 mark for identifying each point and 1 more for a linked expansion, up to 4 marks.",
+            "steps": [
+              "Identify",
+              "Expand"
+            ],
+            "points": [
+              [
+                "Data keeps changing in situ",
+                "so evidence can be overwritten while it is being collected"
+              ],
+              [
+                "The investigator's actions can corrupt data",
+                "so care is needed to recover corrupted data and prevent more"
+              ],
+              [
+                "Data in active memory (RAM) is hard to capture",
+                "but may hold vital evidence such as running malware or keys"
+              ],
+              [
+                "Remote data, e.g. in the cloud, is hard to capture",
+                "because it is not stored on the server itself"
+              ],
+              [
+                "Temporary files can be lost",
+                "so they must be captured early"
+              ]
+            ],
+            "accept": [
+              "Mix and match an identification with any expansion if it makes sense"
+            ],
+            "reject": []
+          },
+          "modelAnswer": "1. Data on a running server keeps changing (1), so log entries and files may be overwritten while the investigator is collecting them (1).\n2. Evidence in RAM is hard to capture (1), but it may be the only place the malware exists, so it must be copied before anything else (1)."
+        },
+        {
+          "id": "d-extra-4",
+          "part": "",
+          "section": "D",
+          "code": "D2.2",
+          "marks": 2,
+          "commandWord": "State",
+          "slots": 2,
+          "context": "",
+          "question": "State **two** things that forensic findings might provide evidence of.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each correct answer, up to 2 marks.",
+            "points": [
+              "A crime",
+              "A regulatory breach",
+              "Civil liability / a contractual breach",
+              "Non-compliance with internal policy",
+              "A cyber attack",
+              "Negligence or mismanagement"
+            ],
+            "accept": [],
+            "reject": []
+          },
+          "modelAnswer": "1. A regulatory breach\n2. Non-compliance with internal policy"
+        },
+        {
+          "id": "d-extra-5",
+          "part": "",
+          "section": "D",
+          "code": "D1.1",
+          "marks": 3,
+          "commandWord": "Describe",
+          "slots": 0,
+          "context": "",
+          "question": "Describe how an investigator should document the scene of an incident.",
+          "traps": [],
+          "markScheme": {
+            "type": "points",
+            "rule": "1 mark for each descriptive point, up to 3 marks.",
+            "points": [
+              "Plan in advance for a range of scenarios",
+              "Secure the scene so nothing can be tampered with",
+              "Make plans, photos and diagrams of how devices and cables are set up",
+              "Write contemporaneous notes at the time",
+              "Take witness statements"
+            ],
+            "accept": [],
+            "reject": []
+          },
+          "modelAnswer": "The investigator secures the scene so nobody can touch the devices (1). They photograph and sketch where every device and cable is (1), and write timed notes as they go, so the record is accurate and trusted in court (1)."
         }
       ]
     },
@@ -21227,6 +22959,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "A browser hijacker changes browser settings to send users to sites the attacker chooses."
+        },
+        {
+          "q": "Malware spreads from PC to PC across a company network on its own, without anyone opening a file. What is it?",
+          "options": [
+            "Worm",
+            "Macro virus",
+            "Trojan",
+            "Adware"
+          ],
+          "answer": 0,
+          "why": "A worm self-replicates across networks; a macro virus needs a document to be opened."
         }
       ],
       "A1.2.1b": [
@@ -21450,6 +23193,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "DNS spoofing gives a false IP address for a real domain, sending users to the attacker's site."
+        },
+        {
+          "q": "A caller claiming to be from a bank's fraud team asks a customer to read out the one-time code just sent to their phone. What is this?",
+          "options": [
+            "Vishing",
+            "Smishing",
+            "Whaling",
+            "DNS spoofing"
+          ],
+          "answer": 0,
+          "why": "Vishing is phishing by voice call."
         }
       ],
       "A1.2.5": [
@@ -21485,6 +23239,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Devices and interfaces installed in public areas give unauthorised access to devices without breaking in."
+        },
+        {
+          "q": "On a busy train, someone watches a commuter type their work password into a laptop. Which threat is this?",
+          "options": [
+            "Shoulder surfing",
+            "Tailgating",
+            "Coercion",
+            "Forced entry"
+          ],
+          "answer": 0,
+          "why": "Shoulder surfing is watching someone's screen or keyboard to steal information."
         }
       ],
       "A1.3.1": [
@@ -21910,6 +23675,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Pen testing is an authorised simulated attack, ending in a report."
+        },
+        {
+          "q": "Why does an online shop pay an ethical hacker to attack its own website?",
+          "options": [
+            "To find weaknesses before real attackers do",
+            "To recover data after an attack",
+            "To pass the risk to an insurer",
+            "To replace the backup policy"
+          ],
+          "answer": 0,
+          "why": "Penetration testing finds weak spots so they can be fixed before they are exploited."
         }
       ],
       "A2.7": [
@@ -21923,6 +23699,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Commissioning a service provider transfers the risk to a third party: a passive measure that adds no new controls of its own."
+        },
+        {
+          "q": "A café decides the risk of its menu web page being defaced is low and not worth paying to protect. Which approach is this?",
+          "options": [
+            "Risk acceptance",
+            "Risk transfer",
+            "Risk avoidance",
+            "Penetration testing"
+          ],
+          "answer": 0,
+          "why": "Accepting a risk is a passive measure when protection would cost more than the likely loss."
+        },
+        {
+          "q": "A small charity stops taking donations online altogether, so no card details can ever be stolen from its website. Which approach is this?",
+          "options": [
+            "Risk avoidance",
+            "Risk acceptance",
+            "Risk transfer",
+            "Third-party review"
+          ],
+          "answer": 0,
+          "why": "Risk avoidance means stopping the activity that creates the risk."
         }
       ],
       "A3.1.1": [
@@ -21999,6 +23797,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "GDPR gives people rights over their own data, including access and erasure."
+        },
+        {
+          "q": "A former customer asks a shop to delete all the personal data it holds about her. Which right is she using?",
+          "options": [
+            "Right to have data removed",
+            "Right of access",
+            "Right to portability",
+            "Right to object"
+          ],
+          "answer": 0,
+          "why": "People have the right to have their data corrected, removed or restricted."
         }
       ],
       "A4.1.1": [
@@ -22174,6 +23983,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Behaviour factors include how a signature or pattern is made and how a keyboard is used."
+        },
+        {
+          "q": "Which of these logins uses two different types of factor?",
+          "options": [
+            "Password plus a code from a phone app",
+            "Password plus a security question",
+            "PIN plus a memorable word",
+            "Two different passwords"
+          ],
+          "answer": 0,
+          "why": "A password and a security question are both things you know. A phone app code adds possession."
         }
       ],
       "A4.1.6": [
@@ -22307,6 +24127,28 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Security should be built in from the start, e.g. least privilege, not added later."
+        },
+        {
+          "q": "A new receptionist is given access only to the booking system, not payroll or HR records. Which design principle is this?",
+          "options": [
+            "Fewest privileges",
+            "Reliance on secrecy",
+            "Expect attacks to happen",
+            "Comply with ISO 27000"
+          ],
+          "answer": 0,
+          "why": "Designing systems to run on the fewest privileges limits the damage from a compromised account."
+        },
+        {
+          "q": "Designers assume attackers will eventually see the system design, so security must not depend on keeping it secret. Which principle is this?",
+          "options": [
+            "Avoid reliance on secrecy/obscurity",
+            "Fewest privileges",
+            "Risk transfer",
+            "Third-party certification"
+          ],
+          "answer": 0,
+          "why": "Assume everyone will get access to the design and avoid reliance on secrecy."
         }
       ],
       "B1.1.1": [
@@ -22623,6 +24465,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "External media can carry malware or be lost with data on them."
+        },
+        {
+          "q": "A school replaces laptops that held pupils' records. What should happen to the old drives?",
+          "options": [
+            "Securely wipe or destroy them",
+            "Sell them on as they are",
+            "Put them in the general bin",
+            "Store them in an unlocked cupboard"
+          ],
+          "answer": 0,
+          "why": "Secure disposal stops data being recovered from old media."
         }
       ],
       "B2.3": [
@@ -23089,6 +24942,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "The cyber security policy runs as a repeating Plan-Do-Check-Act cycle (ISO 27001)."
+        },
+        {
+          "q": "In the Plan-Do-Check-Act loop, which stage monitors and audits whether the new controls actually worked?",
+          "options": [
+            "Check",
+            "Plan",
+            "Do",
+            "Act"
+          ],
+          "answer": 0,
+          "why": "Plan the controls, Do (put them in place), Check (monitor and audit), Act (improve)."
         }
       ],
       "C1.1.1b": [
@@ -23128,6 +24992,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "This part sets out what staff must do for security and how they are trained."
+        },
+        {
+          "q": "Which feature of staff security training does the spec recommend?",
+          "options": [
+            "Incentives rather than punishment",
+            "One session when staff join",
+            "Training for the IT team only",
+            "Fines for clicking a test link"
+          ],
+          "answer": 0,
+          "why": "Good training is resourced, flexible, varied, tracked, ongoing, and uses incentives rather than punishment."
         }
       ],
       "C1.1.2": [
@@ -23176,6 +25051,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Laws such as GDPR and record-keeping rules affect what is kept, for how long and how securely."
+        },
+        {
+          "q": "Why should a backup policy include regular test restores?",
+          "options": [
+            "To prove the backups can actually be recovered",
+            "To make each backup file smaller",
+            "To satisfy the internet and email policy",
+            "To speed up the office network"
+          ],
+          "answer": 0,
+          "why": "A backup testing strategy shows backups work before they are needed."
         }
       ],
       "C1.1.4": [
@@ -23189,6 +25075,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "The data protection policy makes sure the organisation follows data protection law."
+        },
+        {
+          "q": "Under a data protection policy, which role oversees the company's GDPR compliance?",
+          "options": [
+            "Data Protection Officer",
+            "IT team leader",
+            "Public relations manager",
+            "Incident response leader"
+          ],
+          "answer": 0,
+          "why": "The data protection policy names a Data Protection Officer."
         }
       ],
       "C1.1.5": [
@@ -23213,6 +25110,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "The communications section makes sure the team can still talk if usual systems are affected."
+        },
+        {
+          "q": "Which contact on an incident response list handles public statements about a breach?",
+          "options": [
+            "Public relations",
+            "Human resources",
+            "Insurance",
+            "Legal"
+          ],
+          "answer": 0,
+          "why": "PR manages communication with the public and media; HR, insurance and legal have other roles."
         }
       ],
       "C1.1.6": [
@@ -23318,6 +25226,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Isolate a communicating device: airplane mode, disable wireless or a Faraday bag."
+        },
+        {
+          "q": "Which record shows everyone who has handled a seized phone, and when?",
+          "options": [
+            "Chain of custody",
+            "Contemporaneous notes",
+            "Witness statement",
+            "Hash value"
+          ],
+          "answer": 0,
+          "why": "The chain of custody shows the evidence was never left unaccounted for."
         }
       ],
       "D1.1.1b": [
@@ -23379,6 +25298,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Network forensics collects and analyses evidence from network devices."
+        },
+        {
+          "q": "Before scanning a client's live network for evidence, what must the investigator make sure of?",
+          "options": [
+            "Permission is granted and it won't disrupt the system",
+            "The scan runs at the busiest time of day",
+            "All logs are deleted before it starts",
+            "The firewall is switched off first"
+          ],
+          "answer": 0,
+          "why": "Network forensics needs permission and a testing protocol that won't disrupt a live system."
         }
       ],
       "D1.1.4": [
@@ -23525,6 +25455,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Unusual outbound traffic, failed login spikes and odd DNS requests are signs of compromise."
+        },
+        {
+          "q": "A server starts using an unusual port and sending data to a country the firm does no business with. What are these?",
+          "options": [
+            "Signs of compromise",
+            "Normal backups",
+            "Software updates",
+            "Scheduled maintenance"
+          ],
+          "answer": 0,
+          "why": "Unusual port usage and outbound traffic to unusual regions are signs of compromise."
         }
       ],
       "D2.3": [
@@ -23560,6 +25501,17 @@ const INLINE_UNITS = {
           ],
           "answer": 0,
           "why": "Report structure: title, contents, introduction, headings, bullets/numbering, conclusions, footnotes, citations."
+        },
+        {
+          "q": "What should a security report finish by recommending?",
+          "options": [
+            "How to stop the incident happening again",
+            "Which staff member to dismiss",
+            "How to delete the logs",
+            "A new company logo"
+          ],
+          "answer": 0,
+          "why": "Reports recommend improvements to policies and protection measures so the incident doesn't recur."
         }
       ]
     }

@@ -239,6 +239,209 @@
       "back": "Expect attacks, least privilege, don't rely on secrecy, follow standards (ISO 27000)."
     },
     {
+      "id": "a35",
+      "section": "A",
+      "code": "A1.1",
+      "front": "Name the four types of internal threat.",
+      "back": "Employee sabotage, accidental or deliberate damage, weak security measures/unsafe practices, and accidental loss or disclosure."
+    },
+    {
+      "id": "a36",
+      "section": "A",
+      "code": "A1.2.4",
+      "front": "Phishing vs spear phishing vs whaling?",
+      "back": "Phishing: mass fake emails. Spear phishing: aimed at one person using research. Whaling: spear phishing aimed at senior executives."
+    },
+    {
+      "id": "a37",
+      "section": "A",
+      "code": "A1.2.1",
+      "front": "What is scareware?",
+      "back": "A form of ransomware that shows fake virus warnings to scare users into paying for a useless fix."
+    },
+    {
+      "id": "a38",
+      "section": "A",
+      "code": "A1.2.1",
+      "front": "What is a web beacon?",
+      "back": "A tiny hidden image in an email or web page that reports when and where it was opened: a form of spyware."
+    },
+    {
+      "id": "a39",
+      "section": "A",
+      "code": "A1.2.1",
+      "front": "Worm vs trojan?",
+      "back": "Worm: copies itself across networks with no user action. Trojan: pretends to be useful software and doesn't copy itself."
+    },
+    {
+      "id": "a40",
+      "section": "A",
+      "code": "A1.2.4",
+      "front": "What is DNS spoofing?",
+      "back": "Giving a fake IP address for a real domain name, so users land on a lookalike site that steals their details."
+    },
+    {
+      "id": "a41",
+      "section": "A",
+      "code": "A1.2.5",
+      "front": "Name four ways an attacker can get into a secure area.",
+      "back": "Tailgating, forced entry, impersonation and coercion."
+    },
+    {
+      "id": "a42",
+      "section": "A",
+      "code": "A1.3.2",
+      "front": "Give three kinds of compensation a breach can cost.",
+      "back": "Refunds, identity-protection/credit-score costs, payments for undelivered contracted services, discounts or write-offs to keep customers."
+    },
+    {
+      "id": "a43",
+      "section": "A",
+      "code": "A1.4.2",
+      "front": "What does NIST provide, according to the spec?",
+      "back": "News: reports and advisories on recent cyber security activity. NIST is in the USA."
+    },
+    {
+      "id": "a44",
+      "section": "A",
+      "code": "A2.1.2",
+      "front": "Name the types of password manager.",
+      "back": "On one device, synchronised between devices, cloud based, and ones that generate passwords."
+    },
+    {
+      "id": "a45",
+      "section": "A",
+      "code": "A2.1.2",
+      "front": "Why set a minimum password age?",
+      "back": "So users can't change a new password straight back to an old one."
+    },
+    {
+      "id": "a46",
+      "section": "A",
+      "code": "A2.1.3",
+      "front": "Give two risks of using illegal copies of software.",
+      "back": "No security support or updates, and they may contain backdoors or malware."
+    },
+    {
+      "id": "a47",
+      "section": "A",
+      "code": "A2.3",
+      "front": "Name the wireless attack vectors in the spec.",
+      "back": "Wi-Fi (IEEE 802.11), Bluetooth, cellular, satellite link, infra-red, NFC and RFID."
+    },
+    {
+      "id": "a48",
+      "section": "A",
+      "code": "A2.4",
+      "front": "Name the tools and methods for assessing vulnerabilities.",
+      "back": "Port scanner, network mapper, registry checker, website vulnerability scanner, vulnerability management software, assessing users."
+    },
+    {
+      "id": "a49",
+      "section": "A",
+      "code": "A3.3.1",
+      "front": "What does the Computer Misuse Act expect of organisations?",
+      "back": "To exercise due care to meet their security obligations under GDPR."
+    },
+    {
+      "id": "a50",
+      "section": "A",
+      "code": "A3.3.1",
+      "front": "Name the six legal reasons for processing personal data.",
+      "back": "Consent, contract, legitimate interest, vital interest, legal requirement and public interest."
+    },
+    {
+      "id": "a51",
+      "section": "A",
+      "code": "A4.1.2",
+      "front": "Hot site vs warm site?",
+      "back": "Hot: ready to take over almost at once. Warm: equipment in place, but systems and data must be loaded first."
+    },
+    {
+      "id": "a52",
+      "section": "A",
+      "code": "A4.1.2",
+      "front": "Archiving vs backup?",
+      "back": "Archiving moves old data to long-term storage to free space. A backup is a copy kept so data can be restored."
+    },
+    {
+      "id": "a53",
+      "section": "A",
+      "code": "A4.1.5",
+      "front": "What is Kerberos?",
+      "back": "Ticket-based network authentication for Windows and Linux, so passwords aren't sent to every service."
+    },
+    {
+      "id": "a54",
+      "section": "A",
+      "code": "A4.1.5",
+      "front": "What are the steps of the basic key exchange process?",
+      "back": "Client request, server response, authentication of the server's response, then key exchange."
+    },
+    {
+      "id": "a55",
+      "section": "A",
+      "code": "A4.1.5",
+      "front": "Name the three types of security token.",
+      "back": "Connected (USB key, smartcard + reader), contactless (Bluetooth dongle), disconnected (code-generating app or device)."
+    },
+    {
+      "id": "a56",
+      "section": "A",
+      "code": "A4.1.5",
+      "front": "What is a self-signed certificate?",
+      "back": "A certificate made by its owner, not a Certificate Authority, so browsers can't trust it automatically."
+    },
+    {
+      "id": "a57",
+      "section": "A",
+      "code": "A4.2.2",
+      "front": "What does Diffie-Hellman key exchange do?",
+      "back": "Lets two parties agree a shared secret key over an open network without ever sending the key."
+    },
+    {
+      "id": "a58",
+      "section": "A",
+      "code": "A4.2.2",
+      "front": "Why does HTTPS use both asymmetric and symmetric encryption?",
+      "back": "Asymmetric encryption safely sets up a shared session key; symmetric encryption then encrypts the data quickly."
+    },
+    {
+      "id": "a59",
+      "section": "A",
+      "code": "A4.2.2",
+      "front": "What is TOR?",
+      "back": "The Onion Router: traffic wrapped in layers of encryption and passed through relays, hiding who is talking to whom."
+    },
+    {
+      "id": "a60",
+      "section": "A",
+      "code": "A4.3",
+      "front": "Why turn off Wi-Fi Protected Setup (WPS)?",
+      "back": "Its PIN method can be brute-forced, letting an attacker join the network."
+    },
+    {
+      "id": "a61",
+      "section": "A",
+      "code": "A4.3",
+      "front": "Name four known wireless vulnerabilities.",
+      "back": "Unsecured access points, piggybacking, Evil Twin (fake access point), and sniffing/eavesdropping."
+    },
+    {
+      "id": "a62",
+      "section": "A",
+      "code": "A4.1.9",
+      "front": "Give four device-based security measures.",
+      "back": "Timed screen lock, lock after failed logins, wipe/factory reset after failed logins, remote lock/wipe of a lost device."
+    },
+    {
+      "id": "a63",
+      "section": "A",
+      "code": "A4.1.1",
+      "front": "Name the card entry types in the spec.",
+      "back": "NFC, RFID, barcode/QR code, magnetic stripe, and embedded chip."
+    },
+    {
       "id": "b1",
       "section": "B",
       "code": "B1.1.1",
@@ -393,6 +596,160 @@
       "back": "Captures and inspects traffic: for troubleshooting, or by attackers to eavesdrop."
     },
     {
+      "id": "b23",
+      "section": "B",
+      "code": "B1.1.1",
+      "front": "LAN vs WLAN vs SAN?",
+      "back": "LAN: one site. WLAN: a LAN using Wi-Fi. SAN: a dedicated high-speed network just for storage."
+    },
+    {
+      "id": "b24",
+      "section": "B",
+      "code": "B1.2",
+      "front": "What is an ad-hoc topology?",
+      "back": "A mix of wired and wireless links set up as needed, e.g. for BYOD devices."
+    },
+    {
+      "id": "b25",
+      "section": "B",
+      "code": "B1.4.3",
+      "front": "Name four IoT security issues.",
+      "back": "Default passwords, missing patches, insecure APIs, easily intercepted Zigbee/Bluetooth 5, botnets, spying via cameras."
+    },
+    {
+      "id": "b26",
+      "section": "B",
+      "code": "B1.4.3",
+      "front": "Give three features of Software-Defined Networking (SDN).",
+      "back": "Segmentation, remote management, automation, scalability and reduced hardware."
+    },
+    {
+      "id": "b27",
+      "section": "B",
+      "code": "B3.1.1",
+      "front": "Name the four layers of the TCP/IP model.",
+      "back": "Application, transport, internet, and network access (link)."
+    },
+    {
+      "id": "b28",
+      "section": "B",
+      "code": "B3.1.4",
+      "front": "IPv4 vs IPv6 address format?",
+      "back": "IPv4: 32 bits, four numbers 0-255 with dots. IPv6: 128 bits, eight groups of hex digits with colons."
+    },
+    {
+      "id": "b29",
+      "section": "B",
+      "code": "B3.1.4",
+      "front": "What is the APIPA range and what does it mean?",
+      "back": "169.254.0.1 to 169.254.254.255: the device couldn't reach a DHCP server, so it gave itself an address."
+    },
+    {
+      "id": "b30",
+      "section": "B",
+      "code": "B3.2",
+      "front": "What is a trust relationship between domains?",
+      "back": "A link that lets users in one domain use resources in another."
+    },
+    {
+      "id": "b31",
+      "section": "B",
+      "code": "B3.4.1",
+      "front": "Describe DNS resolution.",
+      "back": "Check the cache; then a resolver asks a root server, the TLD server (.com), then the domain's authoritative server for the IP."
+    },
+    {
+      "id": "b32",
+      "section": "B",
+      "code": "B3.4.1",
+      "front": "What is reverse DNS?",
+      "back": "Looking up the domain name for an IP address."
+    },
+    {
+      "id": "b33",
+      "section": "B",
+      "code": "B3.4.2",
+      "front": "Name three directory services.",
+      "back": "Active Directory, Open Directory and OpenLDAP."
+    },
+    {
+      "id": "b34",
+      "section": "B",
+      "code": "B3.4.3",
+      "front": "PAP vs CHAP vs EAP?",
+      "back": "PAP: plain-text password. CHAP: challenge-response, password not sent. EAP: a framework for stronger methods."
+    },
+    {
+      "id": "b35",
+      "section": "B",
+      "code": "B3.4.3",
+      "front": "What is single sign-on (SSO)?",
+      "back": "One login that gives access to many systems."
+    },
+    {
+      "id": "b36",
+      "section": "B",
+      "code": "B3.4.4",
+      "front": "What are the four steps of DHCP allocation?",
+      "back": "Discover, Offer, Request, Acknowledge (DORA)."
+    },
+    {
+      "id": "b37",
+      "section": "B",
+      "code": "B3.4.4",
+      "front": "Dynamic vs automatic DHCP allocation?",
+      "back": "Dynamic: an address leased for a set time. Automatic: the device keeps a permanent address from the pool."
+    },
+    {
+      "id": "b38",
+      "section": "B",
+      "code": "B3.4.5",
+      "front": "IGP vs EGP?",
+      "back": "IGP: routes within one organisation's network. EGP (e.g. BGP): routes between networks across the internet."
+    },
+    {
+      "id": "b39",
+      "section": "B",
+      "code": "B3.4.5",
+      "front": "What is a routing table?",
+      "back": "A router's list of destination networks and the next hop to reach each one."
+    },
+    {
+      "id": "b40",
+      "section": "B",
+      "code": "B3.4.6",
+      "front": "Name two ways of providing remote access.",
+      "back": "Dial-up over telephone lines, or a VPN over the internet."
+    },
+    {
+      "id": "b41",
+      "section": "B",
+      "code": "B3.5.2",
+      "front": "What are web services?",
+      "back": "Apps sharing data and functions using HTTP/HTTPS and XML, whatever their OS or programming language."
+    },
+    {
+      "id": "b42",
+      "section": "B",
+      "code": "B3.5.2",
+      "front": "How does email find the right destination server?",
+      "back": "The sending server looks up the recipient domain's MX record in DNS to find its mail server."
+    },
+    {
+      "id": "b43",
+      "section": "B",
+      "code": "B3.5.2",
+      "front": "What is CaaS?",
+      "back": "Communication as a Service: phone, video and messaging rented from a cloud provider."
+    },
+    {
+      "id": "b44",
+      "section": "B",
+      "code": "B2.3",
+      "front": "Name the network monitoring tools in the spec.",
+      "back": "Remote access admin tools, performance monitor, events and logs viewer, vulnerability scanner, packet sniffer."
+    },
+    {
       "id": "c1",
       "section": "C",
       "code": "C1.1.1",
@@ -461,6 +818,69 @@
       "code": "C1.1.4",
       "front": "Key elements of a data protection policy?",
       "back": "A Data Protection Officer, GDPR principles, staff training, and covering contractors."
+    },
+    {
+      "id": "c11",
+      "section": "C",
+      "code": "C1.1.1",
+      "front": "What happens at each stage of Plan-Do-Check-Act?",
+      "back": "Plan: find risks and set controls. Do: put them in place. Check: monitor and audit. Act: improve."
+    },
+    {
+      "id": "c12",
+      "section": "C",
+      "code": "C1.1",
+      "front": "Name the security-related IT policies in the spec.",
+      "back": "Cyber security (PDCA), security audits, backup, data protection, incident response, disaster recovery, external services."
+    },
+    {
+      "id": "c13",
+      "section": "C",
+      "code": "C1.1.6",
+      "front": "Incident response vs disaster recovery policy?",
+      "back": "Incident response: how to react to an attack or breach. Disaster recovery: how to restore systems after a major disruption."
+    },
+    {
+      "id": "c14",
+      "section": "C",
+      "code": "C1.1.6",
+      "front": "Which plans can disaster recovery triage activate?",
+      "back": "The cyber security incident response, the business continuity plan, or the disaster recovery plan."
+    },
+    {
+      "id": "c15",
+      "section": "C",
+      "code": "C1.1.5",
+      "front": "Which communications should an incident response policy set out?",
+      "back": "A contact phone number plus a backup, and a conference call facility."
+    },
+    {
+      "id": "c16",
+      "section": "C",
+      "code": "C1.1.7",
+      "front": "Which support terms go in an external services policy?",
+      "back": "Service time/availability, response time, time to fix, and escalation procedures."
+    },
+    {
+      "id": "c17",
+      "section": "C",
+      "code": "C1.1.2",
+      "front": "What does a security audit check against?",
+      "back": "Internal policies and external regulations and laws, within set goals and scope, then reports required improvements."
+    },
+    {
+      "id": "c18",
+      "section": "C",
+      "code": "C1.1.3",
+      "front": "What else should a backup policy cover besides data, method and schedule?",
+      "back": "Storage strategy, who is responsible, testing, legal/regulatory compliance, and emergency/recovery procedures."
+    },
+    {
+      "id": "c19",
+      "section": "C",
+      "code": "C1.1.4",
+      "front": "Who does a data protection policy apply to?",
+      "back": "Staff, and external contractors, consultants and vendors who handle the organisation's data."
     },
     {
       "id": "d1",
@@ -545,6 +965,76 @@
       "code": "D1.1.1",
       "front": "Steps to isolate a seized device from networks?",
       "back": "Photograph the screen, then cut its connections (power off, airplane mode, Faraday bag)."
+    },
+    {
+      "id": "d13",
+      "section": "D",
+      "code": "D1.1.1",
+      "front": "What must be in place before seizing a device?",
+      "back": "Legal permission, and a plan for that kind of device: passwords/PINs, chargers and cables, packaging."
+    },
+    {
+      "id": "d14",
+      "section": "D",
+      "code": "D1.1.1",
+      "front": "How can a device that may be communicating be isolated?",
+      "back": "Photograph the screen, then power off or remove the battery, use airplane mode, disable wireless, or use a Faraday bag."
+    },
+    {
+      "id": "d15",
+      "section": "D",
+      "code": "D1.1.2",
+      "front": "Name four challenges of live forensics.",
+      "back": "Data changing in situ, risk of corruption, capturing RAM, capturing remote data, and losing temporary files."
+    },
+    {
+      "id": "d16",
+      "section": "D",
+      "code": "D1.1.4",
+      "front": "How is an incident scene documented?",
+      "back": "Secure it, then record plans, photos and diagrams, contemporaneous notes and witness statements."
+    },
+    {
+      "id": "d17",
+      "section": "D",
+      "code": "D2.1.1",
+      "front": "Give three examples of system-generated data.",
+      "back": "System Volume Information, hibernation files, shadow copies, crash dumps, page files, sync files."
+    },
+    {
+      "id": "d18",
+      "section": "D",
+      "code": "D2.1.4",
+      "front": "Name the forms of visual evidence.",
+      "back": "Photos, videos and screenshots, with date-time stamps and metadata."
+    },
+    {
+      "id": "d19",
+      "section": "D",
+      "code": "D2.1.5",
+      "front": "How do investigators guard against false positives?",
+      "back": "Define signatures and search criteria, know tool error rates, review positives manually, feed false positives back."
+    },
+    {
+      "id": "d20",
+      "section": "D",
+      "code": "D2.2.1",
+      "front": "What can forensic findings provide evidence of?",
+      "back": "A crime, a regulatory breach, a civil or contract breach, an internal policy breach, a cyber attack, or negligence."
+    },
+    {
+      "id": "d21",
+      "section": "D",
+      "code": "D2.3",
+      "front": "What should the incident analysis in a report identify?",
+      "back": "Errors in procedures and preventative measures, unforeseen problems, delays in detection, and remedial actions."
+    },
+    {
+      "id": "d22",
+      "section": "D",
+      "code": "D2.3",
+      "front": "Which protection measures should a report recommend improving?",
+      "back": "Physical, software, hardware, processes and procedures, and training."
     }
   ]
 }
