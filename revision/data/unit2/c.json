@@ -27,7 +27,7 @@
             {
               "code": "C1.1.1b",
               "term": "Internet & Email Use Policy",
-              "definition": "Rules for acceptable internet and email use at work.",
+              "definition": "Rules for acceptable online activity and messaging at work, including the right to monitor it.",
               "examples": "Banning downloads of executable files; warning that email may be monitored.",
               "examTip": "Covers offensive material, confidential info, copyright, risky sites and monitoring.",
               "keyFacts": [
@@ -42,7 +42,7 @@
               "term": "Security & Password Procedures",
               "definition": "Rules and tools that enforce strong passwords and safe account use.",
               "examples": "Blocking common passwords; locking accounts after failed logins.",
-              "examTip": "Include: length/strength, no sharing, no reuse, lockout, minimum age, expiry.",
+              "examTip": "Include: length/strength, deny list of weak passwords, no sharing or reuse, minimum password age, lockout, logging attempts.",
               "keyFacts": [
                 "Length and strength rules make passwords harder to crack",
                 "A deny list of common passwords stops easily guessed choices like 'Password1'",
@@ -79,7 +79,7 @@
             {
               "code": "C1.1.3",
               "term": "Backup Policy",
-              "definition": "A written policy stating what is backed up, how, how often and by whom.",
+              "definition": "A written policy stating which data is copied, how, how often, where copies are kept and who is responsible.",
               "examples": "Nightly incrementals, weekly fulls, quarterly restore tests.",
               "examTip": "A good policy includes testing restores and legal compliance.",
               "keyFacts": [
@@ -92,7 +92,7 @@
             {
               "code": "C1.1.4",
               "term": "Data Protection Policy",
-              "definition": "A policy making sure the organisation follows data protection law (GDPR).",
+              "definition": "A policy making sure the organisation follows GDPR, with a DPO, staff training and rules for contractors.",
               "examples": "Appointing a Data Protection Officer; covering contractors too.",
               "examTip": "Links to GDPR. Key parts: DPO, principles, rights, training, accountability.",
               "keyFacts": [
@@ -105,7 +105,7 @@
             {
               "code": "C1.1.5",
               "term": "Cyber Security Incident Response Policy",
-              "definition": "The plan for how the organisation responds to a security incident.",
+              "definition": "The plan of contacts, triage, containment, recovery and review to follow when an attack or breach happens.",
               "examples": "A triage flowchart and contact list including legal, PR, HR and insurance.",
               "examTip": "Stages: triage/escalate → contain, mitigate, recover → review and close.",
               "keyFacts": [

@@ -93,7 +93,7 @@
               "term": "Retaining System Snapshots",
               "definition": "Keeping exact copies of the system to compare against a clean original.",
               "examples": "Imaging a whole drive and hashing it to prove it hasn't changed.",
-              "examTip": "Physical image = the whole drive, including deleted files. Targeted image = selected files only.",
+              "examTip": "Whole-disk image = every sector, including deleted files and free space. An image of selected files/folders is quicker but may miss evidence.",
               "keyFacts": [
                 "Keep a clean original for comparison, so changes made by an attacker can be spotted",
                 "Hash copies to prove they're unchanged, because matching hashes show nothing was altered",
@@ -160,7 +160,7 @@
             {
               "code": "D2.2.2",
               "term": "Signs of System Compromise",
-              "definition": "Signs that a system has been compromised.",
+              "definition": "Indicators such as unusual traffic, logins, DNS requests or file changes that suggest an attacker or malware is present.",
               "examples": "Unusual traffic abroad; spikes in failed logins; odd DNS requests.",
               "examTip": "Indicators: unusual traffic, logins, DNS or port use, suspicious file changes.",
               "keyFacts": [

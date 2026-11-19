@@ -199,12 +199,13 @@
             "so anyone could steal or damage it, or plug in a device to copy data"
           ],
           [
-            "Payment card details are stored in the records system",
-            "which makes Fernhill a valuable target and increases the damage from a breach"
+            "Staff logins rely on a password alone, with no lockout or second factor",
+            "so a stolen login, like the receptionist's, lets an attacker straight into the records"
           ]
         ],
         "accept": [
-          "Any other genuine vulnerability linked to the scenario"
+          "Any other genuine vulnerability linked to the scenario",
+          "Card details held in the system as context that raises the impact (not a vulnerability on its own)"
         ],
         "reject": [
           "The receptionist clicking the link (excluded by the question)"
@@ -255,13 +256,13 @@
       "section": "A",
       "code": "A1.2.4",
       "marks": 6,
-      "commandWord": "Discuss",
+      "commandWord": "Evaluate",
       "context": "",
-      "question": "Discuss the methods, other than multi-factor authentication, that Fernhill could use to reduce the risk of further social engineering attacks.",
+      "question": "Evaluate the methods, other than multi-factor authentication, that Fernhill could use to reduce the risk of further social engineering attacks.",
       "slots": 0,
       "traps": [
         "\"other than multi-factor authentication\": anything about MFA earns nothing.",
-        "Discuss means consider both sides: the benefit of each method and a drawback or limitation."
+        "Evaluate means weigh each method's benefit against a drawback or limitation, then judge which matter most for Fernhill."
       ],
       "markScheme": {
         "type": "levels",
@@ -275,20 +276,21 @@
           "A no-blame reporting process so staff report a mistake straight away and damage is limited",
           "Access controls / least privilege so a tricked receptionist's account cannot reach everything",
           "Keeping software patched and anti-malware up to date, to limit the damage if a link is clicked",
-          "Drawbacks weighed: cost, staff time, false positives, relies on people following rules"
+          "Drawbacks weighed: cost, staff time, false positives, relies on people following rules",
+          "Judgement: which method or combination is most effective for Fernhill, and why"
         ],
         "reject": [
           "Multi-factor authentication (excluded by the question)"
         ]
       },
-      "modelAnswer": "Fernhill's biggest weakness is its staff, so training is the most important method. Receptionists could be shown how to spot phishing emails, for example by checking the real sender address and being suspicious of urgent requests to log in. This would have helped in last month's attack. However, training takes staff away from the front desk and has to be repeated, because people forget and attacks change.\n\nFernhill could also use email filtering to block known phishing emails before staff ever see them. This reduces how often staff have to make the right decision, although some phishing still gets through and genuine emails from insurers might be blocked.\n\nAn email and internet use policy would make the rules clear, such as never entering a password from a link in an email, and tell staff how to report anything suspicious. A no-blame reporting process matters, because a receptionist who reports a mistake quickly lets the IT company reset the password before data is taken. A policy only works if managers check it is being followed.\n\nFinally, access controls would limit the damage. If receptionists can only see appointments and payments, a phished receptionist account cannot reach full clinical records."
+      "modelAnswer": "Fernhill's biggest weakness is its staff, so training is the most important method. Receptionists could be shown how to spot phishing emails, for example by checking the real sender address and being suspicious of urgent requests to log in. This would have helped in last month's attack. However, training takes staff away from the front desk and has to be repeated, because people forget and attacks change.\n\nFernhill could also use email filtering to block known phishing emails before staff ever see them. This reduces how often staff have to make the right decision, although some phishing still gets through and genuine emails from insurers might be blocked.\n\nAn email and internet use policy would make the rules clear, such as never entering a password from a link in an email, and tell staff how to report anything suspicious. A no-blame reporting process matters, because a receptionist who reports a mistake quickly lets the IT company reset the password before data is taken. A policy only works if managers check it is being followed.\n\nFinally, access controls would limit the damage. If receptionists can only see appointments and payments, a phished receptionist account cannot reach full clinical records.\n\nOverall, training is the most important method because the attack worked by tricking a person, but it is only effective alongside email filtering, which cuts how often staff are tested, and access controls, which limit the damage when someone is fooled."
     },
     {
       "id": "s2-a",
       "scenario": "s2",
       "part": "(a)",
-      "section": "C",
-      "code": "C1.1.1a",
+      "section": "A",
+      "code": "A4.1.8-9",
       "marks": 2,
       "commandWord": "Give",
       "context": "Priya is writing rules for staff who use company laptops outside the office.",
@@ -442,38 +444,39 @@
         ],
         "points": [
           [
-            "A list of critical systems in order of priority",
-            "so the delivery tracking system is restored first and drivers can keep working"
+            "The purpose and scope of the policy",
+            "so staff know which systems, sites and events it covers, e.g. losing head office or a depot"
           ],
           [
-            "Recovery time and recovery point targets",
-            "so everyone knows how quickly systems must be back and how much data can be lost"
+            "A triage list of possible events and how severe each is",
+            "so the response matches the event: a lost laptop is handled differently from a fire"
           ],
           [
-            "Roles, responsibilities and contact details",
-            "so staff know who does what and there is no confusion during a disaster"
+            "Which plan triage activates: incident response, business continuity or disaster recovery",
+            "so staff start the right steps straight away"
           ],
           [
-            "An alternative site or equipment, e.g. a depot or cloud service",
-            "so the business can carry on if head office cannot be used"
+            "Roles and responsibilities",
+            "so everyone knows who does what and nothing is missed or done twice"
           ],
           [
-            "Where backups are kept and how to restore them",
-            "so data can be recovered quickly by anyone on the recovery team"
+            "Contact lists",
+            "so the recovery team, directors and suppliers can be reached quickly, even out of hours"
           ],
           [
-            "How and when the plan is tested",
-            "so Kestrel knows the plan works before it is needed"
+            "Monitoring and reporting requirements",
+            "so progress is tracked and the directors are kept informed until normal service returns"
           ]
         ],
         "accept": [
-          "Mix and match an identification with any expansion if it makes sense"
+          "Mix and match an identification with any expansion if it makes sense",
+          "Recovery time targets or an alternative site, as part of the planned response (credit once)"
         ],
         "reject": [
           "Preventive measures such as antivirus or firewalls"
         ]
       },
-      "modelAnswer": "1. The plan should list which systems are restored first, such as delivery tracking, so drivers can keep delivering while less important systems wait.\n2. It should name who is on the recovery team and how to contact them, so nobody wastes time working out who is responsible."
+      "modelAnswer": "1. A triage list of possible events, such as a fire at head office or a ransomware attack, rated by severity, so Priya's team knows whether to start the incident response, business continuity or disaster recovery plan.\n2. Roles, responsibilities and contact lists, so nobody wastes time working out who is in charge or how to reach them."
     },
     {
       "id": "s2-d",
@@ -516,35 +519,36 @@
       "section": "B",
       "code": "B1.1.4",
       "marks": 6,
-      "commandWord": "Draw",
-      "context": "",
-      "question": "Draw a network diagram for Lumen's new office. Your diagram should show how the devices are connected and include the security features the network needs. Annotate your diagram.",
+      "commandWord": "Complete",
+      "context": "Figure 1 is a partial diagram of Lumen's planned network: Internet → router → switch. The 12 designer PCs, the file server, the reception PC, the printer, a wireless access point for the meeting room and the web server for the client portal are all connected directly to the switch.",
+      "question": "Complete the diagram by adding the security devices and changes the network needs. For each addition, state where it goes and annotate why it is needed.",
       "slots": 0,
       "traps": [
-        "The marks are for security features as well as devices. A diagram that only connects PCs to a switch will score low."
+        "Complete means add to or change the given diagram: redrawing the PCs and switch earns nothing.",
+        "Each mark is for a security addition in the right place, with a reason."
       ],
       "markScheme": {
         "type": "points",
-        "rule": "1 mark for each feature your diagram shows, up to 6 marks.",
+        "rule": "1 mark for each correct addition in the right place, up to 6 marks.",
         "points": [
-          "Router connecting the office to the internet, with a firewall between the internet and the internal network",
-          "The web server for the client portal in a DMZ, separated from the internal network by a firewall",
-          "The 12 designers' PCs on a wired connection to a switch",
-          "The reception PC and printer connected to the network",
-          "Guest Wi-Fi from a WAP on a separate VLAN / network, with WPA2 or WPA3, so guests reach the internet only",
+          "A firewall between the router and the internal network (or a combined router/firewall)",
+          "The web server moved into a DMZ, separated from the internal network by the firewall",
+          "Guest Wi-Fi put on a separate VLAN / network segment that reaches the internet only",
+          "The wireless access point secured with WPA2 or WPA3 and a changed default password",
           "Home workers' laptops connecting over the internet through a VPN to the firewall / VPN gateway",
-          "The file server on the internal network, not reachable from guest Wi-Fi",
-          "Annotations naming devices, connection types and security features"
+          "The file server kept on the internal network, unreachable from guest Wi-Fi and the DMZ",
+          "Annotations that explain why each addition is needed"
         ],
         "accept": [
-          "Wired or wireless links where either would work",
-          "A single combined router/firewall device"
+          "A single combined router/firewall device",
+          "A second internal firewall for the DMZ"
         ],
         "reject": [
-          "Guest Wi-Fi on the same network as the file server"
+          "Guest Wi-Fi left on the same network as the file server",
+          "Redrawing devices already shown with no security change"
         ]
       },
-      "modelAnswer": "Internet → router → firewall. The firewall has three zones:\n• DMZ: web server (client portal)\n• Internal LAN: switch → 12 designer PCs (wired), file server, reception PC, printer\n• Guest VLAN: WAP (WPA3) in the meeting room, internet access only\nHome workers: laptop → internet → encrypted VPN tunnel → firewall/VPN gateway → file server.\nAnnotate each device, each link (wired / wireless / VPN) and each security feature."
+      "modelAnswer": "Add a firewall between the router and the switch, so all internet traffic is filtered.\nMove the web server into a DMZ on its own firewall port, so a hacked portal cannot reach the file server.\nPut the meeting-room WAP on a separate guest VLAN with WPA3, internet only.\nAdd a VPN gateway on the firewall for the three home workers, so their link to the file server is encrypted.\nAnnotate each addition with its purpose."
     },
     {
       "id": "s3-b",
@@ -775,13 +779,13 @@
       "part": "(c)",
       "section": "D",
       "code": "D1.1",
-      "marks": 12,
+      "marks": 9,
       "commandWord": "Evaluate",
       "context": "",
       "question": "Evaluate whether Brightwater should use its own IT staff or an external digital forensics company to investigate this incident.",
       "slots": 0,
       "traps": [
-        "12 marks: cover both options in depth, link every point to Brightwater, and end with a judgement that follows from what you argued.",
+        "9 marks: cover both options, link every point to Brightwater, and end with a judgement that follows from what you argued.",
         "Consider the seriousness of the incident as well as cost."
       ],
       "markScheme": {
@@ -868,7 +872,7 @@
       "marks": 2,
       "commandWord": "Explain",
       "question": "Explain one way trusted computing can help secure a network against threats.",
-      "modelAnswer": "Trusted computing reduces the risk of cyber-attacks (1) because it provides an extra layer of protection / verification before access is granted, increasing security (1).",
+      "modelAnswer": "A TPM checks that the boot software hasn't been tampered with before it runs (1), so malware such as a rootkit can't load at start-up (1).",
       "slots": 0,
       "traps": [],
       "markScheme": {
@@ -928,7 +932,7 @@
     {
       "id": "q5",
       "section": "A",
-      "code": "A1.2.4",
+      "code": "A1.2",
       "marks": 4,
       "commandWord": "Describe",
       "question": "Describe one digital threat to an organisation's network and an appropriate countermeasure for it.",
@@ -1331,7 +1335,7 @@
       "marks": 2,
       "commandWord": "Give",
       "question": "A password policy already covers length, sharing and uniqueness. Give two other sections a password policy should contain.",
-      "modelAnswer": "Any two of: password expiry/minimum age; lockout after failed login attempts; deny list of common/weak passwords; rules on storage/use of password managers.",
+      "modelAnswer": "Any two of: minimum password age; lockout after failed login attempts; deny list of common/weak passwords; rules on storage/use of password managers.",
       "slots": 2,
       "traps": [
         "Length, sharing and uniqueness are already covered, so they earn nothing."
@@ -1340,7 +1344,7 @@
         "type": "points",
         "rule": "1 mark for each correct answer, up to 2 marks.",
         "points": [
-          "How often passwords must be changed / password expiry",
+          "Minimum password age, so a new password cannot be changed straight back",
           "Account lockout after a number of failed attempts",
           "A list of banned common or weak passwords",
           "Rules on using a password manager / how passwords may be stored",
@@ -1357,8 +1361,8 @@
     },
     {
       "id": "q18",
-      "section": "C",
-      "code": "C1.1.1",
+      "section": "A",
+      "code": "A2.1.2",
       "marks": 2,
       "commandWord": "Explain",
       "question": "Explain one advantage of staff using a password manager.",
@@ -1395,8 +1399,8 @@
     },
     {
       "id": "q19",
-      "section": "C",
-      "code": "C1.1.1",
+      "section": "A",
+      "code": "A2.1.2",
       "marks": 2,
       "commandWord": "Explain",
       "question": "Explain one disadvantage of staff using a password manager.",
@@ -1468,8 +1472,8 @@
       "code": "D2.1.1",
       "marks": 2,
       "commandWord": "Explain",
-      "question": "Explain why an investigator takes a physical image of an entire drive instead of a targeted image of specific files.",
-      "modelAnswer": "A physical image copies the entire drive including deleted, temporary and system files (1), so it captures more potential evidence that a targeted image of only specific files might miss (1).",
+      "question": "Explain why an investigator takes an image of the whole disk instead of copying only selected files and folders.",
+      "modelAnswer": "An image of the whole disk copies every sector, including deleted, temporary and system files (1), so it captures evidence that a copy of selected files and folders might miss (1).",
       "slots": 0,
       "traps": [],
       "markScheme": {
@@ -1481,8 +1485,8 @@
         ],
         "points": [
           [
-            "A physical image copies the whole drive, including deleted, hidden and unallocated space",
-            "so it captures evidence that a targeted copy of chosen files would miss"
+            "A whole-disk image copies every sector, including deleted files and unallocated space",
+            "so it captures evidence that a copy of chosen files and folders would miss"
           ],
           [
             "It does not rely on the investigator guessing which files matter",

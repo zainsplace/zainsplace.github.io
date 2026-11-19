@@ -14,8 +14,8 @@
           "items": [
             {
               "code": "A1.1.1",
-              "term": "Employee Sabotage (deliberate & accidental)",
-              "definition": "Damage caused by insiders, on purpose or by mistake, including theft and unauthorised software.",
+              "term": "Employee Sabotage",
+              "definition": "Insiders damaging or misusing systems, deliberately or by accident: theft or loss, or unauthorised software.",
               "examples": "Copying the customer database to a USB before resigning; installing pirated software.",
               "examTip": "Insiders have legitimate access, so they are harder to detect. Say WHO did WHAT.",
               "keyFacts": [
@@ -27,7 +27,7 @@
             {
               "code": "A1.1.2",
               "term": "Accidental or Deliberate Damage",
-              "definition": "Physical events, natural, accidental or deliberate, that damage IT systems and data.",
+              "definition": "Fire, flood, power loss, terrorism or other disasters that harm IT equipment and the data it holds.",
               "examples": "A burst pipe flooding a server room; arson; a power cut.",
               "examTip": "Justifies off-site backups and disaster recovery plans.",
               "keyFacts": [
@@ -52,7 +52,7 @@
               "code": "A1.1.4",
               "term": "Accidental Loss/Disclosure of Data or Credentials",
               "definition": "Data or logins exposed through human error rather than a deliberate attack.",
-              "examples": "Emailing customer data to the wrong person; a password on a sticky note.",
+              "examples": "Emailing customer data to the wrong person; leaving a printout of payroll data on a train",
               "examTip": "Root causes: negligence, poor training, not following procedures.",
               "keyFacts": [
                 "Human factors such as negligence and poor training cause it, e.g. emailing data to the wrong person",
@@ -69,14 +69,18 @@
             {
               "code": "A1.2.1a",
               "term": "Viruses",
-              "definition": "Malicious code that attaches to a file and copies itself when the file is run.",
-              "examples": "A macro virus in a Word document.",
+              "definition": "Malicious code that infects or spreads between files and systems, e.g. boot sector, macro, worm, trojan, rootkit.",
+              "examples": "Hidden macro code in a Word document that copies itself into other documents",
               "examTip": "Know the types: boot sector, web script, macro, worm, rootkit, trojan, browser hijack, polymorphic.",
               "keyFacts": [
                 "Macro viruses hide in document macros, so opening an infected Word or Excel file runs them",
                 "Worm spreads across networks by itself, so it can infect many machines with no user action",
                 "Rootkit hides deep in the OS, so it is very hard for antivirus to detect or remove",
-                "Polymorphic viruses change their code to avoid detection, so signature-based antivirus misses them"
+                "Polymorphic viruses change their code each time they spread, so they can evade signature-based antivirus"
+              ],
+              "aka": [
+                "Virus",
+                "Computer virus"
               ]
             },
             {
@@ -121,7 +125,7 @@
               "code": "A1.2.1e",
               "term": "Bots",
               "definition": "Infected devices controlled remotely; many together form a botnet.",
-              "examples": "Thousands of infected IoT devices flooding a website.",
+              "examples": "Thousands of infected smart cameras obeying one control server; a home PC secretly sending spam on command",
               "examTip": "Botnets link malware to DDoS attacks: a common exam link.",
               "keyFacts": [
                 "Controlled remotely by the attacker, usually without the owner knowing their device is infected",
@@ -133,7 +137,7 @@
               "code": "A1.2.2",
               "term": "Hacking",
               "definition": "Gaining unauthorised access to systems or data.",
-              "examples": "A DDoS taking a website offline; changing records in a database.",
+              "examples": "An attacker logging in to a school database without permission; criminals copying customer records from a shop's server",
               "examTip": "DoS = one source; DDoS = many (a botnet).",
               "keyFacts": [
                 "DoS: one machine floods a target with traffic, so genuine users can't get through",
@@ -242,26 +246,32 @@
           "items": [
             {
               "code": "A1.4.1",
-              "term": "NCSC (UK)",
-              "definition": "The National Cyber Security Centre: the UK authority publishing threat reports and advice.",
+              "term": "NCSC",
+              "definition": "The UK government's cyber security authority, publishing threat reports, malware analysis and news advisories.",
               "examples": "Checking the NCSC site for the latest ransomware advisory.",
               "examTip": "NCSC = UK. Use it because threats keep changing.",
               "keyFacts": [
                 "UK government body, so its advice is authoritative for UK organisations",
                 "Publishes threat reports and malware analysis, so organisations know what attacks to expect",
                 "Advisories and guidance give practical steps to protect systems"
+              ],
+              "aka": [
+                "National Cyber Security Centre"
               ]
             },
             {
               "code": "A1.4.2",
-              "term": "NIST (USA)",
-              "definition": "The US National Institute of Standards and Technology, which issues security standards and advisories.",
-              "examples": "Following NIST guidance on password policy.",
-              "examTip": "NIST = the US equivalent of the NCSC.",
+              "term": "NIST",
+              "definition": "The US government institute whose news pages give reports and advisories on recent cyber security activity.",
+              "examples": "Reading the US institute's advisory on a newly reported vulnerability",
+              "examTip": "NIST = USA, NCSC = UK. For NIST the spec lists news: reports and advisories on recent activity.",
               "keyFacts": [
-                "US standards body whose security standards are used worldwide",
-                "News and advisories warn organisations about new vulnerabilities",
-                "Widely used security frameworks give organisations a structured way to manage risk"
+                "Publishes news: reports and advisories on recent activity, so organisations hear about new vulnerabilities quickly",
+                "Based in the USA, so it is the US counterpart of the UK National Cyber Security Centre",
+                "Its security standards are also used worldwide, but the spec only asks about its news and advisories"
+              ],
+              "aka": [
+                "National Institute of Standards and Technology"
               ]
             },
             {
@@ -318,11 +328,11 @@
               "term": "Software Vulnerabilities",
               "definition": "Weaknesses from untrustworthy, outdated or badly made software.",
               "examples": "Pirated software with a backdoor; an unpatched web app open to SQL injection.",
-              "examTip": "Zero-day = a new flaw with no patch yet.",
+              "examTip": "Zero-day = a new threat exploited in the window before a fix or patch is applied.",
               "keyFacts": [
                 "Safe downloads: trusted source, HTTPS, malware scan and hash check, so the file hasn't been tampered with",
                 "Illegal copies get no updates, so their security flaws are never fixed",
-                "Zero-day exploits attack flaws the vendor doesn't know about yet, so no patch exists",
+                "Zero-day: a new flaw attacked before a fix or patch is available and applied, so there is a window when systems are exposed",
                 "SQL injection and missing patches let attackers read or change databases through badly written code"
               ]
             },
@@ -363,20 +373,25 @@
             },
             {
               "code": "A2.1.7",
-              "term": "People-Process Vulnerabilities",
-              "definition": "Weaknesses in how people actually use systems day to day.",
-              "examples": "Sharing a login; a process that lets data leave unchecked.",
+              "term": "How People Use the System",
+              "definition": "Weaknesses in everyday staff behaviour and procedures: leaks, shared security details and flawed processes.",
+              "examples": "Emailing a spreadsheet of customer data with no check; reading a door code aloud in an open office",
               "examTip": "Human weaknesses: fixed by training, policy and better processes.",
               "keyFacts": [
                 "Leaks, deliberate or accidental, expose data even when the technology is secure",
                 "Sharing security details (e.g. passwords) means anyone could be using that account",
                 "Flawed processes (e.g. no check before sending data) make mistakes likely"
+              ],
+              "aka": [
+                "Process vulnerabilities",
+                "People-process vulnerabilities",
+                "Process of how people use the system"
               ]
             },
             {
               "code": "A2.1.8",
               "term": "Cloud & IoT Security Implications",
-              "definition": "Security risks specific to cloud services and IoT devices.",
+              "definition": "Risks from third-party hosted services and smart connected devices: default settings, weak encryption, no patches.",
               "examples": "A misconfigured cloud store exposing data; a hijacked IoT camera.",
               "examTip": "Learn several IoT risks: default passwords, no encryption, no patches, always listening.",
               "keyFacts": [
@@ -462,10 +477,10 @@
               "code": "A2.7",
               "term": "Passive Risk Management",
               "definition": "Managing risk without adding security controls: transfer, avoid or accept it.",
-              "examples": "Buying cyber insurance; stopping a risky activity.",
+              "examples": "Paying a specialist company to handle all card payments; stopping a risky activity; living with a small, cheap-to-fix risk",
               "examTip": "Three options: transfer, avoid, accept.",
               "keyFacts": [
-                "Transfer the risk to someone else, e.g. insurance, so they bear the cost if it happens",
+                "Transfer the risk to a third party, e.g. commissioning a service provider to handle card payments or hosting (insurance also transfers cost)",
                 "Avoid it by stopping the activity, so the risk no longer exists",
                 "Accept a small risk when protecting against it would cost more than the likely loss"
               ]
@@ -486,7 +501,7 @@
               "code": "A3.1.1",
               "term": "General Data Protection Regulation (GDPR)",
               "definition": "Law protecting personal data and people's privacy rights.",
-              "examples": "Getting consent before collecting data; reporting a breach within 72 hours.",
+              "examples": "A firm encrypting the customer records it stores and sends; a shop telling customers why it collects their data",
               "examTip": "GDPR = personal data and privacy. Don't mix it up with the Computer Misuse Act.",
               "keyFacts": [
                 "Protects personal data and privacy, giving people control over their information",
@@ -624,7 +639,7 @@
                 "Single-factor uses one check, while multi-factor needs two or more, so a stolen password isn't enough",
                 "Factors are knowledge (password), possession (phone or token) and inherence (fingerprint)",
                 "Tokens (USB key, contactless card, code generator) prove the user has a physical item",
-                "Certificate-based authentication uses a digital certificate on the device, so no password is needed"
+                "Certificate-based authentication proves a device or server is genuine with a certificate signed by a Certificate Authority (PKI)"
               ]
             },
             {

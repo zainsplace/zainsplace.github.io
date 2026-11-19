@@ -16855,8 +16855,8 @@ const INLINE_UNITS = {
                 "items": [
                   {
                     "code": "A1.1.1",
-                    "term": "Employee Sabotage (deliberate & accidental)",
-                    "definition": "Damage caused by insiders, on purpose or by mistake, including theft and unauthorised software.",
+                    "term": "Employee Sabotage",
+                    "definition": "Insiders damaging or misusing systems, deliberately or by accident: theft or loss, or unauthorised software.",
                     "examples": "Copying the customer database to a USB before resigning; installing pirated software.",
                     "examTip": "Insiders have legitimate access, so they are harder to detect. Say WHO did WHAT.",
                     "keyFacts": [
@@ -16868,7 +16868,7 @@ const INLINE_UNITS = {
                   {
                     "code": "A1.1.2",
                     "term": "Accidental or Deliberate Damage",
-                    "definition": "Physical events, natural, accidental or deliberate, that damage IT systems and data.",
+                    "definition": "Fire, flood, power loss, terrorism or other disasters that harm IT equipment and the data it holds.",
                     "examples": "A burst pipe flooding a server room; arson; a power cut.",
                     "examTip": "Justifies off-site backups and disaster recovery plans.",
                     "keyFacts": [
@@ -16893,7 +16893,7 @@ const INLINE_UNITS = {
                     "code": "A1.1.4",
                     "term": "Accidental Loss/Disclosure of Data or Credentials",
                     "definition": "Data or logins exposed through human error rather than a deliberate attack.",
-                    "examples": "Emailing customer data to the wrong person; a password on a sticky note.",
+                    "examples": "Emailing customer data to the wrong person; leaving a printout of payroll data on a train",
                     "examTip": "Root causes: negligence, poor training, not following procedures.",
                     "keyFacts": [
                       "Human factors such as negligence and poor training cause it, e.g. emailing data to the wrong person",
@@ -16910,14 +16910,18 @@ const INLINE_UNITS = {
                   {
                     "code": "A1.2.1a",
                     "term": "Viruses",
-                    "definition": "Malicious code that attaches to a file and copies itself when the file is run.",
-                    "examples": "A macro virus in a Word document.",
+                    "definition": "Malicious code that infects or spreads between files and systems, e.g. boot sector, macro, worm, trojan, rootkit.",
+                    "examples": "Hidden macro code in a Word document that copies itself into other documents",
                     "examTip": "Know the types: boot sector, web script, macro, worm, rootkit, trojan, browser hijack, polymorphic.",
                     "keyFacts": [
                       "Macro viruses hide in document macros, so opening an infected Word or Excel file runs them",
                       "Worm spreads across networks by itself, so it can infect many machines with no user action",
                       "Rootkit hides deep in the OS, so it is very hard for antivirus to detect or remove",
-                      "Polymorphic viruses change their code to avoid detection, so signature-based antivirus misses them"
+                      "Polymorphic viruses change their code each time they spread, so they can evade signature-based antivirus"
+                    ],
+                    "aka": [
+                      "Virus",
+                      "Computer virus"
                     ]
                   },
                   {
@@ -16962,7 +16966,7 @@ const INLINE_UNITS = {
                     "code": "A1.2.1e",
                     "term": "Bots",
                     "definition": "Infected devices controlled remotely; many together form a botnet.",
-                    "examples": "Thousands of infected IoT devices flooding a website.",
+                    "examples": "Thousands of infected smart cameras obeying one control server; a home PC secretly sending spam on command",
                     "examTip": "Botnets link malware to DDoS attacks: a common exam link.",
                     "keyFacts": [
                       "Controlled remotely by the attacker, usually without the owner knowing their device is infected",
@@ -16974,7 +16978,7 @@ const INLINE_UNITS = {
                     "code": "A1.2.2",
                     "term": "Hacking",
                     "definition": "Gaining unauthorised access to systems or data.",
-                    "examples": "A DDoS taking a website offline; changing records in a database.",
+                    "examples": "An attacker logging in to a school database without permission; criminals copying customer records from a shop's server",
                     "examTip": "DoS = one source; DDoS = many (a botnet).",
                     "keyFacts": [
                       "DoS: one machine floods a target with traffic, so genuine users can't get through",
@@ -17083,26 +17087,32 @@ const INLINE_UNITS = {
                 "items": [
                   {
                     "code": "A1.4.1",
-                    "term": "NCSC (UK)",
-                    "definition": "The National Cyber Security Centre: the UK authority publishing threat reports and advice.",
+                    "term": "NCSC",
+                    "definition": "The UK government's cyber security authority, publishing threat reports, malware analysis and news advisories.",
                     "examples": "Checking the NCSC site for the latest ransomware advisory.",
                     "examTip": "NCSC = UK. Use it because threats keep changing.",
                     "keyFacts": [
                       "UK government body, so its advice is authoritative for UK organisations",
                       "Publishes threat reports and malware analysis, so organisations know what attacks to expect",
                       "Advisories and guidance give practical steps to protect systems"
+                    ],
+                    "aka": [
+                      "National Cyber Security Centre"
                     ]
                   },
                   {
                     "code": "A1.4.2",
-                    "term": "NIST (USA)",
-                    "definition": "The US National Institute of Standards and Technology, which issues security standards and advisories.",
-                    "examples": "Following NIST guidance on password policy.",
-                    "examTip": "NIST = the US equivalent of the NCSC.",
+                    "term": "NIST",
+                    "definition": "The US government institute whose news pages give reports and advisories on recent cyber security activity.",
+                    "examples": "Reading the US institute's advisory on a newly reported vulnerability",
+                    "examTip": "NIST = USA, NCSC = UK. For NIST the spec lists news: reports and advisories on recent activity.",
                     "keyFacts": [
-                      "US standards body whose security standards are used worldwide",
-                      "News and advisories warn organisations about new vulnerabilities",
-                      "Widely used security frameworks give organisations a structured way to manage risk"
+                      "Publishes news: reports and advisories on recent activity, so organisations hear about new vulnerabilities quickly",
+                      "Based in the USA, so it is the US counterpart of the UK National Cyber Security Centre",
+                      "Its security standards are also used worldwide, but the spec only asks about its news and advisories"
+                    ],
+                    "aka": [
+                      "National Institute of Standards and Technology"
                     ]
                   },
                   {
@@ -17159,11 +17169,11 @@ const INLINE_UNITS = {
                     "term": "Software Vulnerabilities",
                     "definition": "Weaknesses from untrustworthy, outdated or badly made software.",
                     "examples": "Pirated software with a backdoor; an unpatched web app open to SQL injection.",
-                    "examTip": "Zero-day = a new flaw with no patch yet.",
+                    "examTip": "Zero-day = a new threat exploited in the window before a fix or patch is applied.",
                     "keyFacts": [
                       "Safe downloads: trusted source, HTTPS, malware scan and hash check, so the file hasn't been tampered with",
                       "Illegal copies get no updates, so their security flaws are never fixed",
-                      "Zero-day exploits attack flaws the vendor doesn't know about yet, so no patch exists",
+                      "Zero-day: a new flaw attacked before a fix or patch is available and applied, so there is a window when systems are exposed",
                       "SQL injection and missing patches let attackers read or change databases through badly written code"
                     ]
                   },
@@ -17204,20 +17214,25 @@ const INLINE_UNITS = {
                   },
                   {
                     "code": "A2.1.7",
-                    "term": "People-Process Vulnerabilities",
-                    "definition": "Weaknesses in how people actually use systems day to day.",
-                    "examples": "Sharing a login; a process that lets data leave unchecked.",
+                    "term": "How People Use the System",
+                    "definition": "Weaknesses in everyday staff behaviour and procedures: leaks, shared security details and flawed processes.",
+                    "examples": "Emailing a spreadsheet of customer data with no check; reading a door code aloud in an open office",
                     "examTip": "Human weaknesses: fixed by training, policy and better processes.",
                     "keyFacts": [
                       "Leaks, deliberate or accidental, expose data even when the technology is secure",
                       "Sharing security details (e.g. passwords) means anyone could be using that account",
                       "Flawed processes (e.g. no check before sending data) make mistakes likely"
+                    ],
+                    "aka": [
+                      "Process vulnerabilities",
+                      "People-process vulnerabilities",
+                      "Process of how people use the system"
                     ]
                   },
                   {
                     "code": "A2.1.8",
                     "term": "Cloud & IoT Security Implications",
-                    "definition": "Security risks specific to cloud services and IoT devices.",
+                    "definition": "Risks from third-party hosted services and smart connected devices: default settings, weak encryption, no patches.",
                     "examples": "A misconfigured cloud store exposing data; a hijacked IoT camera.",
                     "examTip": "Learn several IoT risks: default passwords, no encryption, no patches, always listening.",
                     "keyFacts": [
@@ -17303,10 +17318,10 @@ const INLINE_UNITS = {
                     "code": "A2.7",
                     "term": "Passive Risk Management",
                     "definition": "Managing risk without adding security controls: transfer, avoid or accept it.",
-                    "examples": "Buying cyber insurance; stopping a risky activity.",
+                    "examples": "Paying a specialist company to handle all card payments; stopping a risky activity; living with a small, cheap-to-fix risk",
                     "examTip": "Three options: transfer, avoid, accept.",
                     "keyFacts": [
-                      "Transfer the risk to someone else, e.g. insurance, so they bear the cost if it happens",
+                      "Transfer the risk to a third party, e.g. commissioning a service provider to handle card payments or hosting (insurance also transfers cost)",
                       "Avoid it by stopping the activity, so the risk no longer exists",
                       "Accept a small risk when protecting against it would cost more than the likely loss"
                     ]
@@ -17327,7 +17342,7 @@ const INLINE_UNITS = {
                     "code": "A3.1.1",
                     "term": "General Data Protection Regulation (GDPR)",
                     "definition": "Law protecting personal data and people's privacy rights.",
-                    "examples": "Getting consent before collecting data; reporting a breach within 72 hours.",
+                    "examples": "A firm encrypting the customer records it stores and sends; a shop telling customers why it collects their data",
                     "examTip": "GDPR = personal data and privacy. Don't mix it up with the Computer Misuse Act.",
                     "keyFacts": [
                       "Protects personal data and privacy, giving people control over their information",
@@ -17465,7 +17480,7 @@ const INLINE_UNITS = {
                       "Single-factor uses one check, while multi-factor needs two or more, so a stolen password isn't enough",
                       "Factors are knowledge (password), possession (phone or token) and inherence (fingerprint)",
                       "Tokens (USB key, contactless card, code generator) prove the user has a physical item",
-                      "Certificate-based authentication uses a digital certificate on the device, so no password is needed"
+                      "Certificate-based authentication proves a device or server is genuine with a certificate signed by a Certificate Authority (PKI)"
                     ]
                   },
                   {
@@ -17590,8 +17605,8 @@ const INLINE_UNITS = {
                 "items": [
                   {
                     "code": "B1.1.1",
-                    "term": "Network Types (LAN, WAN, etc.)",
-                    "definition": "The main kinds of network, defined by size and purpose.",
+                    "term": "Network Types",
+                    "definition": "The main kinds of network by size and purpose: LAN, WLAN, WAN, SAN, PAN and the internet.",
                     "examples": "A LAN in one office; a WAN linking offices nationally; a PAN of phone and earbuds.",
                     "examTip": "LAN = one site; WAN = wide area; SAN = storage; PAN = personal.",
                     "keyFacts": [
@@ -17616,7 +17631,7 @@ const INLINE_UNITS = {
                   {
                     "code": "B1.1.3",
                     "term": "Wired & Wireless Integration",
-                    "definition": "Combining wired and wireless technology in one network, and the issues it raises.",
+                    "definition": "Combining cabled and radio connections in one network, and the compatibility, admin and signal issues it raises.",
                     "examples": "Wi-Fi access points connected to a wired backbone.",
                     "examTip": "Issues: compatibility, admin (channels, IPs) and technical (signal, interference).",
                     "keyFacts": [
@@ -17700,7 +17715,7 @@ const INLINE_UNITS = {
                   },
                   {
                     "code": "B1.4.2",
-                    "term": "Cloud Computing (security issues)",
+                    "term": "Cloud Computing Security Issues",
                     "definition": "Security risks that come from relying on cloud services.",
                     "examples": "Storage left open by default settings; hijacked accounts.",
                     "examTip": "Risks: misconfiguration, reliance on the provider, insecure APIs, hijacking.",
@@ -17709,6 +17724,10 @@ const INLINE_UNITS = {
                       "Reliance on the provider means an outage or breach at their end hits the organisation too",
                       "Insecure APIs give attackers a way into cloud data and services",
                       "Account hijacking gives an attacker full control of cloud resources, so MFA is essential"
+                    ],
+                    "aka": [
+                      "Cloud computing",
+                      "Cloud security issues"
                     ]
                   },
                   {
@@ -17727,7 +17746,7 @@ const INLINE_UNITS = {
                   {
                     "code": "B1.4.3b",
                     "term": "SDN, SAN, IoT & Remote Working",
-                    "definition": "Other trends (SDN, SANs, IoT and remote working) and their security issues.",
+                    "definition": "Further modern trends and their risks: software-run networks, storage networks, smart devices and home working.",
                     "examples": "A home worker needing a VPN on insecure home Wi-Fi.",
                     "examTip": "Remote working risks: shared devices, home Wi-Fi, third-party tools. Needs a VPN.",
                     "keyFacts": [
@@ -17925,7 +17944,7 @@ const INLINE_UNITS = {
                     "keyFacts": [
                       "Active Directory and OpenLDAP store user accounts centrally, so access is managed in one place",
                       "Single-factor, 2FA, MFA and SSO, where SSO means one login gives access to many systems",
-                      "Protocols PAP, CHAP and EAP: PAP sends passwords in plain text, so CHAP and EAP are more secure"
+                      "PAP sends passwords in plain text; CHAP uses a challenge-response so the password isn't sent; EAP is a framework for stronger methods such as certificates"
                     ]
                   },
                   {
@@ -17962,7 +17981,7 @@ const INLINE_UNITS = {
                   {
                     "code": "B3.5.1",
                     "term": "File & Print Services",
-                    "definition": "Shared file storage and shared printing across a network.",
+                    "definition": "Central servers that store shared documents and manage queues and drivers for shared output devices.",
                     "examples": "A file server for shared documents; a print server queuing jobs.",
                     "examTip": "File server = central storage; print server = manages shared printers.",
                     "keyFacts": [
@@ -17974,7 +17993,7 @@ const INLINE_UNITS = {
                   {
                     "code": "B3.5.2",
                     "term": "Web, Mail & Communication Services",
-                    "definition": "Web, email and real-time communication services, some without built-in encryption.",
+                    "definition": "Services that let applications share data and let people exchange messages, calls and video, often unencrypted.",
                     "examples": "A website over HTTPS; email via SMTP; a VoIP call.",
                     "examTip": "SMTP and POP have no built-in encryption: a security weakness.",
                     "keyFacts": [
@@ -18018,7 +18037,7 @@ const INLINE_UNITS = {
                   {
                     "code": "C1.1.1b",
                     "term": "Internet & Email Use Policy",
-                    "definition": "Rules for acceptable internet and email use at work.",
+                    "definition": "Rules for acceptable online activity and messaging at work, including the right to monitor it.",
                     "examples": "Banning downloads of executable files; warning that email may be monitored.",
                     "examTip": "Covers offensive material, confidential info, copyright, risky sites and monitoring.",
                     "keyFacts": [
@@ -18033,7 +18052,7 @@ const INLINE_UNITS = {
                     "term": "Security & Password Procedures",
                     "definition": "Rules and tools that enforce strong passwords and safe account use.",
                     "examples": "Blocking common passwords; locking accounts after failed logins.",
-                    "examTip": "Include: length/strength, no sharing, no reuse, lockout, minimum age, expiry.",
+                    "examTip": "Include: length/strength, deny list of weak passwords, no sharing or reuse, minimum password age, lockout, logging attempts.",
                     "keyFacts": [
                       "Length and strength rules make passwords harder to crack",
                       "A deny list of common passwords stops easily guessed choices like 'Password1'",
@@ -18070,7 +18089,7 @@ const INLINE_UNITS = {
                   {
                     "code": "C1.1.3",
                     "term": "Backup Policy",
-                    "definition": "A written policy stating what is backed up, how, how often and by whom.",
+                    "definition": "A written policy stating which data is copied, how, how often, where copies are kept and who is responsible.",
                     "examples": "Nightly incrementals, weekly fulls, quarterly restore tests.",
                     "examTip": "A good policy includes testing restores and legal compliance.",
                     "keyFacts": [
@@ -18083,7 +18102,7 @@ const INLINE_UNITS = {
                   {
                     "code": "C1.1.4",
                     "term": "Data Protection Policy",
-                    "definition": "A policy making sure the organisation follows data protection law (GDPR).",
+                    "definition": "A policy making sure the organisation follows GDPR, with a DPO, staff training and rules for contractors.",
                     "examples": "Appointing a Data Protection Officer; covering contractors too.",
                     "examTip": "Links to GDPR. Key parts: DPO, principles, rights, training, accountability.",
                     "keyFacts": [
@@ -18096,7 +18115,7 @@ const INLINE_UNITS = {
                   {
                     "code": "C1.1.5",
                     "term": "Cyber Security Incident Response Policy",
-                    "definition": "The plan for how the organisation responds to a security incident.",
+                    "definition": "The plan of contacts, triage, containment, recovery and review to follow when an attack or breach happens.",
                     "examples": "A triage flowchart and contact list including legal, PR, HR and insurance.",
                     "examTip": "Stages: triage/escalate → contain, mitigate, recover → review and close.",
                     "keyFacts": [
@@ -18233,7 +18252,7 @@ const INLINE_UNITS = {
                     "term": "Retaining System Snapshots",
                     "definition": "Keeping exact copies of the system to compare against a clean original.",
                     "examples": "Imaging a whole drive and hashing it to prove it hasn't changed.",
-                    "examTip": "Physical image = the whole drive, including deleted files. Targeted image = selected files only.",
+                    "examTip": "Whole-disk image = every sector, including deleted files and free space. An image of selected files/folders is quicker but may miss evidence.",
                     "keyFacts": [
                       "Keep a clean original for comparison, so changes made by an attacker can be spotted",
                       "Hash copies to prove they're unchanged, because matching hashes show nothing was altered",
@@ -18300,7 +18319,7 @@ const INLINE_UNITS = {
                   {
                     "code": "D2.2.2",
                     "term": "Signs of System Compromise",
-                    "definition": "Signs that a system has been compromised.",
+                    "definition": "Indicators such as unusual traffic, logins, DNS requests or file changes that suggest an attacker or malware is present.",
                     "examples": "Unusual traffic abroad; spikes in failed logins; odd DNS requests.",
                     "examTip": "Indicators: unusual traffic, logins, DNS or port use, suspicious file changes.",
                     "keyFacts": [
@@ -18337,7 +18356,7 @@ const INLINE_UNITS = {
           "section": "A",
           "code": "A1.1.1",
           "front": "What is an internal threat?",
-          "back": "Someone inside with legitimate access (e.g. an employee) who sabotages, steals data or uses unauthorised software."
+          "back": "A threat from inside: sabotage (deliberate or accidental), damage, weak measures and unsafe practices, or accidental loss/disclosure."
         },
         {
           "id": "a2",
@@ -18358,7 +18377,7 @@ const INLINE_UNITS = {
           "section": "A",
           "code": "A1.2.1",
           "front": "What is a polymorphic virus?",
-          "back": "A virus that changes its code each time it spreads, so signature-based antivirus misses it."
+          "back": "A virus that changes its code each time it spreads, so it can evade signature-based antivirus."
         },
         {
           "id": "a5",
@@ -18435,7 +18454,7 @@ const INLINE_UNITS = {
           "section": "A",
           "code": "A2.1.3",
           "front": "What is a zero-day exploit?",
-          "back": "A new vulnerability with no patch yet, so attackers can exploit it first."
+          "back": "A new flaw attacked in the window before a fix or patch is available and applied."
         },
         {
           "id": "a16",
@@ -18470,7 +18489,7 @@ const INLINE_UNITS = {
           "section": "A",
           "code": "A2.7",
           "front": "Name the three passive risk management measures.",
-          "back": "Transfer (e.g. insurance), avoidance (stop the activity) and acceptance."
+          "back": "Transfer (e.g. commissioning a service provider, or insurance), avoidance (stop the activity) and acceptance."
         },
         {
           "id": "a21",
@@ -18575,7 +18594,7 @@ const INLINE_UNITS = {
           "section": "B",
           "code": "B1.1.1",
           "front": "LAN vs WAN vs PAN?",
-          "back": "LAN: one site. WAN: large area (e.g. the internet). PAN: very short range (e.g. Bluetooth)."
+          "back": "LAN: one site. WAN: large area, e.g. a firm's sites across the country (the internet is listed separately). PAN: short range."
         },
         {
           "id": "b2",
@@ -18736,7 +18755,7 @@ const INLINE_UNITS = {
           "section": "C",
           "code": "C1.1.1",
           "front": "What should a password policy contain?",
-          "back": "Length/complexity, no sharing, no reuse, expiry, lockout, and banned common passwords."
+          "back": "Length/strength, deny list of weak passwords, no sharing or reuse, minimum password age, no names/birthdays, lockout, logging."
         },
         {
           "id": "c3",
@@ -18826,8 +18845,8 @@ const INLINE_UNITS = {
           "id": "d5",
           "section": "D",
           "code": "D2.1.1",
-          "front": "Physical image vs targeted image of a drive?",
-          "back": "Physical: the whole drive, including deleted files. Targeted: selected files only, may miss evidence."
+          "front": "Whole-disk image vs image of selected files/folders?",
+          "back": "Whole disk: every sector, incl. deleted files and free space. Selected files/folders: quicker, but may miss evidence."
         },
         {
           "id": "d6",
@@ -19081,12 +19100,13 @@ const INLINE_UNITS = {
                 "so anyone could steal or damage it, or plug in a device to copy data"
               ],
               [
-                "Payment card details are stored in the records system",
-                "which makes Fernhill a valuable target and increases the damage from a breach"
+                "Staff logins rely on a password alone, with no lockout or second factor",
+                "so a stolen login, like the receptionist's, lets an attacker straight into the records"
               ]
             ],
             "accept": [
-              "Any other genuine vulnerability linked to the scenario"
+              "Any other genuine vulnerability linked to the scenario",
+              "Card details held in the system as context that raises the impact (not a vulnerability on its own)"
             ],
             "reject": [
               "The receptionist clicking the link (excluded by the question)"
@@ -19137,13 +19157,13 @@ const INLINE_UNITS = {
           "section": "A",
           "code": "A1.2.4",
           "marks": 6,
-          "commandWord": "Discuss",
+          "commandWord": "Evaluate",
           "context": "",
-          "question": "Discuss the methods, other than multi-factor authentication, that Fernhill could use to reduce the risk of further social engineering attacks.",
+          "question": "Evaluate the methods, other than multi-factor authentication, that Fernhill could use to reduce the risk of further social engineering attacks.",
           "slots": 0,
           "traps": [
             "\"other than multi-factor authentication\": anything about MFA earns nothing.",
-            "Discuss means consider both sides: the benefit of each method and a drawback or limitation."
+            "Evaluate means weigh each method's benefit against a drawback or limitation, then judge which matter most for Fernhill."
           ],
           "markScheme": {
             "type": "levels",
@@ -19157,20 +19177,21 @@ const INLINE_UNITS = {
               "A no-blame reporting process so staff report a mistake straight away and damage is limited",
               "Access controls / least privilege so a tricked receptionist's account cannot reach everything",
               "Keeping software patched and anti-malware up to date, to limit the damage if a link is clicked",
-              "Drawbacks weighed: cost, staff time, false positives, relies on people following rules"
+              "Drawbacks weighed: cost, staff time, false positives, relies on people following rules",
+              "Judgement: which method or combination is most effective for Fernhill, and why"
             ],
             "reject": [
               "Multi-factor authentication (excluded by the question)"
             ]
           },
-          "modelAnswer": "Fernhill's biggest weakness is its staff, so training is the most important method. Receptionists could be shown how to spot phishing emails, for example by checking the real sender address and being suspicious of urgent requests to log in. This would have helped in last month's attack. However, training takes staff away from the front desk and has to be repeated, because people forget and attacks change.\n\nFernhill could also use email filtering to block known phishing emails before staff ever see them. This reduces how often staff have to make the right decision, although some phishing still gets through and genuine emails from insurers might be blocked.\n\nAn email and internet use policy would make the rules clear, such as never entering a password from a link in an email, and tell staff how to report anything suspicious. A no-blame reporting process matters, because a receptionist who reports a mistake quickly lets the IT company reset the password before data is taken. A policy only works if managers check it is being followed.\n\nFinally, access controls would limit the damage. If receptionists can only see appointments and payments, a phished receptionist account cannot reach full clinical records."
+          "modelAnswer": "Fernhill's biggest weakness is its staff, so training is the most important method. Receptionists could be shown how to spot phishing emails, for example by checking the real sender address and being suspicious of urgent requests to log in. This would have helped in last month's attack. However, training takes staff away from the front desk and has to be repeated, because people forget and attacks change.\n\nFernhill could also use email filtering to block known phishing emails before staff ever see them. This reduces how often staff have to make the right decision, although some phishing still gets through and genuine emails from insurers might be blocked.\n\nAn email and internet use policy would make the rules clear, such as never entering a password from a link in an email, and tell staff how to report anything suspicious. A no-blame reporting process matters, because a receptionist who reports a mistake quickly lets the IT company reset the password before data is taken. A policy only works if managers check it is being followed.\n\nFinally, access controls would limit the damage. If receptionists can only see appointments and payments, a phished receptionist account cannot reach full clinical records.\n\nOverall, training is the most important method because the attack worked by tricking a person, but it is only effective alongside email filtering, which cuts how often staff are tested, and access controls, which limit the damage when someone is fooled."
         },
         {
           "id": "s2-a",
           "scenario": "s2",
           "part": "(a)",
-          "section": "C",
-          "code": "C1.1.1a",
+          "section": "A",
+          "code": "A4.1.8-9",
           "marks": 2,
           "commandWord": "Give",
           "context": "Priya is writing rules for staff who use company laptops outside the office.",
@@ -19324,38 +19345,39 @@ const INLINE_UNITS = {
             ],
             "points": [
               [
-                "A list of critical systems in order of priority",
-                "so the delivery tracking system is restored first and drivers can keep working"
+                "The purpose and scope of the policy",
+                "so staff know which systems, sites and events it covers, e.g. losing head office or a depot"
               ],
               [
-                "Recovery time and recovery point targets",
-                "so everyone knows how quickly systems must be back and how much data can be lost"
+                "A triage list of possible events and how severe each is",
+                "so the response matches the event: a lost laptop is handled differently from a fire"
               ],
               [
-                "Roles, responsibilities and contact details",
-                "so staff know who does what and there is no confusion during a disaster"
+                "Which plan triage activates: incident response, business continuity or disaster recovery",
+                "so staff start the right steps straight away"
               ],
               [
-                "An alternative site or equipment, e.g. a depot or cloud service",
-                "so the business can carry on if head office cannot be used"
+                "Roles and responsibilities",
+                "so everyone knows who does what and nothing is missed or done twice"
               ],
               [
-                "Where backups are kept and how to restore them",
-                "so data can be recovered quickly by anyone on the recovery team"
+                "Contact lists",
+                "so the recovery team, directors and suppliers can be reached quickly, even out of hours"
               ],
               [
-                "How and when the plan is tested",
-                "so Kestrel knows the plan works before it is needed"
+                "Monitoring and reporting requirements",
+                "so progress is tracked and the directors are kept informed until normal service returns"
               ]
             ],
             "accept": [
-              "Mix and match an identification with any expansion if it makes sense"
+              "Mix and match an identification with any expansion if it makes sense",
+              "Recovery time targets or an alternative site, as part of the planned response (credit once)"
             ],
             "reject": [
               "Preventive measures such as antivirus or firewalls"
             ]
           },
-          "modelAnswer": "1. The plan should list which systems are restored first, such as delivery tracking, so drivers can keep delivering while less important systems wait.\n2. It should name who is on the recovery team and how to contact them, so nobody wastes time working out who is responsible."
+          "modelAnswer": "1. A triage list of possible events, such as a fire at head office or a ransomware attack, rated by severity, so Priya's team knows whether to start the incident response, business continuity or disaster recovery plan.\n2. Roles, responsibilities and contact lists, so nobody wastes time working out who is in charge or how to reach them."
         },
         {
           "id": "s2-d",
@@ -19398,35 +19420,36 @@ const INLINE_UNITS = {
           "section": "B",
           "code": "B1.1.4",
           "marks": 6,
-          "commandWord": "Draw",
-          "context": "",
-          "question": "Draw a network diagram for Lumen's new office. Your diagram should show how the devices are connected and include the security features the network needs. Annotate your diagram.",
+          "commandWord": "Complete",
+          "context": "Figure 1 is a partial diagram of Lumen's planned network: Internet → router → switch. The 12 designer PCs, the file server, the reception PC, the printer, a wireless access point for the meeting room and the web server for the client portal are all connected directly to the switch.",
+          "question": "Complete the diagram by adding the security devices and changes the network needs. For each addition, state where it goes and annotate why it is needed.",
           "slots": 0,
           "traps": [
-            "The marks are for security features as well as devices. A diagram that only connects PCs to a switch will score low."
+            "Complete means add to or change the given diagram: redrawing the PCs and switch earns nothing.",
+            "Each mark is for a security addition in the right place, with a reason."
           ],
           "markScheme": {
             "type": "points",
-            "rule": "1 mark for each feature your diagram shows, up to 6 marks.",
+            "rule": "1 mark for each correct addition in the right place, up to 6 marks.",
             "points": [
-              "Router connecting the office to the internet, with a firewall between the internet and the internal network",
-              "The web server for the client portal in a DMZ, separated from the internal network by a firewall",
-              "The 12 designers' PCs on a wired connection to a switch",
-              "The reception PC and printer connected to the network",
-              "Guest Wi-Fi from a WAP on a separate VLAN / network, with WPA2 or WPA3, so guests reach the internet only",
+              "A firewall between the router and the internal network (or a combined router/firewall)",
+              "The web server moved into a DMZ, separated from the internal network by the firewall",
+              "Guest Wi-Fi put on a separate VLAN / network segment that reaches the internet only",
+              "The wireless access point secured with WPA2 or WPA3 and a changed default password",
               "Home workers' laptops connecting over the internet through a VPN to the firewall / VPN gateway",
-              "The file server on the internal network, not reachable from guest Wi-Fi",
-              "Annotations naming devices, connection types and security features"
+              "The file server kept on the internal network, unreachable from guest Wi-Fi and the DMZ",
+              "Annotations that explain why each addition is needed"
             ],
             "accept": [
-              "Wired or wireless links where either would work",
-              "A single combined router/firewall device"
+              "A single combined router/firewall device",
+              "A second internal firewall for the DMZ"
             ],
             "reject": [
-              "Guest Wi-Fi on the same network as the file server"
+              "Guest Wi-Fi left on the same network as the file server",
+              "Redrawing devices already shown with no security change"
             ]
           },
-          "modelAnswer": "Internet → router → firewall. The firewall has three zones:\n• DMZ: web server (client portal)\n• Internal LAN: switch → 12 designer PCs (wired), file server, reception PC, printer\n• Guest VLAN: WAP (WPA3) in the meeting room, internet access only\nHome workers: laptop → internet → encrypted VPN tunnel → firewall/VPN gateway → file server.\nAnnotate each device, each link (wired / wireless / VPN) and each security feature."
+          "modelAnswer": "Add a firewall between the router and the switch, so all internet traffic is filtered.\nMove the web server into a DMZ on its own firewall port, so a hacked portal cannot reach the file server.\nPut the meeting-room WAP on a separate guest VLAN with WPA3, internet only.\nAdd a VPN gateway on the firewall for the three home workers, so their link to the file server is encrypted.\nAnnotate each addition with its purpose."
         },
         {
           "id": "s3-b",
@@ -19657,13 +19680,13 @@ const INLINE_UNITS = {
           "part": "(c)",
           "section": "D",
           "code": "D1.1",
-          "marks": 12,
+          "marks": 9,
           "commandWord": "Evaluate",
           "context": "",
           "question": "Evaluate whether Brightwater should use its own IT staff or an external digital forensics company to investigate this incident.",
           "slots": 0,
           "traps": [
-            "12 marks: cover both options in depth, link every point to Brightwater, and end with a judgement that follows from what you argued.",
+            "9 marks: cover both options, link every point to Brightwater, and end with a judgement that follows from what you argued.",
             "Consider the seriousness of the incident as well as cost."
           ],
           "markScheme": {
@@ -19750,7 +19773,7 @@ const INLINE_UNITS = {
           "marks": 2,
           "commandWord": "Explain",
           "question": "Explain one way trusted computing can help secure a network against threats.",
-          "modelAnswer": "Trusted computing reduces the risk of cyber-attacks (1) because it provides an extra layer of protection / verification before access is granted, increasing security (1).",
+          "modelAnswer": "A TPM checks that the boot software hasn't been tampered with before it runs (1), so malware such as a rootkit can't load at start-up (1).",
           "slots": 0,
           "traps": [],
           "markScheme": {
@@ -19810,7 +19833,7 @@ const INLINE_UNITS = {
         {
           "id": "q5",
           "section": "A",
-          "code": "A1.2.4",
+          "code": "A1.2",
           "marks": 4,
           "commandWord": "Describe",
           "question": "Describe one digital threat to an organisation's network and an appropriate countermeasure for it.",
@@ -20213,7 +20236,7 @@ const INLINE_UNITS = {
           "marks": 2,
           "commandWord": "Give",
           "question": "A password policy already covers length, sharing and uniqueness. Give two other sections a password policy should contain.",
-          "modelAnswer": "Any two of: password expiry/minimum age; lockout after failed login attempts; deny list of common/weak passwords; rules on storage/use of password managers.",
+          "modelAnswer": "Any two of: minimum password age; lockout after failed login attempts; deny list of common/weak passwords; rules on storage/use of password managers.",
           "slots": 2,
           "traps": [
             "Length, sharing and uniqueness are already covered, so they earn nothing."
@@ -20222,7 +20245,7 @@ const INLINE_UNITS = {
             "type": "points",
             "rule": "1 mark for each correct answer, up to 2 marks.",
             "points": [
-              "How often passwords must be changed / password expiry",
+              "Minimum password age, so a new password cannot be changed straight back",
               "Account lockout after a number of failed attempts",
               "A list of banned common or weak passwords",
               "Rules on using a password manager / how passwords may be stored",
@@ -20239,8 +20262,8 @@ const INLINE_UNITS = {
         },
         {
           "id": "q18",
-          "section": "C",
-          "code": "C1.1.1",
+          "section": "A",
+          "code": "A2.1.2",
           "marks": 2,
           "commandWord": "Explain",
           "question": "Explain one advantage of staff using a password manager.",
@@ -20277,8 +20300,8 @@ const INLINE_UNITS = {
         },
         {
           "id": "q19",
-          "section": "C",
-          "code": "C1.1.1",
+          "section": "A",
+          "code": "A2.1.2",
           "marks": 2,
           "commandWord": "Explain",
           "question": "Explain one disadvantage of staff using a password manager.",
@@ -20350,8 +20373,8 @@ const INLINE_UNITS = {
           "code": "D2.1.1",
           "marks": 2,
           "commandWord": "Explain",
-          "question": "Explain why an investigator takes a physical image of an entire drive instead of a targeted image of specific files.",
-          "modelAnswer": "A physical image copies the entire drive including deleted, temporary and system files (1), so it captures more potential evidence that a targeted image of only specific files might miss (1).",
+          "question": "Explain why an investigator takes an image of the whole disk instead of copying only selected files and folders.",
+          "modelAnswer": "An image of the whole disk copies every sector, including deleted, temporary and system files (1), so it captures evidence that a copy of selected files and folders might miss (1).",
           "slots": 0,
           "traps": [],
           "markScheme": {
@@ -20363,8 +20386,8 @@ const INLINE_UNITS = {
             ],
             "points": [
               [
-                "A physical image copies the whole drive, including deleted, hidden and unallocated space",
-                "so it captures evidence that a targeted copy of chosen files would miss"
+                "A whole-disk image copies every sector, including deleted files and unallocated space",
+                "so it captures evidence that a copy of chosen files and folders would miss"
               ],
               [
                 "It does not rely on the investigator guessing which files matter",
@@ -20507,7 +20530,7 @@ const INLINE_UNITS = {
         "question": "A company's backup strategy is: RAID 1 (mirrored drives) on the servers; a daily copy of working files to one of five reused USB sticks (Mon–Fri); a weekly copy of all company data to a portable hard drive; and disk images of all servers, PCs and laptops. Evaluate the effectiveness of this backup strategy.",
         "structure": [
           "Introduce what a good backup strategy needs to achieve (recover all data after loss/attack).",
-          "Strengths: disk images allow full restore; weekly full copy; daily incremental-style USB copies; RAID gives uptime.",
+          "Strengths: disk images allow full restore; weekly full copy; daily USB copies give a five-day rotation of recent files; RAID gives uptime.",
           "Weaknesses: RAID is NOT a backup; all media kept on-site (fire/theft/ransomware risk); USBs reused/overwritten; no encryption; no off-site/cloud copy; no mention of testing.",
           "Conclusion: judge overall effectiveness and recommend the single most important improvement (off-site/cloud + encryption + testing)."
         ],
@@ -20522,10 +20545,10 @@ const INLINE_UNITS = {
           "**Level 3 (7–9):** comprehensive, balanced evaluation of both strengths and weaknesses, consistently linked to the scenario, with a well-supported conclusion.",
           "**Level 2 (4–6):** good evaluation considering both sides, partially supported conclusion.",
           "**Level 1 (1–3):** basic/one-sided points, superficial or unsupported conclusion.",
-          "Credit: disk images enable full/bare-metal restore; weekly full + daily copies give layered recovery.",
+          "Credit: disk images enable full/bare-metal restore; the weekly full copy plus the daily USB rotation give several recovery points.",
           "Credit: RAID is not a backup; all media on-site is a single point of failure; reused USBs limit history; no encryption; no testing; no off-site/cloud copy."
         ],
-        "modelAnswer": "An effective backup strategy must allow the company to recover all of its data quickly after loss, corruption or a cyber attack such as ransomware, ideally with copies kept securely off-site.\n\nThe current strategy has several strengths. Taking disk images of all servers, PCs and laptops is effective because it allows a full (bare-metal) restore of an entire machine, not just its files, which speeds up recovery after a serious failure. The weekly copy of all company data to a portable drive acts as a full backup, while the daily copies of working files to USB sticks act like incremental backups, giving more recent recovery points between the weekly copies. RAID 1 mirrors data across drives so that if one server drive fails, the system keeps running with no downtime.\n\nHowever, there are significant weaknesses. RAID 1 is not actually a backup — it only protects against hardware failure. If a file is accidentally deleted or encrypted by ransomware, the change is mirrored instantly onto both drives, so the data is still lost. A more serious problem is that all of the backup media appear to be kept on-site. A single event such as a fire, flood or theft could destroy the servers and the USB/portable backups together, leaving no way to recover. Reusing only five USB sticks means the company has at most five days of file history, so older versions are overwritten and cannot be retrieved. There is also no mention of encryption, so a lost or stolen USB stick or portable drive would expose company data, breaching GDPR. Finally, there is no evidence that the backups are ever tested by restoring them, so they may not actually work when needed.\n\nOverall, the strategy is only partially effective: it provides good recovery points and full machine images, but the lack of an off-site or cloud copy is a critical flaw that could result in total data loss. The most important improvement would be to add an encrypted off-site or cloud backup and to test restores regularly, ensuring the company can always recover even after a site-wide disaster."
+        "modelAnswer": "An effective backup strategy must allow the company to recover all of its data quickly after loss, corruption or a cyber attack such as ransomware, ideally with copies kept securely off-site.\n\nThe current strategy has several strengths. Taking disk images of all servers, PCs and laptops is effective because it allows a full (bare-metal) restore of an entire machine, not just its files, which speeds up recovery after a serious failure. The weekly copy of all company data to a portable drive acts as a full backup, while the daily USB copies give a five-day rotation of recent working files (not a true incremental, which would copy only changed data), adding recovery points between the weekly copies. RAID 1 mirrors data across drives so that if one server drive fails, the system keeps running with no downtime.\n\nHowever, there are significant weaknesses. RAID 1 is not actually a backup — it only protects against hardware failure. If a file is accidentally deleted or encrypted by ransomware, the change is mirrored instantly onto both drives, so the data is still lost. A more serious problem is that all of the backup media appear to be kept on-site. A single event such as a fire, flood or theft could destroy the servers and the USB/portable backups together, leaving no way to recover. Reusing only five USB sticks means the company has at most five days of file history, so older versions are overwritten and cannot be retrieved. There is also no mention of encryption, so a lost or stolen USB stick or portable drive would expose company data, breaching GDPR. Finally, there is no evidence that the backups are ever tested by restoring them, so they may not actually work when needed.\n\nOverall, the strategy is only partially effective: it provides good recovery points and full machine images, but the lack of an off-site or cloud copy is a critical flaw that could result in total data loss. The most important improvement would be to add an encrypted off-site or cloud backup and to test restores regularly, ensuring the company can always recover even after a site-wide disaster."
       },
       {
         "id": "macfilter-9",
@@ -20569,7 +20592,7 @@ const INLINE_UNITS = {
         "question": "A company's wireless access points can be configured to use either Wi-Fi Protected Access 2 (WPA2) or WPA3. Evaluate the use of WPA2 and WPA3 on the company's WAPs.",
         "structure": [
           "Explain that both are wireless encryption standards protecting Wi-Fi traffic.",
-          "WPA3 strengths: stronger encryption, better protection against password-guessing/brute-force, individualised encryption on open networks.",
+          "WPA3 strengths: stronger encryption and better protection against password-guessing/brute-force attacks.",
           "WPA2 considerations: widely supported, but older and vulnerable to known attacks (e.g. KRACK); still better than nothing.",
           "Compatibility: older devices may not support WPA3 — a real issue for guest devices.",
           "Conclusion: prefer WPA3 where supported, with WPA2 as fallback for legacy devices."
@@ -20585,10 +20608,10 @@ const INLINE_UNITS = {
           "**Level 3 (7–9):** balanced evaluation of security and compatibility for both standards, well-supported conclusion.",
           "**Level 2 (4–6):** good evaluation of both sides, partially supported conclusion.",
           "**Level 1 (1–3):** basic one-sided points, superficial conclusion.",
-          "Credit: WPA3 stronger encryption / resistance to brute force / better on open networks.",
+          "Credit: WPA3 stronger encryption / resistance to brute force; turning off Wi-Fi Protected Setup (WPS) on either standard.",
           "Credit: WPA2 widely compatible but older and has known weaknesses; compatibility trade-off for legacy devices."
         ],
-        "modelAnswer": "WPA2 and WPA3 are both wireless security standards that encrypt the traffic between devices and a wireless access point, so that data cannot be read if it is intercepted.\n\nWPA3 is the more secure of the two. It uses stronger encryption and a more secure handshake that provides much better protection against offline password-guessing and brute-force attacks, so even a relatively weak Wi-Fi password is harder to crack. WPA3 also offers individualised encryption on open networks, which would benefit the company's guest Wi-Fi by protecting each guest's traffic from other users on the same network. Using WPA3 on the staff WAP would therefore give the strongest protection for sensitive internal traffic.\n\nWPA2, by contrast, is older and has known vulnerabilities, such as the KRACK attack, which can allow an attacker to intercept traffic in certain conditions. However, WPA2 still provides solid encryption and is far better than an unsecured network. Its main advantage is compatibility: virtually every wireless device supports WPA2, whereas some older laptops, phones and IoT devices may not support WPA3 at all. If the company forced WPA3 only, those older devices — particularly guest devices it does not control — might be unable to connect.\n\nThere is therefore a trade-off between security and compatibility. The strongest approach is to use WPA3 on the WAPs wherever the connecting devices support it, as this gives the best protection for both staff and guests. Where legacy devices must be supported, a mixed WPA2/WPA3 ('transition') mode can be used as a fallback, accepting slightly weaker security in exchange for compatibility. Overall, WPA3 should be the default choice for the company, with WPA2 retained only where it is genuinely needed for older equipment."
+        "modelAnswer": "WPA2 and WPA3 are both wireless security standards that encrypt the traffic between devices and a wireless access point, so that data cannot be read if it is intercepted.\n\nWPA3 is the more secure of the two. It uses stronger encryption and a more secure handshake that provides much better protection against offline password-guessing and brute-force attacks, so even a relatively weak Wi-Fi password is harder to crack. Whichever standard is used, the company should turn off Wi-Fi Protected Setup (WPS), because its PIN method can be guessed by brute force. Using WPA3 on the staff WAP would therefore give the strongest protection for sensitive internal traffic.\n\nWPA2, by contrast, is older and has known vulnerabilities, such as the KRACK attack, which can allow an attacker to intercept traffic in certain conditions. However, WPA2 still provides solid encryption and is far better than an unsecured network. Its main advantage is compatibility: virtually every wireless device supports WPA2, whereas some older laptops, phones and IoT devices may not support WPA3 at all. If the company forced WPA3 only, those older devices — particularly guest devices it does not control — might be unable to connect.\n\nThere is therefore a trade-off between security and compatibility. The strongest approach is to use WPA3 on the WAPs wherever the connecting devices support it, as this gives the best protection for both staff and guests. Where legacy devices must be supported, a mixed WPA2/WPA3 ('transition') mode can be used as a fallback, accepting slightly weaker security in exchange for compatibility. Overall, WPA3 should be the default choice for the company, with WPA2 retained only where it is genuinely needed for older equipment."
       },
       {
         "id": "physical-9",
@@ -20889,7 +20912,7 @@ const INLINE_UNITS = {
       ],
       "A1.4.2": [
         {
-          "q": "A company follows a US government body's published standards for password policy. Which source is this?",
+          "q": "A US IT manager wants the latest advisory on a newly reported vulnerability from a US government institute. Which source should they check?",
           "options": [
             "NIST",
             "NCSC",
@@ -20897,7 +20920,7 @@ const INLINE_UNITS = {
             "The ICO"
           ],
           "answer": 0,
-          "why": "NIST is the US National Institute of Standards and Technology."
+          "why": "NIST (the US National Institute of Standards and Technology) publishes news: reports and advisories on recent activity."
         }
       ],
       "A1.4.3": [
@@ -20920,7 +20943,7 @@ const INLINE_UNITS = {
             "Network",
             "Organisational",
             "Mobile",
-            "People-process"
+            "How people use the system"
           ],
           "answer": 0,
           "why": "Network vulnerabilities include open firewall ports and external storage."
@@ -20959,7 +20982,7 @@ const INLINE_UNITS = {
             "OS vulnerability",
             "Physical vulnerability",
             "Cloud vulnerability",
-            "People-process vulnerability"
+            "How people use the system"
           ],
           "answer": 0,
           "why": "OS weaknesses usually come from being outdated or misconfigured."
@@ -20995,13 +21018,13 @@ const INLINE_UNITS = {
         {
           "q": "Two staff routinely share one login to save time, so no one can tell who did what. Which type of vulnerability is this?",
           "options": [
-            "People-process",
+            "How people use the system",
             "Network",
             "Mobile",
             "Software"
           ],
           "answer": 0,
-          "why": "People-process vulnerabilities are weaknesses in how people actually use systems day to day."
+          "why": "The spec calls this the process of how people use the system: leaks, sharing security details and flawed processes."
         }
       ],
       "A2.1.8": [
@@ -21084,7 +21107,7 @@ const INLINE_UNITS = {
       ],
       "A2.7": [
         {
-          "q": "A small firm decides that buying cyber insurance is cheaper than adding new security controls for one risk. What approach is this?",
+          "q": "A small shop pays a specialist company to handle all its card payments instead of storing card data itself. Which approach to that risk is this?",
           "options": [
             "Passive risk management (transfer)",
             "Penetration testing",
@@ -21092,12 +21115,12 @@ const INLINE_UNITS = {
             "Segmentation"
           ],
           "answer": 0,
-          "why": "Passive risk management transfers, avoids or accepts risk instead of adding controls."
+          "why": "Commissioning a service provider transfers the risk to a third party: a passive measure that adds no new controls of its own."
         }
       ],
       "A3.1.1": [
         {
-          "q": "An online shop collects customer emails without consent and doesn't report a breach for two weeks. Which law has it broken?",
+          "q": "An online shop collects customers' emails, keeps them for years after they leave and never tells them why. Which law is it breaking?",
           "options": [
             "GDPR",
             "Computer Misuse Act 1990",
@@ -21105,7 +21128,7 @@ const INLINE_UNITS = {
             "DSE Regulations"
           ],
           "answer": 0,
-          "why": "GDPR protects personal data and requires breaches to be reported within 72 hours."
+          "why": "GDPR requires personal data to be used for a stated purpose, kept for the minimum time and handled transparently."
         }
       ],
       "A3.1.2": [
@@ -21612,7 +21635,7 @@ const INLINE_UNITS = {
             "IP addresses run out"
           ],
           "answer": 0,
-          "why": "Some web, mail and communication services have no built-in encryption, so TLS or HTTPS must be added."
+          "why": "Mail protocols such as SMTP and POP lack built-in encryption, so TLS (e.g. SMTPS or STARTTLS) or end-to-end encryption must be added."
         }
       ],
       "C1.1.1a": [

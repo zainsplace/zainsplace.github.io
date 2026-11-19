@@ -14,8 +14,8 @@
           "items": [
             {
               "code": "B1.1.1",
-              "term": "Network Types (LAN, WAN, etc.)",
-              "definition": "The main kinds of network, defined by size and purpose.",
+              "term": "Network Types",
+              "definition": "The main kinds of network by size and purpose: LAN, WLAN, WAN, SAN, PAN and the internet.",
               "examples": "A LAN in one office; a WAN linking offices nationally; a PAN of phone and earbuds.",
               "examTip": "LAN = one site; WAN = wide area; SAN = storage; PAN = personal.",
               "keyFacts": [
@@ -40,7 +40,7 @@
             {
               "code": "B1.1.3",
               "term": "Wired & Wireless Integration",
-              "definition": "Combining wired and wireless technology in one network, and the issues it raises.",
+              "definition": "Combining cabled and radio connections in one network, and the compatibility, admin and signal issues it raises.",
               "examples": "Wi-Fi access points connected to a wired backbone.",
               "examTip": "Issues: compatibility, admin (channels, IPs) and technical (signal, interference).",
               "keyFacts": [
@@ -124,7 +124,7 @@
             },
             {
               "code": "B1.4.2",
-              "term": "Cloud Computing (security issues)",
+              "term": "Cloud Computing Security Issues",
               "definition": "Security risks that come from relying on cloud services.",
               "examples": "Storage left open by default settings; hijacked accounts.",
               "examTip": "Risks: misconfiguration, reliance on the provider, insecure APIs, hijacking.",
@@ -133,6 +133,10 @@
                 "Reliance on the provider means an outage or breach at their end hits the organisation too",
                 "Insecure APIs give attackers a way into cloud data and services",
                 "Account hijacking gives an attacker full control of cloud resources, so MFA is essential"
+              ],
+              "aka": [
+                "Cloud computing",
+                "Cloud security issues"
               ]
             },
             {
@@ -151,7 +155,7 @@
             {
               "code": "B1.4.3b",
               "term": "SDN, SAN, IoT & Remote Working",
-              "definition": "Other trends (SDN, SANs, IoT and remote working) and their security issues.",
+              "definition": "Further modern trends and their risks: software-run networks, storage networks, smart devices and home working.",
               "examples": "A home worker needing a VPN on insecure home Wi-Fi.",
               "examTip": "Remote working risks: shared devices, home Wi-Fi, third-party tools. Needs a VPN.",
               "keyFacts": [
@@ -349,7 +353,7 @@
               "keyFacts": [
                 "Active Directory and OpenLDAP store user accounts centrally, so access is managed in one place",
                 "Single-factor, 2FA, MFA and SSO, where SSO means one login gives access to many systems",
-                "Protocols PAP, CHAP and EAP: PAP sends passwords in plain text, so CHAP and EAP are more secure"
+                "PAP sends passwords in plain text; CHAP uses a challenge-response so the password isn't sent; EAP is a framework for stronger methods such as certificates"
               ]
             },
             {
@@ -386,7 +390,7 @@
             {
               "code": "B3.5.1",
               "term": "File & Print Services",
-              "definition": "Shared file storage and shared printing across a network.",
+              "definition": "Central servers that store shared documents and manage queues and drivers for shared output devices.",
               "examples": "A file server for shared documents; a print server queuing jobs.",
               "examTip": "File server = central storage; print server = manages shared printers.",
               "keyFacts": [
@@ -398,7 +402,7 @@
             {
               "code": "B3.5.2",
               "term": "Web, Mail & Communication Services",
-              "definition": "Web, email and real-time communication services, some without built-in encryption.",
+              "definition": "Services that let applications share data and let people exchange messages, calls and video, often unencrypted.",
               "examples": "A website over HTTPS; email via SMTP; a VoIP call.",
               "examTip": "SMTP and POP have no built-in encryption: a security weakness.",
               "keyFacts": [
