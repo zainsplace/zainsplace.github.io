@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<title>zainsplace | Cybersecurity student</title>
-<meta name="description" content="Cybersecurity student. CTFs, bug bounties, security tooling in Python and security reviews for Roblox devs. Working towards cloud security.">
+<title>zainsplace | Student security engineer</title>
+<meta name="description" content="Student security engineer: cloud security, detection engineering and applied cryptography. I build Python security tools that explain their findings and document their limitations.">
 <meta name="theme-color" content="#F3F5F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12161A" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
@@ -14,15 +14,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="zainsplace">
 <meta property="og:url" content="https://zainsplace.github.io/">
-<meta property="og:title" content="zainsplace | Cybersecurity student">
-<meta property="og:description" content="Cybersecurity student. CTFs, bug bounties, security tooling in Python and security reviews for Roblox devs. Working towards cloud security.">
+<meta property="og:title" content="zainsplace | Student security engineer">
+<meta property="og:description" content="Student security engineer: cloud security, detection engineering and applied cryptography. I build Python security tools that explain their findings and document their limitations.">
 <meta property="og:image" content="https://zainsplace.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="zainsplace: cybersecurity student. Security tooling, reviews and write-ups.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="zainsplace | Cybersecurity student">
-<meta name="twitter:description" content="Cybersecurity student. CTFs, bug bounties, security tooling in Python and security reviews for Roblox devs. Working towards cloud security.">
+<meta name="twitter:title" content="zainsplace | Student security engineer">
+<meta name="twitter:description" content="Student security engineer: cloud security, detection engineering and applied cryptography. I build Python security tools that explain their findings and document their limitations.">
 <meta name="twitter:image" content="https://zainsplace.github.io/og.png">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [
@@ -38,7 +38,7 @@
 <main class="wrap">
 
 <h1>zainsplace</h1>
-<p class="lede" id="lede">Cybersecurity student. CTFs, bug bounties, security tooling in Python and security reviews for Roblox devs. Working towards cloud security.</p>
+<p class="lede" id="lede">Student security engineer: cloud security, detection engineering and applied cryptography. I build Python security tools that explain their findings and document their limitations.</p>
 <ul class="links contact" aria-label="Find me">
 <li><a href="mailto:acmanzain@gmail.com">acmanzain@gmail.com</a></li>
 <li><a href="https://www.linkedin.com/in/zain-acman/">LinkedIn</a></li>
@@ -51,24 +51,35 @@
 0000002b  62 75 67 20 62 6f 75 6e  74 69 65 73 2c 20        |bug bounties, |
 00000039  63 6c 6f 75 64 2e 0a                              |cloud..|</pre></noscript>
 
+<section id="projects">
+<h2>Security engineering</h2>
+<table>
+<thead><tr><th>Project</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><a href="/projects/trailsight/">Trailsight</a></td><td>Self-hostable threat detection for AWS CloudTrail. Six deterministic rules, a CLI that can gate CI, and an optional dashboard.<span class="proof">Evaluated on 53 labelled attack samples and 1.9 million real events, with every miss and false positive published. <a href="https://github.com/zainsplace/trailsight/blob/main/docs/evaluation.md">Evaluation</a> · <a href="/projects/trailsight/">Case study</a> · <a href="https://github.com/zainsplace/trailsight">Source</a></span></td></tr>
+<tr><td><a href="https://github.com/zainsplace/rugcheck">Rugcheck</a></td><td>Read-only risk analysis for Solana tokens. Deterministic rules report rug-pull and pump-and-dump signals with on-chain evidence, and fail closed when data is missing.<span class="proof">250 tests, CI on Linux and Windows. Evaluated on 36 outcome-labelled coins. <a href="https://github.com/zainsplace/rugcheck/blob/main/docs/evaluation.md">Evaluation</a> · <a href="https://github.com/zainsplace/rugcheck">Source</a></span></td></tr>
+<tr><td><a href="https://github.com/zainsplace/file-integrity-monitor">File integrity monitor</a></td><td>Builds HMAC-signed baselines and reports exactly what changed on the filesystem.<span class="proof">Threat model first. 23 tests, run in CI.</span></td></tr>
+<tr><td><a href="https://github.com/zainsplace/password-strength-analyser">Password strength analyser</a></td><td>Estimates how many guesses a password takes to crack by finding the patterns cracking tools try first.<span class="proof">29 tests, run in CI.</span></td></tr>
+</tbody>
+</table>
+</section>
+
 <section id="writeups">
 <h2>Write-ups</h2>
 <p class="lede">Findings from live bug-bounty programs, plus a security review. I read source, prove it on the live site, and call severity honestly.</p>
 <p class="more"><a href="/writeups/">Read the write-ups</a></p>
 </section>
 
-<section id="projects">
-<h2>Projects</h2>
-<table>
-<thead><tr><th>Project</th><th>What it does</th></tr></thead>
-<tbody>
-<tr><td><a href="/projects/trailsight/">Trailsight</a></td><td>Self-hostable threat detection for AWS CloudTrail. Six deterministic rules, a CLI that can gate CI, and an optional dashboard.<span class="proof">Tests and CodeQL run in CI. Ships a demo dataset with planted attacks. <a href="/projects/trailsight/">Case study</a> · <a href="https://github.com/zainsplace/trailsight">Source</a></span></td></tr>
-<tr><td><a href="https://github.com/zainsplace/file-integrity-monitor">File integrity monitor</a></td><td>Builds HMAC-signed baselines and reports exactly what changed on the filesystem.<span class="proof">23 tests, run in CI.</span></td></tr>
-<tr><td><a href="https://github.com/zainsplace/packet-analyser">Packet analyser</a></td><td>Captures and summarises live network traffic, built on Scapy.<span class="proof">16 tests, run in CI.</span></td></tr>
-<tr><td><a href="https://github.com/zainsplace/password-strength-analyser">Password strength analyser</a></td><td>Scores passwords using Shannon entropy and common security checks.<span class="proof">20 tests, run in CI.</span></td></tr>
-<tr><td><a href="https://github.com/zainsplace/Port-scanner">Port scanner</a></td><td>Threaded port scanner in Python. An early learning project.</td></tr>
-</tbody>
-</table>
+<section id="progression">
+<h2>How my projects progressed</h2>
+<ol>
+<li><a href="https://github.com/zainsplace/Port-scanner">Port scanner</a>: first networking and command-line tool.</li>
+<li><a href="https://github.com/zainsplace/packet-analyser">Packet analyser</a>: reading real traffic with Scapy.</li>
+<li>File integrity monitor: applied cryptography, starting from a threat model.</li>
+<li>Password strength analyser: rebuilt after I realised entropy measures character variety, not how guessable a password is.</li>
+<li>Trailsight: detection engineering, then testing it on public attack data and fixing what failed.</li>
+<li>Rugcheck: a larger evidence-driven analysis tool with a published evaluation.</li>
+</ol>
 </section>
 
 <section>
@@ -90,7 +101,7 @@
 </section>
 
 <section>
-<h2>Side projects</h2>
+<h2>Other projects</h2>
 <div class="pair">
 <div><a href="/roblox-security/">Roblox game security reviews</a><p>Reviews for Roblox developers of the flaws exploiters use. To get one, email <a href="mailto:acmanzain@gmail.com">acmanzain@gmail.com</a>.</p></div>
 <div><a href="/revision/">BTEC IT revision</a><p>A revision app for Units 1 and 2: flashcards, exam-style questions and timed mocks. Free to use, and works offline.</p></div>
